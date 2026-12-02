@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg">
+  <title>When to dip the headlights and when to use high beam: dip when facing oncoming traffic and when right behind a vehicle, high beam when approaching a bend with poor visibility</title>
+  <!-- 1: oncoming -->
+  <rect class="f-card" x="6" y="6" width="228" height="278" rx="14"/>
+  <text x="120" y="32" class="t-mid">Facing oncoming traffic</text>
+  <rect class="road" x="70" y="46" width="100" height="166"/>
+  <path class="lane" d="M120 50 L120 210"/>
+  <path class="zebra" d="M86 150 L104 150 L112 120 L78 120 Z"/>
+  <rect class="car" x="80" y="150" width="30" height="54" rx="7"/>
+  <rect class="glass" x="84" y="160" width="22" height="9" rx="3"/>
+  <rect class="glass" x="84" y="188" width="22" height="7" rx="3"/>
+  <path class="zebra" d="M136 108 L154 108 L162 138 L128 138 Z"/>
+  <rect class="car-b" x="130" y="54" width="30" height="54" rx="7"/>
+  <rect class="glass" x="134" y="89" width="22" height="9" rx="3"/>
+  <rect class="glass" x="134" y="63" width="22" height="7" rx="3"/>
+  <text x="120" y="240" class="t-l t-teal t-mid">DIP</text>
+  <text x="120" y="264" class="t-s t-mut t-mid">so you do not dazzle them</text>
+  <!-- 2: right behind -->
+  <rect class="f-card" x="246" y="6" width="228" height="278" rx="14"/>
+  <text x="360" y="32" class="t-mid">Right behind a vehicle</text>
+  <rect class="road" x="310" y="46" width="100" height="166"/>
+  <path class="lane" d="M360 50 L360 210"/>
+  <path class="zebra" d="M326 150 L344 150 L350 134 L320 134 Z"/>
+  <rect class="car" x="320" y="150" width="30" height="54" rx="7"/>
+  <rect class="glass" x="324" y="160" width="22" height="9" rx="3"/>
+  <rect class="glass" x="324" y="188" width="22" height="7" rx="3"/>
+  <rect class="car-b" x="320" y="78" width="30" height="54" rx="7"/>
+  <rect class="glass" x="324" y="88" width="22" height="9" rx="3"/>
+  <rect class="glass" x="324" y="116" width="22" height="7" rx="3"/>
+  <text x="360" y="240" class="t-l t-teal t-mid">DIP</text>
+  <text x="360" y="264" class="t-s t-mut t-mid">your beam hits their mirror</text>
+  <!-- 3: bend, poor visibility -->
+  <rect class="f-card" x="486" y="6" width="228" height="278" rx="14"/>
+  <text x="600" y="32" class="t-mid">Bend with a poor view</text>
+  <rect class="road" x="540" y="100" width="60" height="112"/>
+  <rect class="road" x="540" y="50" width="156" height="56"/>
+  <rect class="f-grey-s" x="610" y="116" width="76" height="90" rx="6"/>
+  <path class="zebra" d="M561 152 L579 152 L598 62 L542 62 Z"/>
+  <rect class="car" x="555" y="152" width="30" height="54" rx="7"/>
+  <rect class="glass" x="559" y="162" width="22" height="9" rx="3"/>
+  <rect class="glass" x="559" y="190" width="22" height="7" rx="3"/>
+  <text x="600" y="240" class="t-l t-amber t-mid">HIGH BEAM</text>
+  <text x="600" y="264" class="t-s t-mut t-mid">warns others you are coming</text>
+</svg>

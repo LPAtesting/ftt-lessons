@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 370" xmlns="http://www.w3.org/2000/svg">
+  <title>In a narrow course, turning too early obstructs the rear wheel and turning too late obstructs the front wheel</title>
+  <defs><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker></defs>
+  <rect class="f-card" x="6" y="6" width="348" height="316" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid">Turned too EARLY</text>
+  <rect class="pave" x="20" y="48" width="320" height="262"/>
+  <path class="road" d="M206 310 L296 310 L296 60 L36 60 L36 150 L206 150 Z"/>
+  <path class="ln-teal" d="M251 300 L251 250" marker-end="url(#t)"/>
+  <g transform="translate(208,116.5) rotate(-35)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <circle class="f-none ln-red" cx="205" cy="150" r="16"/>
+  <text x="111" y="226" class="t-l t-mid t-red">REAR wheel</text>
+  <text x="111" y="250" class="t-l t-mid t-red">obstructed</text>
+  <rect class="f-card" x="366" y="6" width="348" height="316" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid">Turned too LATE</text>
+  <rect class="pave" x="380" y="48" width="320" height="262"/>
+  <path class="road" d="M566 310 L656 310 L656 60 L396 60 L396 150 L566 150 Z"/>
+  <path class="ln-teal" d="M611 300 L611 250" marker-end="url(#t)"/>
+  <g transform="translate(610,109) rotate(-35)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <circle class="f-none ln-red" cx="609" cy="68" r="16"/>
+  <text x="471" y="226" class="t-l t-mid t-red">FRONT wheel</text>
+  <text x="471" y="250" class="t-l t-mid t-red">obstructed</text>
+  <text x="360" y="350" class="t-mid">The fix for both: reverse to where you started and take the turn again.</text>
+</svg>

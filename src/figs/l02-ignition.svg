@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Ignition key positions in clockwise order: LOCK, OFF, ACC, ON, START, and what each does</title>
+  <!-- dial -->
+  <rect class="f-card" x="6" y="6" width="328" height="288" rx="14"/>
+  <text x="170" y="34" class="t-l t-mid">Key positions</text>
+  <circle class="f-grey-s" cx="170" cy="170" r="62"/>
+  <rect class="f-mut" x="164" y="134" width="12" height="72" rx="6" transform="rotate(40 170 170)"/>
+  <path class="ln" d="M105 158.5 L93.2 156.4 M127.6 119.4 L119.8 110.3 M170 104 L170 92 M212.4 119.4 L220.2 110.3 M235 158.5 L246.8 156.4"/>
+  <text x="84" y="161" class="t-end">LOCK</text>
+  <text x="112" y="102" class="t-end">OFF</text>
+  <text x="170" y="82" class="t-mid">ACC</text>
+  <text x="228" y="102">ON</text>
+  <text x="256" y="161">START</text>
+  <text x="170" y="264" class="t-s t-mid t-mut">clockwise to START, anticlockwise to OFF</text>
+  <!-- meanings -->
+  <rect class="f-card" x="346" y="6" width="368" height="288" rx="14"/>
+  <text x="362" y="44">LOCK</text>
+  <text x="432" y="44" class="t-s">Key goes in and comes out here.</text>
+  <text x="432" y="62" class="t-s">Steering locked when the key is out.</text>
+  <text x="362" y="96">OFF</text>
+  <text x="432" y="96" class="t-s">Engine and accessories are off.</text>
+  <text x="432" y="114" class="t-s">Steering wheel is free.</text>
+  <text x="362" y="148">ACC</text>
+  <text x="432" y="148" class="t-s">Current flows to the accessories.</text>
+  <text x="362" y="200">ON</text>
+  <text x="432" y="200" class="t-s">Current flows to the ignition system.</text>
+  <text x="362" y="252">START</text>
+  <text x="432" y="252" class="t-s">Starter motor turns the engine.</text>
+  <text x="432" y="270" class="t-s">Let go: the key springs back to ON.</text>
+</svg>

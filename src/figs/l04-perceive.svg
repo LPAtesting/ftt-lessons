@@ -1,0 +1,34 @@
+<svg viewBox="0 0 720 236" xmlns="http://www.w3.org/2000/svg">
+  <title>Analytical driving in three stages: what you see, what you think and what your feet do as a pedestrian comes into view</title>
+  <rect class="f-card" x="6" y="6" width="228" height="224" rx="14"/>
+  <circle class="f-teal" cx="36" cy="32" r="14"/>
+  <text x="36" y="37" class="t-mid t-inv">1</text>
+  <text x="60" y="38" class="t-l">First analysis</text>
+  <text x="22" y="72" class="t-s t-mut">YOU SEE</text>
+  <text x="22" y="92" class="t-s">Something is ahead.</text>
+  <text x="22" y="122" class="t-s t-mut">YOU THINK</text>
+  <text x="22" y="142" class="t-s">What can it be?</text>
+  <text x="22" y="172" class="t-s t-mut">YOU DO</text>
+  <text x="22" y="192" class="t-s t-teal">Release the accelerator.</text>
+  <rect class="f-card" x="246" y="6" width="228" height="224" rx="14"/>
+  <circle class="f-teal" cx="276" cy="32" r="14"/>
+  <text x="276" y="37" class="t-mid t-inv">2</text>
+  <text x="300" y="38" class="t-l">Second analysis</text>
+  <text x="262" y="72" class="t-s t-mut">YOU SEE</text>
+  <text x="262" y="92" class="t-s">It looks like a pedestrian.</text>
+  <text x="262" y="122" class="t-s t-mut">YOU THINK</text>
+  <text x="262" y="142" class="t-s">Will he or she cross?</text>
+  <text x="262" y="172" class="t-s t-mut">YOU DO</text>
+  <text x="262" y="192" class="t-s t-teal">Right foot over the brake.</text>
+  <rect class="f-card" x="486" y="6" width="228" height="224" rx="14"/>
+  <circle class="f-teal" cx="516" cy="32" r="14"/>
+  <text x="516" y="37" class="t-mid t-inv">3</text>
+  <text x="540" y="38" class="t-l">Third analysis</text>
+  <text x="502" y="72" class="t-s t-mut">YOU SEE</text>
+  <text x="502" y="92" class="t-s">The pedestrian is crossing.</text>
+  <text x="502" y="122" class="t-s t-mut">YOU THINK</text>
+  <text x="502" y="142" class="t-s">Give way. Do not frighten.</text>
+  <text x="502" y="172" class="t-s t-mut">YOU DO</text>
+  <text x="502" y="192" class="t-s t-teal">Slow down more. If needed,</text>
+  <text x="502" y="210" class="t-s t-teal">stop or change course.</text>
+</svg>

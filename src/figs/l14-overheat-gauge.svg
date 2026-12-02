@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg">
+  <title>Engine overheating: the temperature needle moves from C towards H into the red zone; stop, wait for the engine to cool and never open a hot radiator cap</title>
+  <!-- panel A: the gauge -->
+  <rect class="f-card" x="6" y="6" width="348" height="268" rx="14"/>
+  <text x="180" y="36" class="t-l t-mid">Temperature gauge</text>
+  <path class="f-grey-s" d="M70 204 A110 110 0 0 1 290 204 Z"/>
+  <path class="f-red-s" d="M180 204 L275.3 149 A110 110 0 0 1 290 204 Z"/>
+  <path class="ln-dash" d="M180 204 L165 120"/>
+  <path class="ln-red" d="M180 204 L272 179"/>
+  <circle class="f-ink" cx="180" cy="204" r="8"/>
+  <text x="48" y="210" class="t-l">C</text>
+  <text x="300" y="210" class="t-l t-red">H</text>
+  <text x="98" y="168" class="t-s t-mut">normal</text>
+  <text x="264" y="106" class="t-s t-red">red zone</text>
+  <text x="180" y="238" class="t-mid">Needle in the red: overheating</text>
+  <text x="180" y="260" class="t-s t-mut t-mid">The other sign: a very fast idling speed</text>
+  <!-- panel B: what to do -->
+  <rect class="f-card" x="366" y="6" width="348" height="268" rx="14"/>
+  <text x="540" y="36" class="t-l t-mid">When it overheats</text>
+  <text x="386" y="72">1. Hazard lights on</text>
+  <text x="386" y="98">2. Slow down, pull over, stop</text>
+  <text x="386" y="124">3. WAIT until the engine cools</text>
+  <text x="386" y="150">4. Then open the cap and top up</text>
+  <text x="408" y="170" class="t-s t-mut">with water or coolant</text>
+  <rect class="f-red-s" x="386" y="188" width="308" height="68" rx="10"/>
+  <text x="540" y="216" class="t-mid t-red">NEVER open the radiator cap</text>
+  <text x="540" y="240" class="t-s t-mid">of a hot engine: the steam will scald you</text>
+</svg>

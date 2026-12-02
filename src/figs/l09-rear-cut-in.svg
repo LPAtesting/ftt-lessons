@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg">
+  <title>On a left bend the rear left wheel runs closer to the kerb than the front left wheel, so you start more to the right</title>
+  <defs><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker></defs>
+  <rect class="f-card" x="6" y="6" width="348" height="326" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid t-red">Start too far LEFT</text>
+  <rect class="pave" x="20" y="50" width="320" height="270"/>
+  <path class="road" d="M206 320 L286 320 L286 70 L36 70 L36 150 L206 150 Z"/>
+  <g transform="translate(232,274)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="ln-teal" d="M212 248 L212 200 Q212 124 156 124 L54 124" marker-end="url(#t)"/>
+  <path class="ln-amber" d="M212 300 L212 250 Q206 160 136 140 L54 140" marker-end="url(#m)"/>
+  <circle class="f-none ln-red" cx="196" cy="186" r="20"/>
+  <text x="106" y="246" class="t-mid t-red">Rear left wheel</text>
+  <text x="106" y="266" class="t-mid t-red">mounts the kerb</text>
+  <text x="246" y="96" class="t-s t-inv t-mid">left bend</text>
+  <rect class="f-card" x="366" y="6" width="348" height="326" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid t-green">Start more to the RIGHT</text>
+  <rect class="pave" x="380" y="50" width="320" height="270"/>
+  <path class="road" d="M566 320 L646 320 L646 70 L396 70 L396 150 L566 150 Z"/>
+  <g transform="translate(620,274)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="ln-teal" d="M600 248 L600 200 Q600 108 516 108 L414 108" marker-end="url(#t)"/>
+  <path class="ln-amber" d="M600 300 L600 250 C598 170 588 132 516 128 L414 128" marker-end="url(#m)"/>
+  <circle class="f-none ln-green" cx="570" cy="146" r="20"/>
+  <text x="466" y="246" class="t-mid t-green">Rear left wheel</text>
+  <text x="466" y="266" class="t-mid t-green">clears the kerb</text>
+  <text x="606" y="96" class="t-s t-inv t-mid">left bend</text>
+  <path class="ln-teal" d="M60 358 L104 358"/><text x="114" y="363" class="t-s">front left wheel</text>
+  <path class="ln-amber" d="M290 358 L334 358"/><text x="344" y="363" class="t-s">rear left wheel: always cuts in closer to the kerb</text>
+</svg>

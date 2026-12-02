@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>Reversing into a vertical (perpendicular) parking lot on your left in three stages</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker></defs>
+  <rect class="f-card" x="6" y="6" width="228" height="388" rx="14"/>
+  <text x="120" y="34" class="t-mid">1. Stop ahead of the lot</text>
+  <rect class="pave" x="18" y="50" width="100" height="250"/>
+  <rect class="road" x="118" y="50" width="104" height="250"/>
+  <rect class="road-l" x="28" y="200" width="90" height="60"/>
+  <rect class="kerb" x="24" y="200" width="4" height="60"/>
+  <rect class="kerb" x="114" y="50" width="4" height="150"/><rect class="kerb" x="114" y="260" width="4" height="40"/>
+  <g transform="translate(179,116)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="ln-amber" d="M122 116 L149 116" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="66" y="121" class="t-mid">1.5 m</text>
+  <path class="ln-amber" d="M179 166 L179 196" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="170" y="222" class="t-s t-inv t-mid">½ car length</text>
+  <text x="68" y="235" class="t-s t-inv t-mid">the lot</text>
+  <text x="120" y="324" class="t-s t-mid">Rear-view mirror, signal,</text>
+  <text x="120" y="342" class="t-s t-mid">left blind spot. Then stop</text>
+  <text x="120" y="360" class="t-s t-mid">half a car length ahead,</text>
+  <text x="120" y="378" class="t-s t-mid">about 1.5 m from the kerb.</text>
+  <rect class="f-card" x="246" y="6" width="228" height="388" rx="14"/>
+  <text x="360" y="34" class="t-mid">2. Full lock to the left</text>
+  <rect class="pave" x="258" y="50" width="100" height="250"/>
+  <rect class="road" x="358" y="50" width="104" height="250"/>
+  <rect class="road-l" x="268" y="200" width="90" height="60"/>
+  <rect class="kerb" x="264" y="200" width="4" height="60"/>
+  <rect class="kerb" x="354" y="50" width="4" height="150"/><rect class="kerb" x="354" y="260" width="4" height="40"/>
+  <g transform="translate(398,200) rotate(45)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <circle class="f-green" cx="357" cy="200" r="5"/>
+  <text x="346" y="190" class="t-s t-green t-end">kerb corner</text>
+  <text x="360" y="324" class="t-s t-mid">Reverse slowly. When the</text>
+  <text x="360" y="342" class="t-s t-mid">kerb corner lines up with the</text>
+  <text x="360" y="360" class="t-s t-mid">rear left tyre (left mirror),</text>
+  <text x="360" y="378" class="t-s t-mid">check right, then full lock.</text>
+  <rect class="f-card" x="486" y="6" width="228" height="388" rx="14"/>
+  <text x="600" y="34" class="t-mid">3. Straighten and stop</text>
+  <rect class="pave" x="498" y="50" width="100" height="250"/>
+  <rect class="road" x="598" y="50" width="104" height="250"/>
+  <rect class="road-l" x="508" y="200" width="90" height="60"/>
+  <rect class="kerb" x="504" y="200" width="4" height="60"/>
+  <rect class="kerb" x="594" y="50" width="4" height="150"/><rect class="kerb" x="594" y="260" width="4" height="40"/>
+  <g transform="translate(556,230) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <text x="600" y="324" class="t-s t-mid">When the car is about parallel</text>
+  <text x="600" y="342" class="t-s t-mid">to the kerb, straighten up and</text>
+  <text x="600" y="360" class="t-s t-mid">reverse in a straight line.</text>
+  <text x="600" y="378" class="t-s t-mid">Stop before the rear kerb.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 296" xmlns="http://www.w3.org/2000/svg">
+  <title>The three-second rule: start counting when the vehicle in front passes a fixed marker such as a lamp post</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <text x="500" y="26" class="t-s t-mid">Fixed marker, such as a lamp post</text>
+  <rect class="pave" x="10" y="40" width="700" height="34"/>
+  <rect class="kerb" x="10" y="74" width="700" height="6"/>
+  <rect class="road" x="10" y="80" width="700" height="100"/>
+  <circle class="f-ink" cx="500" cy="57" r="8"/>
+  <path class="ln-dash" d="M500 66 L500 206"/>
+  <!-- A: you -->
+  <rect class="car" x="110" y="110" width="84" height="44" rx="10"/>
+  <rect class="glass" x="164" y="116" width="14" height="32" rx="4"/>
+  <rect class="glass" x="122" y="117" width="10" height="30" rx="4"/>
+  <text x="152" y="101" class="t-s t-inv t-mid">A: you</text>
+  <!-- B: vehicle in front -->
+  <rect class="car-b" x="500" y="110" width="84" height="44" rx="10"/>
+  <rect class="glass" x="554" y="116" width="14" height="32" rx="4"/>
+  <rect class="glass" x="512" y="117" width="10" height="30" rx="4"/>
+  <text x="512" y="101" class="t-s t-inv">B: vehicle in front</text>
+  <path class="ln-amber" d="M212 132 L300 132" marker-end="url(#a)"/>
+  <!-- the gap -->
+  <path class="ln-teal" d="M194 192 L194 208 M194 200 L498 200 M498 192 L498 208"/>
+  <text x="346" y="232" class="t-l t-teal t-mid">3 seconds</text>
+  <text x="360" y="256" class="t-s t-mid">"one-thousand-and-one, one-thousand-and-two, one-thousand-and-three"</text>
+  <text x="360" y="280" class="t-s t-mut t-mid">If A reaches the marker before the count ends, A is too close and must slow down.</text>
+</svg>

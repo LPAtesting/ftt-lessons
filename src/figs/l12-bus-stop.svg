@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>A bus at a bus stop hides a child who is about to dash out in front of it into the path of the passing car</title>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="328" rx="14"/>
+  <rect class="pave" x="30" y="16" width="74" height="308"/>
+  <rect class="kerb" x="104" y="16" width="6" height="308"/>
+  <rect class="road" x="110" y="16" width="140" height="308"/>
+  <rect class="kerb" x="250" y="16" width="6" height="308"/>
+  <path class="lane" d="M180 16 L180 324"/>
+  <!-- bus shelter -->
+  <rect class="f-teal-s" x="44" y="140" width="44" height="100" rx="6"/>
+  <text x="71" y="190" class="t-s t-mid" transform="rotate(-90 71 190)">Bus stop</text>
+  <!-- area the driver cannot see -->
+  <path class="f-red-s" d="M114 106 L174 106 L146 30 L114 30 Z"/>
+  <!-- bus -->
+  <rect class="car-b" x="118" y="110" width="54" height="150" rx="8"/>
+  <rect class="glass" x="124" y="116" width="42" height="14" rx="4"/>
+  <rect class="glass" x="124" y="244" width="42" height="8" rx="3"/>
+  <!-- line of sight from the driver past the bus corner -->
+  <path class="lane-y" d="M226 250 L145 28"/>
+  <!-- child -->
+  <circle class="car-c" cx="134" cy="76" r="8"/>
+  <path class="ln-red" d="M146 76 L204 76" marker-end="url(#r)"/>
+  <!-- you -->
+  <rect class="car" x="193" y="232" width="44" height="84" rx="10"/>
+  <rect class="glass" x="199" y="248" width="32" height="14" rx="4"/>
+  <rect class="glass" x="199" y="292" width="32" height="10" rx="4"/>
+  <text x="266" y="282">YOU</text>
+  <!-- right column -->
+  <text x="350" y="52" class="t-l">The bus hides the danger</text>
+  <path class="lane-y" d="M352 84 L380 84"/>
+  <text x="392" y="89">Your line of sight</text>
+  <rect class="f-red-s" x="354" y="104" width="24" height="18" rx="3"/>
+  <text x="392" y="119">The area you cannot see</text>
+  <circle class="car-c" cx="366" cy="144" r="8"/>
+  <text x="392" y="149">A child about to dash out</text>
+  <text x="350" y="204" class="t-teal">At a bus stop:</text>
+  <text x="350" y="230">Be alert and prepared to stop.</text>
+  <text x="350" y="258" class="t-s">Pedestrians, especially school children,</text>
+  <text x="350" y="276" class="t-s">may dash out from the front of a bus</text>
+  <text x="350" y="294" class="t-s">or from between two buses.</text>
+</svg>

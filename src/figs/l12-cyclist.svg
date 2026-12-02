@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Two cyclist hazards: a cyclist who glances behind may turn across you, and a cyclist may be between you and the kerb when you turn left</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+  </defs>
+  <!-- panel A: the glance behind -->
+  <rect class="f-card" x="6" y="6" width="348" height="308" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid">Cyclist glances behind</text>
+  <rect class="kerb" x="64" y="52" width="6" height="202"/>
+  <rect class="road" x="70" y="52" width="180" height="202"/>
+  <path class="lane" d="M160 52 L160 254"/>
+  <rect class="tyre" x="90" y="92" width="4" height="46" rx="2"/>
+  <ellipse class="car-b" cx="92" cy="115" rx="10" ry="6"/>
+  <circle class="glass" cx="92" cy="115" r="4.5"/>
+  <path class="lane-y" d="M97 121 L112 150"/>
+  <path class="ln-amber" d="M92 88 C92 68, 132 64, 206 62" marker-end="url(#a)"/>
+  <rect class="car" x="93" y="164" width="44" height="84" rx="10"/>
+  <rect class="glass" x="99" y="180" width="32" height="14" rx="4"/>
+  <rect class="glass" x="99" y="224" width="32" height="10" rx="4"/>
+  <text x="262" y="72" class="t-s t-amber">may turn</text>
+  <text x="262" y="90" class="t-s t-amber">at any</text>
+  <text x="262" y="108" class="t-s t-amber">moment</text>
+  <text x="262" y="150" class="t-s">a glance</text>
+  <text x="262" y="168" class="t-s">behind</text>
+  <text x="180" y="282" class="t-mid">Be ready to slow down or stop</text>
+  <text x="180" y="302" class="t-s t-mut t-mid">A glance behind = about to change direction</text>
+  <!-- panel B: turning left with a cyclist on the inside -->
+  <rect class="f-card" x="366" y="6" width="348" height="308" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid">You are turning left</text>
+  <rect class="road" x="384" y="70" width="90" height="60"/>
+  <rect class="kerb" x="464" y="52" width="6" height="18"/>
+  <rect class="kerb" x="464" y="130" width="6" height="124"/>
+  <rect class="road" x="470" y="52" width="160" height="202"/>
+  <path class="lane" d="M550 52 L550 254"/>
+  <rect class="car" x="498" y="152" width="44" height="84" rx="10"/>
+  <rect class="glass" x="504" y="168" width="32" height="14" rx="4"/>
+  <rect class="glass" x="504" y="212" width="32" height="10" rx="4"/>
+  <circle class="car-b" cx="501" cy="157" r="4"/>
+  <circle class="car-b" cx="501" cy="231" r="4"/>
+  <rect class="tyre" x="480" y="176" width="4" height="46" rx="2"/>
+  <ellipse class="car-b" cx="482" cy="199" rx="8" ry="6"/>
+  <circle class="glass" cx="482" cy="199" r="4.5"/>
+  <path class="ln-amber" d="M482 170 L482 66" marker-end="url(#a)"/>
+  <path class="ln-teal" d="M520 148 C520 114, 500 100, 440 100" marker-end="url(#t)"/>
+  <circle class="ln-red" cx="487" cy="106" r="14"/>
+  <text x="458" y="180" class="t-s t-end">cyclist on</text>
+  <text x="458" y="198" class="t-s t-end">your left</text>
+  <text x="640" y="104" class="t-s t-red">paths</text>
+  <text x="640" y="122" class="t-s t-red">cross</text>
+  <text x="540" y="282" class="t-mid">Check mirrors and blind spot first</text>
+  <text x="540" y="302" class="t-s t-mut t-mid">A cyclist may be between you and the kerb</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 206" xmlns="http://www.w3.org/2000/svg">
+  <title>The five adverse driving conditions: driver, weather, light, road and traffic</title>
+  <!-- 1 driver -->
+  <rect class="f-card" x="12" y="8" width="132" height="190" rx="14"/>
+  <text x="26" y="32" class="t-s t-mut">1</text>
+  <circle class="f-teal" cx="78" cy="52" r="14"/>
+  <path class="f-teal" d="M50 100 Q78 56 106 100 Z"/>
+  <text x="78" y="134" class="t-l t-mid">Driver</text>
+  <text x="78" y="158" class="t-s t-mut t-mid">eyes, health,</text>
+  <text x="78" y="176" class="t-s t-mut t-mid">mood, alcohol</text>
+  <!-- 2 weather -->
+  <rect class="f-card" x="153" y="8" width="132" height="190" rx="14"/>
+  <text x="167" y="32" class="t-s t-mut">2</text>
+  <circle class="f-mut" cx="203" cy="58" r="14"/>
+  <circle class="f-mut" cx="221" cy="50" r="18"/>
+  <circle class="f-mut" cx="239" cy="60" r="13"/>
+  <rect class="f-mut" x="203" y="58" width="36" height="15"/>
+  <path class="ln-teal" d="M204 82 L198 98 M221 82 L215 98 M238 82 L232 98"/>
+  <text x="219" y="134" class="t-l t-mid">Weather</text>
+  <text x="219" y="158" class="t-s t-mut t-mid">rain, flood,</text>
+  <text x="219" y="176" class="t-s t-mut t-mid">strong winds</text>
+  <!-- 3 light -->
+  <rect class="f-card" x="294" y="8" width="132" height="190" rx="14"/>
+  <text x="308" y="32" class="t-s t-mut">3</text>
+  <circle class="f-amber" cx="360" cy="64" r="15"/>
+  <path class="ln-amber" d="M360 42 L360 30 M360 86 L360 98 M338 64 L326 64 M382 64 L394 64 M344.4 48.4 L336 40 M375.6 48.4 L384 40 M344.4 79.6 L336 88 M375.6 79.6 L384 88"/>
+  <text x="360" y="134" class="t-l t-mid">Light</text>
+  <text x="360" y="158" class="t-s t-mut t-mid">glare, night,</text>
+  <text x="360" y="176" class="t-s t-mut t-mid">headlights</text>
+  <!-- 4 road -->
+  <rect class="f-card" x="435" y="8" width="132" height="190" rx="14"/>
+  <text x="449" y="32" class="t-s t-mut">4</text>
+  <path class="road" d="M474 102 L491 30 L511 30 L528 102 Z"/>
+  <path class="lane" d="M501 34 L501 100"/>
+  <text x="501" y="134" class="t-l t-mid">Road</text>
+  <text x="501" y="158" class="t-s t-mut t-mid">width, surface,</text>
+  <text x="501" y="176" class="t-s t-mut t-mid">contour, hazards</text>
+  <!-- 5 traffic -->
+  <rect class="f-card" x="576" y="8" width="132" height="190" rx="14"/>
+  <text x="590" y="32" class="t-s t-mut">5</text>
+  <rect class="car-b" x="608" y="36" width="20" height="38" rx="5"/>
+  <rect class="car" x="632" y="58" width="20" height="38" rx="5"/>
+  <rect class="car-c" x="656" y="36" width="20" height="38" rx="5"/>
+  <text x="642" y="134" class="t-l t-mid">Traffic</text>
+  <text x="642" y="158" class="t-s t-mut t-mid">urban, suburban,</text>
+  <text x="642" y="176" class="t-s t-mut t-mid">rural</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 296" xmlns="http://www.w3.org/2000/svg">
+  <title>Aquaplaning: at low speed the tyre presses through the water to the road, at high speed a wedge of water lifts the tyre off the road</title>
+  <!-- slow -->
+  <rect class="f-card" x="6" y="6" width="348" height="284" rx="14"/>
+  <text x="180" y="36" class="t-l t-mid">Slow enough</text>
+  <text x="180" y="58" class="t-s t-mut t-mid">the tyre presses through the water</text>
+  <rect class="water" x="26" y="182" width="308" height="8"/>
+  <rect class="road" x="26" y="190" width="308" height="34"/>
+  <circle class="tyre" cx="180" cy="140" r="50"/>
+  <circle class="f-mut" cx="180" cy="140" r="20"/>
+  <text x="180" y="212" class="t-s t-inv t-mid">road surface</text>
+  <text x="180" y="252" class="t-green t-mid">Tyre grips the road</text>
+  <text x="180" y="274" class="t-s t-mid">you can steer and brake</text>
+  <!-- fast -->
+  <rect class="f-card" x="366" y="6" width="348" height="284" rx="14"/>
+  <text x="540" y="36" class="t-l t-mid">Too fast</text>
+  <text x="540" y="58" class="t-s t-mut t-mid">water builds up under the tyre</text>
+  <rect class="road" x="386" y="190" width="308" height="34"/>
+  <rect class="water" x="386" y="182" width="308" height="8"/>
+  <path class="water" d="M486 183 L618 183 L606 150 Q570 150 540 176 Z"/>
+  <circle class="tyre" cx="540" cy="128" r="50"/>
+  <circle class="f-mut" cx="540" cy="128" r="20"/>
+  <path class="ln-mut" d="M640 118 L612 150"/>
+  <text x="604" y="110" class="t-s">wedge of water</text>
+  <text x="540" y="212" class="t-s t-inv t-mid">road surface</text>
+  <text x="540" y="252" class="t-red t-mid">Tyre rides on water: AQUAPLANING</text>
+  <text x="540" y="274" class="t-s t-mid">steering feels very light, brakes do little</text>
+</svg>

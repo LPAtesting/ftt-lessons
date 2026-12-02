@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg">
+  <title>Timeline of a stop: clutch pressed too early at A means free-wheeling, at B is just right, at C is too late and the engine stalls</title>
+  <text x="360" y="30" class="t-l t-mid">When do you press the clutch as you stop?</text>
+  <text x="245" y="68" class="t-s t-mid t-mut">the car is slowing under the footbrake</text>
+  <text x="704" y="68" class="t-s t-end t-mut">car stops here</text>
+  <rect class="f-red-s" x="30" y="84" width="430" height="50"/>
+  <rect class="f-green-s" x="460" y="84" width="130" height="50"/>
+  <rect class="f-red-s" x="590" y="84" width="100" height="50"/>
+  <path class="ln" d="M690 76 L690 142"/>
+  <circle class="f-red" cx="245" cy="109" r="16"/>
+  <text x="245" y="114" class="t-mid t-inv">A</text>
+  <circle class="f-green" cx="525" cy="109" r="16"/>
+  <text x="525" y="114" class="t-mid t-inv">B</text>
+  <circle class="f-red" cx="640" cy="109" r="16"/>
+  <text x="640" y="114" class="t-mid t-inv">C</text>
+  <text x="245" y="168" class="t-mid t-red">Clutch down TOO EARLY</text>
+  <text x="245" y="190" class="t-s t-mid">Free-wheeling: the engine is cut off,</text>
+  <text x="245" y="208" class="t-s t-mid">so there is no engine braking.</text>
+  <text x="245" y="226" class="t-s t-mid t-mut">Worst at high speed or in a corner.</text>
+  <text x="525" y="168" class="t-mid t-green">JUST RIGHT</text>
+  <text x="525" y="190" class="t-s t-mid">Just before the</text>
+  <text x="525" y="208" class="t-s t-mid">engine begins</text>
+  <text x="525" y="226" class="t-s t-mid">to vibrate.</text>
+  <text x="645" y="168" class="t-mid t-red">TOO LATE</text>
+  <text x="645" y="190" class="t-s t-mid">The engine</text>
+  <text x="645" y="208" class="t-s t-mid">stalls.</text>
+  <text x="360" y="256" class="t-mid t-teal">At every stop: brake first, clutch last.</text>
+</svg>

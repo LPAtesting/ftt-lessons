@@ -1,0 +1,37 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Being overtaken: you (A) slow down and keep to the left while vehicle B passes on your right</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <rect class="pave" x="14" y="10" width="22" height="300"/>
+  <rect class="kerb" x="36" y="10" width="6" height="300"/>
+  <rect class="road" x="42" y="10" width="220" height="300"/>
+  <rect class="kerb" x="262" y="10" width="6" height="300"/>
+  <path class="lane" d="M152 14 L152 306"/>
+  <!-- B overtaking on the right -->
+  <path class="ln-amber" d="M196 116 L196 96 C196 62 100 78 100 34" marker-end="url(#a)"/>
+  <rect class="car-b" x="174" y="122" width="44" height="84" rx="10"/>
+  <rect class="glass" x="180" y="138" width="32" height="14" rx="3"/>
+  <rect class="glass" x="180" y="180" width="32" height="10" rx="3"/>
+  <text x="196" y="173" class="t-mid">B</text>
+  <!-- you, A, close to the left edge -->
+  <rect class="car" x="50" y="172" width="44" height="84" rx="10"/>
+  <rect class="glass" x="56" y="188" width="32" height="14" rx="3"/>
+  <rect class="glass" x="56" y="230" width="32" height="10" rx="3"/>
+  <text x="72" y="223" class="t-inv t-mid">A</text>
+  <text x="72" y="282" class="t-s t-inv t-mid">you</text>
+  <!-- advice -->
+  <text x="300" y="42" class="t-l">When you are being overtaken</text>
+  <circle class="f-green" cx="314" cy="83" r="13"/><path class="lane-solid" d="M307 83 L312 89 L321 77"/>
+  <text x="338" y="82" class="t-green">Slow down</text>
+  <text x="338" y="101" class="t-s">Make it easy for the overtaking vehicle.</text>
+  <circle class="f-green" cx="314" cy="141" r="13"/><path class="lane-solid" d="M307 141 L312 147 L321 135"/>
+  <text x="338" y="140" class="t-green">Keep close to the side</text>
+  <text x="338" y="159" class="t-s">If necessary, move nearer the left edge.</text>
+  <circle class="f-red" cx="314" cy="205" r="13"/><path class="lane-solid" d="M308 199 L320 211 M320 199 L308 211"/>
+  <text x="338" y="204" class="t-red">Do not overtake others</text>
+  <text x="338" y="223" class="t-s">Not while someone is passing you.</text>
+  <circle class="f-red" cx="314" cy="263" r="13"/><path class="lane-solid" d="M308 257 L320 269 M320 257 L308 269"/>
+  <text x="338" y="262" class="t-red">Do not race</text>
+  <text x="338" y="281" class="t-s">Speeding up is unsafe and not gracious.</text>
+</svg>

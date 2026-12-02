@@ -1,0 +1,29 @@
+<svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg">
+  <title>The three factors behind a traffic accident: the road users, who cause nearly all accidents, the environment and the vehicle</title>
+  <text x="360" y="32" class="t-l t-mid">Three factors behind a traffic accident</text>
+  <!-- road users -->
+  <rect class="f-teal-s" x="12" y="50" width="304" height="178" rx="14"/>
+  <text x="164" y="82" class="t-l t-teal t-mid">1. The road users</text>
+  <text x="164" y="106" class="t-mid">cause nearly all accidents</text>
+  <text x="28" y="140" class="t-s">• Errors of judgement, especially</text>
+  <text x="40" y="158" class="t-s">by children and the elderly</text>
+  <text x="28" y="186" class="t-s">• Driving without due care</text>
+  <text x="40" y="204" class="t-s">and attention</text>
+  <!-- environment -->
+  <rect class="f-grey-s" x="330" y="50" width="182" height="178" rx="14"/>
+  <text x="421" y="82" class="t-mid">2. The environment</text>
+  <rect class="road" x="366" y="110" width="110" height="64" rx="6"/>
+  <path class="lane" d="M374 142 L470 142"/>
+  <text x="421" y="204" class="t-s t-mut t-mid">road and surroundings</text>
+  <!-- vehicle -->
+  <rect class="f-grey-s" x="526" y="50" width="182" height="178" rx="14"/>
+  <text x="617" y="82" class="t-mid">3. The vehicle</text>
+  <rect class="tyre" x="585" y="118" width="9" height="20" rx="3"/>
+  <rect class="tyre" x="640" y="118" width="9" height="20" rx="3"/>
+  <rect class="tyre" x="585" y="150" width="9" height="20" rx="3"/>
+  <rect class="tyre" x="640" y="150" width="9" height="20" rx="3"/>
+  <rect class="car-g" x="591" y="106" width="52" height="76" rx="10"/>
+  <rect class="glass" x="598" y="122" width="38" height="12" rx="3"/>
+  <rect class="glass" x="598" y="160" width="38" height="9" rx="3"/>
+  <text x="617" y="204" class="t-s t-mut t-mid">the machine itself</text>
+</svg>

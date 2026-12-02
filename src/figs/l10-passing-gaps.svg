@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 332" xmlns="http://www.w3.org/2000/svg">
+  <title>Passing gaps: 0.5 m from fixed obstacles, 1 m from parked vehicles and pedestrians facing you, 1.5 m from moving vehicles, cyclists and pedestrians facing away</title>
+  <!-- panel 1: 0.5 m -->
+  <rect class="f-card" x="6" y="6" width="228" height="320" rx="14"/>
+  <text x="120" y="40" class="t-xl t-teal t-mid">0.5 m</text>
+  <rect class="road" x="26" y="56" width="188" height="154"/>
+  <rect class="kerb" x="26" y="56" width="6" height="154"/>
+  <rect class="kerb" x="96" y="100" width="30" height="70" rx="3"/>
+  <rect class="car" x="146" y="92" width="44" height="84" rx="10"/>
+  <rect class="glass" x="151" y="108" width="34" height="14" rx="4"/>
+  <rect class="glass" x="151" y="152" width="34" height="10" rx="4"/>
+  <path class="ln-amber" d="M126 126 L126 142 M126 134 L146 134 M146 126 L146 142"/>
+  <text x="111" y="196" class="t-s t-inv t-mid">obstacle</text>
+  <text x="168" y="196" class="t-s t-inv t-mid">you</text>
+  <text x="120" y="238" class="t-mid">Fixed obstacles</text>
+  <text x="120" y="258" class="t-s t-mut t-mid">things that cannot move</text>
+  <text x="120" y="278" class="t-s t-mut t-mid">at least 0.5 m</text>
+  <!-- panel 2: 1 m -->
+  <rect class="f-card" x="246" y="6" width="228" height="320" rx="14"/>
+  <text x="360" y="40" class="t-xl t-teal t-mid">1 m</text>
+  <rect class="road" x="266" y="56" width="188" height="154"/>
+  <rect class="kerb" x="266" y="56" width="6" height="154"/>
+  <rect class="car-g" x="302" y="92" width="44" height="84" rx="10"/>
+  <rect class="glass" x="307" y="108" width="34" height="14" rx="4"/>
+  <rect class="glass" x="307" y="152" width="34" height="10" rx="4"/>
+  <rect class="car" x="386" y="92" width="44" height="84" rx="10"/>
+  <rect class="glass" x="391" y="108" width="34" height="14" rx="4"/>
+  <rect class="glass" x="391" y="152" width="34" height="10" rx="4"/>
+  <path class="ln-amber" d="M346 126 L346 142 M346 134 L386 134 M386 126 L386 142"/>
+  <text x="324" y="196" class="t-s t-inv t-mid">parked</text>
+  <text x="408" y="196" class="t-s t-inv t-mid">you</text>
+  <text x="360" y="238" class="t-mid">Parked vehicles</text>
+  <text x="360" y="258" class="t-s t-mut t-mid">about 1 m: a door may open</text>
+  <text x="360" y="288" class="t-mid">Pedestrians FACING you</text>
+  <text x="360" y="308" class="t-s t-mut t-mid">at least 1 m</text>
+  <!-- panel 3: 1.5 m -->
+  <rect class="f-card" x="486" y="6" width="228" height="320" rx="14"/>
+  <text x="600" y="40" class="t-xl t-teal t-mid">1.5 m</text>
+  <rect class="road" x="506" y="56" width="188" height="154"/>
+  <rect class="kerb" x="506" y="56" width="6" height="154"/>
+  <rect class="car-b" x="522" y="92" width="44" height="84" rx="10"/>
+  <rect class="glass" x="527" y="108" width="34" height="14" rx="4"/>
+  <rect class="glass" x="527" y="152" width="34" height="10" rx="4"/>
+  <rect class="car" x="626" y="92" width="44" height="84" rx="10"/>
+  <rect class="glass" x="631" y="108" width="34" height="14" rx="4"/>
+  <rect class="glass" x="631" y="152" width="34" height="10" rx="4"/>
+  <path class="ln-amber" d="M566 126 L566 142 M566 134 L626 134 M626 126 L626 142"/>
+  <text x="544" y="196" class="t-s t-inv t-mid">moving</text>
+  <text x="648" y="196" class="t-s t-inv t-mid">you</text>
+  <text x="600" y="238" class="t-mid">Moving vehicles</text>
+  <text x="600" y="260" class="t-mid">Cyclists</text>
+  <text x="600" y="282" class="t-mid">Pedestrians facing AWAY</text>
+  <text x="600" y="308" class="t-s t-mut t-mid">at least 1.5 m from each</text>
+</svg>

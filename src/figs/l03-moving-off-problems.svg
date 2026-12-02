@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 296" xmlns="http://www.w3.org/2000/svg">
+  <title>Three moving-off problems and what your feet did to cause each one</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <text x="185" y="30" class="t-s t-mid t-mut">WHAT YOUR FEET DID</text>
+  <text x="555" y="30" class="t-s t-mid t-mut">WHAT THE CAR DOES</text>
+  <rect class="f-amber-s" x="20" y="44" width="330" height="70" rx="12"/>
+  <text x="185" y="74" class="t-mid">Too LITTLE accelerator</text>
+  <text x="185" y="96" class="t-s t-mid">and/or clutch over-released</text>
+  <path class="ln-amber" d="M356 79 L402 79" marker-end="url(#a)"/>
+  <rect class="f-red-s" x="410" y="44" width="290" height="70" rx="12"/>
+  <text x="555" y="85" class="t-mid">Engine vibrates violently</text>
+  <rect class="f-amber-s" x="20" y="128" width="330" height="70" rx="12"/>
+  <text x="185" y="158" class="t-mid">Too MUCH accelerator</text>
+  <text x="185" y="180" class="t-s t-mid">and/or clutch released suddenly</text>
+  <path class="ln-amber" d="M356 163 L402 163" marker-end="url(#a)"/>
+  <rect class="f-red-s" x="410" y="128" width="290" height="70" rx="12"/>
+  <text x="555" y="158" class="t-mid">Car jumps and jerks</text>
+  <text x="555" y="180" class="t-mid">or surges forward</text>
+  <rect class="f-amber-s" x="20" y="212" width="330" height="70" rx="12"/>
+  <text x="185" y="242" class="t-mid">Too LITTLE accelerator</text>
+  <text x="185" y="264" class="t-s t-mid">and/or clutch released too suddenly</text>
+  <path class="ln-amber" d="M356 247 L402 247" marker-end="url(#a)"/>
+  <rect class="f-red-s" x="410" y="212" width="290" height="70" rx="12"/>
+  <text x="555" y="242" class="t-mid">Engine stops suddenly</text>
+  <text x="555" y="264" class="t-mid">(it stalls)</text>
+</svg>

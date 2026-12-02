@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 310" xmlns="http://www.w3.org/2000/svg">
+  <title>Gap from pedestrians on a road with no pavement: at least 1 m if they face the traffic, at least 1.5 m if their backs are turned</title>
+  <defs>
+    <marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <!-- panel A: facing the traffic -->
+  <rect class="f-card" x="6" y="6" width="348" height="298" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid">Walking TOWARDS you</text>
+  <rect class="grass" x="24" y="52" width="16" height="170"/>
+  <rect class="road" x="40" y="52" width="290" height="170"/>
+  <ellipse class="car-b" cx="62" cy="136" rx="11" ry="6"/>
+  <circle class="glass" cx="62" cy="136" r="4.5"/>
+  <path class="lane-solid" d="M62 150 L62 196" marker-end="url(#w)"/>
+  <rect class="car" x="135" y="96" width="44" height="84" rx="10"/>
+  <rect class="glass" x="141" y="112" width="32" height="14" rx="4"/>
+  <rect class="glass" x="141" y="156" width="32" height="10" rx="4"/>
+  <path class="lane-solid" d="M157 90 L157 64" marker-end="url(#w)"/>
+  <path class="lane-solid" d="M77 136 L132 136" marker-start="url(#w)" marker-end="url(#w)"/>
+  <text x="180" y="250" class="t-s t-mut t-mid">They face the traffic and can see you</text>
+  <text x="180" y="288" class="t-xl t-teal t-mid">at least 1 m</text>
+  <!-- panel B: backs to the traffic -->
+  <rect class="f-card" x="366" y="6" width="348" height="298" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid">Walking AWAY from you</text>
+  <rect class="grass" x="384" y="52" width="16" height="170"/>
+  <rect class="road" x="400" y="52" width="290" height="170"/>
+  <ellipse class="car-b" cx="422" cy="136" rx="11" ry="6"/>
+  <circle class="glass" cx="422" cy="136" r="4.5"/>
+  <path class="lane-solid" d="M422 122 L422 76" marker-end="url(#w)"/>
+  <rect class="car" x="525" y="96" width="44" height="84" rx="10"/>
+  <rect class="glass" x="531" y="112" width="32" height="14" rx="4"/>
+  <rect class="glass" x="531" y="156" width="32" height="10" rx="4"/>
+  <path class="lane-solid" d="M547 90 L547 64" marker-end="url(#w)"/>
+  <path class="lane-solid" d="M437 136 L522 136" marker-start="url(#w)" marker-end="url(#w)"/>
+  <text x="540" y="250" class="t-s t-mut t-mid">Their backs are turned: they cannot see you</text>
+  <text x="540" y="288" class="t-xl t-teal t-mid">at least 1.5 m</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
+  <title>Breakdown on an expressway: car on the road shoulder with hazard lights, breakdown triangle 20 m or more behind, everyone waiting behind the guardrail</title>
+  <defs>
+    <marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="348" rx="14"/>
+  <rect class="grass" x="24" y="16" width="66" height="328"/>
+  <rect class="kerb" x="90" y="16" width="6" height="328"/>
+  <path class="ln" d="M93 16 L93 344"/>
+  <rect class="road-l" x="96" y="16" width="60" height="328"/>
+  <rect class="road" x="156" y="16" width="140" height="328"/>
+  <path class="lane-solid" d="M156 16 L156 344"/>
+  <path class="lane" d="M226 16 L226 344"/>
+  <!-- people behind the guardrail -->
+  <ellipse class="car-b" cx="50" cy="66" rx="11" ry="6"/>
+  <circle class="glass" cx="50" cy="66" r="4.5"/>
+  <ellipse class="car-b" cx="68" cy="92" rx="11" ry="6"/>
+  <circle class="glass" cx="68" cy="92" r="4.5"/>
+  <ellipse class="car-b" cx="48" cy="118" rx="11" ry="6"/>
+  <circle class="glass" cx="48" cy="118" r="4.5"/>
+  <!-- broken-down car on the shoulder, hazard lights on -->
+  <rect class="car" x="104" y="52" width="44" height="84" rx="10"/>
+  <rect class="glass" x="110" y="68" width="32" height="14" rx="4"/>
+  <rect class="glass" x="110" y="112" width="32" height="10" rx="4"/>
+  <circle class="car-b" cx="108" cy="57" r="5"/>
+  <circle class="car-b" cx="144" cy="57" r="5"/>
+  <circle class="car-b" cx="108" cy="131" r="5"/>
+  <circle class="car-b" cx="144" cy="131" r="5"/>
+  <!-- breakdown triangle -->
+  <path class="f-red-s" d="M126 282 L107 314 L145 314 Z"/>
+  <!-- 20 m dimension -->
+  <path class="lane-solid" d="M114 146 L114 272" marker-start="url(#w)" marker-end="url(#w)"/>
+  <text x="140" y="209" class="t-s t-inv t-mid" transform="rotate(-90 140 209)">20 m or more</text>
+  <!-- passing traffic -->
+  <rect class="car-b" x="169" y="180" width="44" height="84" rx="10"/>
+  <rect class="glass" x="175" y="196" width="32" height="14" rx="4"/>
+  <rect class="glass" x="175" y="240" width="32" height="10" rx="4"/>
+  <!-- right column -->
+  <text x="320" y="46" class="t-l">Breakdown on the expressway</text>
+  <circle class="f-teal" cx="334" cy="80" r="12"/>
+  <text x="334" y="85" class="t-inv t-mid">1</text>
+  <text x="358" y="85">Hazard lights on</text>
+  <circle class="f-teal" cx="334" cy="120" r="12"/>
+  <text x="334" y="125" class="t-inv t-mid">2</text>
+  <text x="358" y="125">Onto the road shoulder, if possible</text>
+  <circle class="f-teal" cx="334" cy="160" r="12"/>
+  <text x="334" y="165" class="t-inv t-mid">3</text>
+  <text x="358" y="165">Everyone waits behind the guardrail</text>
+  <text x="358" y="184" class="t-s t-mut">Never step into the carriageway.</text>
+  <circle class="f-teal" cx="334" cy="218" r="12"/>
+  <text x="334" y="223" class="t-inv t-mid">4</text>
+  <text x="358" y="223">Breakdown triangle 20 m or more behind</text>
+  <circle class="f-teal" cx="334" cy="258" r="12"/>
+  <text x="334" y="263" class="t-inv t-mid">5</text>
+  <text x="358" y="263">Get the car towed away quickly</text>
+  <text x="358" y="282" class="t-s t-mut">A car left on the shoulder is a hazard.</text>
+  <text x="320" y="326" class="t-s t-mut">Left to right: grass, guardrail, road shoulder, lanes.</text>
+</svg>

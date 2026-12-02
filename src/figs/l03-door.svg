@@ -1,0 +1,38 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>Top view of a parked car A opening the driver's door as rider B comes up from behind; the kerb-side door is on the left</title>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+  </defs>
+  <rect class="pave" x="20" y="20" width="60" height="300"/>
+  <rect class="kerb" x="80" y="20" width="7" height="300"/>
+  <rect class="road" x="87" y="20" width="303" height="300"/>
+  <path class="lane" d="M240 20 L240 320"/>
+  <text x="50" y="170" class="t-s t-mid t-mut" transform="rotate(-90 50 170)">pavement and kerb</text>
+  <rect class="tyre" x="96" y="134" width="8" height="20" rx="3"/>
+  <rect class="tyre" x="144" y="134" width="8" height="20" rx="3"/>
+  <rect class="tyre" x="96" y="184" width="8" height="20" rx="3"/>
+  <rect class="tyre" x="144" y="184" width="8" height="20" rx="3"/>
+  <rect class="car" x="100" y="120" width="48" height="96" rx="11"/>
+  <rect class="glass" x="107" y="140" width="34" height="15" rx="4"/>
+  <rect class="glass" x="107" y="190" width="34" height="11" rx="4"/>
+  <text x="124" y="178" class="t-mid t-inv">A</text>
+  <path class="ln-amber" d="M148 152 L180 178"/>
+  <rect class="f-green" x="94" y="156" width="7" height="30" rx="2"/>
+  <rect class="car-b" x="176" y="262" width="12" height="36" rx="5"/>
+  <circle class="f-ink" cx="182" cy="280" r="7"/>
+  <text x="204" y="286" class="t-inv">B</text>
+  <path class="ln-red" d="M182 252 L182 196" marker-end="url(#r)"/>
+  <text x="315" y="60" class="t-s t-mid t-inv">traffic moves</text>
+  <text x="315" y="78" class="t-s t-mid t-inv">up the page</text>
+  <text x="414" y="48" class="t-l">Opening your door</text>
+  <text x="414" y="80" class="t-s">1. Look for vehicles coming from behind.</text>
+  <text x="414" y="102" class="t-s">2. Do not open the door too wide.</text>
+  <text x="414" y="124" class="t-s">3. Heavy traffic: use the kerb-side door.</text>
+  <text x="414" y="146" class="t-s">4. Once inside, lock the doors.</text>
+  <text x="414" y="188" class="t-teal">A = your parked car</text>
+  <text x="414" y="212" class="t-amber">B = rider coming from behind</text>
+  <text x="414" y="250" class="t-s t-amber">Amber line: the driver's door,</text>
+  <text x="414" y="268" class="t-s t-amber">opening into the path of B.</text>
+  <text x="414" y="296" class="t-s t-green">Green line: the kerb-side door,</text>
+  <text x="414" y="314" class="t-s t-green">next to the pavement.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg">
+  <title>Fire in the car: stop at the roadside, get everyone out in an orderly way and as far from the car as possible, use an extinguisher or call 995</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+  </defs>
+  <text x="24" y="34" class="t-l">Fire: get everyone out and far away</text>
+  <text x="24" y="58" class="t-s t-mut">One cause: a short circuit in the electrical system</text>
+  <text x="696" y="40" class="t-xl t-red t-end">Call 995</text>
+  <text x="696" y="62" class="t-s t-mut t-end">the fire brigade, if you have no</text>
+  <text x="696" y="80" class="t-s t-mut t-end">extinguisher or cannot put it out</text>
+  <!-- ground -->
+  <rect class="f-grey-s" x="20" y="200" width="680" height="12" rx="4"/>
+  <!-- car, side view, front to the right -->
+  <path class="f-red" d="M588 166 Q578 138 596 118 Q600 136 610 126 Q626 146 616 166 Z"/>
+  <path class="f-amber" d="M596 166 Q592 150 601 140 Q604 150 609 146 Q614 156 610 166 Z"/>
+  <rect class="car" x="510" y="164" width="110" height="26" rx="7"/>
+  <path class="car" d="M530 164 L544 140 L584 140 L598 164 Z"/>
+  <circle class="tyre" cx="536" cy="192" r="11"/>
+  <circle class="tyre" cx="594" cy="192" r="11"/>
+  <!-- people, well away -->
+  <circle class="f-teal" cx="60" cy="144" r="9"/>
+  <path class="ln-teal" d="M60 153 L60 180 M60 180 L50 200 M60 180 L70 200 M48 164 L72 164"/>
+  <circle class="f-teal" cx="104" cy="144" r="9"/>
+  <path class="ln-teal" d="M104 153 L104 180 M104 180 L94 200 M104 180 L114 200 M92 164 L116 164"/>
+  <circle class="f-teal" cx="148" cy="152" r="8"/>
+  <path class="ln-teal" d="M148 160 L148 182 M148 182 L140 200 M148 182 L156 200 M138 170 L158 170"/>
+  <path class="ln-green" d="M490 160 L190 160" marker-end="url(#g)"/>
+  <text x="340" y="146" class="t-green t-mid">as FAR from the car as possible</text>
+  <text x="24" y="240" class="t-s">1 Stop at the roadside</text>
+  <text x="196" y="240" class="t-s">2 Everyone out, in order</text>
+  <text x="380" y="240" class="t-s">3 Move far away</text>
+  <text x="506" y="240" class="t-s">4 Extinguisher, or call 995</text>
+</svg>

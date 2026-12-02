@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Correct driving posture seen from the side, and the order in which to set up seat, belt and mirrors</title>
+  <!-- side view -->
+  <rect class="f-card" x="6" y="6" width="424" height="308" rx="14"/>
+  <path class="ln-mut" d="M30 262 L410 262"/>
+  <rect class="f-grey-s" x="140" y="222" width="140" height="18" rx="8"/>
+  <path class="f-grey-s" d="M134 226 L112 108 L132 104 L156 224 Z"/>
+  <path class="f-teal-s" d="M108 100 L103 56 L122 54 L128 98 Z"/>
+  <path class="ln-dash" d="M96 75 L250 75"/>
+  <circle class="f-card" cx="148" cy="76" r="20"/>
+  <circle class="f-ink" cx="160" cy="74" r="2.5"/>
+  <circle class="ln" cx="144" cy="77" r="4"/>
+  <text x="258" y="62" class="t-teal">Headrest</text>
+  <text x="258" y="82" class="t-s">level with ear and eye</text>
+  <!-- body -->
+  <path class="ln-teal" d="M146 96 L170 214"/>
+  <path class="ln-teal" d="M150 116 L206 156 L250 132"/>
+  <path class="ln-teal" d="M170 214 L258 204 L338 238"/>
+  <!-- steering wheel, column, dashboard -->
+  <path class="f-mut" d="M241 110 L249 106 L269 154 L261 158 Z"/>
+  <path class="ln-mut" d="M258 134 L332 152"/>
+  <path class="f-grey-s" d="M332 124 L400 124 L400 196 L348 196 Z"/>
+  <!-- clutch pedal -->
+  <path class="f-mut" d="M336 226 L344 222 L356 250 L348 254 Z"/>
+  <text x="364" y="246" class="t-s t-mut">clutch</text>
+  <text x="186" y="186" class="t-s">arms slightly bent</text>
+  <text x="14" y="160" class="t-s">Sit upright,</text>
+  <text x="14" y="178" class="t-s">back on the</text>
+  <text x="14" y="196" class="t-s">backrest</text>
+  <text x="220" y="292" class="t-s t-mid">Left leg almost straight when the clutch is fully down</text>
+  <!-- order -->
+  <rect class="f-card" x="442" y="6" width="272" height="308" rx="14"/>
+  <text x="458" y="40" class="t-l">Set up in this order</text>
+  <text x="458" y="74" class="t-s">1  Adjust the seat and the headrest</text>
+  <text x="458" y="100" class="t-s">2  Sit upright, arms slightly bent</text>
+  <text x="458" y="126" class="t-s">3  Fasten the seat belt</text>
+  <text x="458" y="152" class="t-s">4  Adjust the mirrors</text>
+  <path class="ln-mut" d="M458 176 L698 176"/>
+  <text x="458" y="206">Seat belt slack</text>
+  <text x="458" y="228" class="t-s">No more than a clenched fist</text>
+  <text x="458" y="246" class="t-s">between the shoulder belt and</text>
+  <text x="458" y="264" class="t-s">your chest (non-retractable belt).</text>
+</svg>

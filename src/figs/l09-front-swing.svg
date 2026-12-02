@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+  <title>When you reverse into a parking space with the wheel turned, the front of the car swings out into the road</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker></defs>
+  <rect class="f-card" x="6" y="6" width="400" height="308" rx="14"/>
+  <rect class="pave" x="20" y="20" width="110" height="280"/>
+  <rect class="road" x="130" y="20" width="262" height="280"/>
+  <rect class="road-l" x="40" y="150" width="90" height="60"/>
+  <rect class="kerb" x="36" y="150" width="4" height="60"/>
+  <rect class="kerb" x="126" y="20" width="4" height="130"/><rect class="kerb" x="126" y="210" width="4" height="90"/>
+  <g transform="translate(170,150) rotate(45)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/><text x="0" y="8" class="t-inv t-mid">A</text></g>
+  <path class="ln-amber" d="M180 82 Q222 84 240 122" marker-end="url(#a)"/>
+  <text x="236" y="74" class="t-inv">front swings out</text>
+  <path class="ln-teal" d="M112 182 L66 182" marker-end="url(#t)"/>
+  <text x="75" y="236" class="t-s t-mid">rear goes in</text>
+  <g transform="translate(322,244)"><rect class="car-b" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/><text x="0" y="9" class="t-mid">B</text></g>
+  <path class="ln-amber" d="M322 194 L322 160" marker-end="url(#a)"/>
+  <text x="424" y="48" class="t-l">The front swings out</text>
+  <text x="424" y="78" class="t-s">When you reverse with the wheel turned,</text>
+  <text x="424" y="96" class="t-s">the rear goes one way and the front</text>
+  <text x="424" y="114" class="t-s">sweeps out the other way.</text>
+  <text x="424" y="152" class="t-teal">Before you turn the wheel:</text>
+  <text x="424" y="174" class="t-s">check the side the front will swing to</text>
+  <text x="424" y="192" class="t-s">for passing vehicles, cyclists and</text>
+  <text x="424" y="210" class="t-s">pedestrians.</text>
+  <text x="424" y="248" class="t-teal">In the handbook's parking steps:</text>
+  <text x="424" y="270" class="t-s">look to the right-hand side for passing</text>
+  <text x="424" y="288" class="t-s">vehicles as you put on full lock.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg">
+  <title>Learner-driver restricted hours compared with normal bus-lane hours: in the evening learners are kept out from 4 to 7 pm and the bus lane runs from 5 to 8 pm</title>
+  <text x="20" y="30" class="t-l">Two sets of hours that get mixed up</text>
+  <!-- row 1 -->
+  <text x="20" y="62" class="t-amber">Learner drivers kept out: weekdays and Sundays</text>
+  <path class="ln-mut" d="M30 84 L702 84"/>
+  <rect class="f-amber" x="54" y="72" width="96" height="24" rx="5"/>
+  <rect class="f-amber" x="294" y="72" width="72" height="24" rx="5"/>
+  <rect class="f-amber" x="462" y="72" width="144" height="24" rx="5"/>
+  <text x="102" y="114" class="t-s t-mid">7.30–9.30 am</text>
+  <text x="330" y="114" class="t-s t-mid">12.30–2.00 pm</text>
+  <text x="520" y="114" class="t-s">4.00–7.00 pm</text>
+  <!-- row 2 -->
+  <text x="20" y="146" class="t-amber">Learner drivers kept out: Saturdays</text>
+  <path class="ln-mut" d="M30 168 L702 168"/>
+  <rect class="f-amber" x="54" y="156" width="96" height="24" rx="5"/>
+  <rect class="f-amber" x="270" y="156" width="96" height="24" rx="5"/>
+  <text x="102" y="198" class="t-s t-mid">7.30–9.30 am</text>
+  <text x="318" y="198" class="t-s t-mid">12 noon–2.00 pm</text>
+  <text x="520" y="198" class="t-s t-mut">no evening period</text>
+  <!-- row 3 -->
+  <text x="20" y="230" class="t-teal">Normal bus lane, buses only: Monday to Friday</text>
+  <path class="ln-mut" d="M30 252 L702 252"/>
+  <rect class="f-teal" x="54" y="240" width="96" height="24" rx="5"/>
+  <rect class="f-teal" x="510" y="240" width="144" height="24" rx="5"/>
+  <text x="102" y="282" class="t-s t-mid">7.30–9.30 am</text>
+  <text x="582" y="282" class="t-s t-mid">5.00–8.00 pm</text>
+  <path class="ln-dash" d="M462 100 L462 300 M510 100 L510 300"/>
+  <text x="360" y="316" class="t-mid t-red">Evening: learners 4 to 7 pm, bus lane 5 to 8 pm</text>
+</svg>

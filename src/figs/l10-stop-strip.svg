@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg">
+  <title>Reaction distance, braking distance and stopping distance shown along a road</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <text x="72" y="28" class="t-s t-mid">1. You see</text>
+  <text x="72" y="46" class="t-s t-mid">the hazard</text>
+  <text x="262" y="28" class="t-s t-mid">2. Your foot</text>
+  <text x="262" y="46" class="t-s t-mid">reaches the brake</text>
+  <text x="590" y="28" class="t-s t-mid">3. The car</text>
+  <text x="590" y="46" class="t-s t-mid">has stopped</text>
+  <text x="681" y="46" class="t-s t-red t-mid">hazard</text>
+  <rect class="kerb" x="10" y="60" width="700" height="6"/>
+  <rect class="road" x="10" y="66" width="700" height="84"/>
+  <!-- position 1 -->
+  <rect class="car" x="30" y="86" width="84" height="44" rx="10"/>
+  <rect class="glass" x="84" y="92" width="14" height="32" rx="4"/>
+  <rect class="glass" x="42" y="93" width="10" height="30" rx="4"/>
+  <!-- position 2 -->
+  <rect class="car" x="220" y="86" width="84" height="44" rx="10"/>
+  <rect class="glass" x="274" y="92" width="14" height="32" rx="4"/>
+  <rect class="glass" x="232" y="93" width="10" height="30" rx="4"/>
+  <!-- position 3 -->
+  <rect class="car" x="560" y="86" width="84" height="44" rx="10"/>
+  <rect class="glass" x="614" y="92" width="14" height="32" rx="4"/>
+  <rect class="glass" x="572" y="93" width="10" height="30" rx="4"/>
+  <!-- hazard -->
+  <rect class="car-c" x="666" y="86" width="30" height="44" rx="5"/>
+  <text x="432" y="98" class="t-s t-inv t-mid">direction of travel</text>
+  <path class="ln-amber" d="M340 116 L524 116" marker-end="url(#a)"/>
+  <!-- guides -->
+  <path class="ln-dash" d="M114 132 L114 158 M304 132 L304 158 M644 132 L644 158"/>
+  <!-- reaction -->
+  <path class="ln-amber" d="M114 160 L114 176 M114 168 L302 168 M302 160 L302 176"/>
+  <text x="208" y="198" class="t-amber t-mid">REACTION distance</text>
+  <text x="208" y="216" class="t-s t-mut t-mid">still at full speed</text>
+  <!-- braking -->
+  <path class="ln-teal" d="M306 160 L306 176 M306 168 L644 168 M644 160 L644 176"/>
+  <text x="475" y="198" class="t-teal t-mid">BRAKING distance</text>
+  <text x="475" y="216" class="t-s t-mut t-mid">brakes on, car slowing down</text>
+  <!-- stopping -->
+  <path class="ln" d="M114 234 L114 250 M114 242 L644 242 M644 234 L644 250"/>
+  <text x="379" y="274" class="t-l t-mid">STOPPING distance = reaction + braking</text>
+</svg>

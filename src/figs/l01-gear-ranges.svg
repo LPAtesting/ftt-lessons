@@ -1,0 +1,42 @@
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg">
+  <title>Speed range of each gear and what each gear is used for</title>
+  <text x="96" y="30" class="t-s t-mut">Speed range (km/h)</text>
+  <text x="414" y="30" class="t-s t-mut">Used for</text>
+  <!-- grid -->
+  <path class="ln-dash" d="M96 44 L96 296 M168 44 L168 296 M240 44 L240 296 M312 44 L312 296 M384 44 L384 296"/>
+  <path class="ln-mut" d="M96 296 L400 296"/>
+  <text x="96" y="316" class="t-s t-mut t-mid">0</text>
+  <text x="168" y="316" class="t-s t-mut t-mid">20</text>
+  <text x="240" y="316" class="t-s t-mut t-mid">40</text>
+  <text x="312" y="316" class="t-s t-mut t-mid">60</text>
+  <text x="384" y="316" class="t-s t-mut t-mid">80</text>
+  <!-- 1st: 10 to 20 -->
+  <text x="16" y="68" class="t-l">1st</text>
+  <text x="16" y="86" class="t-s t-mut">10–20</text>
+  <rect class="f-teal" x="132" y="56" width="36" height="26" rx="4"/>
+  <text x="414" y="66" class="t-s">Moving off from rest, steep slopes,</text>
+  <text x="414" y="84" class="t-s">very slow speed</text>
+  <!-- 2nd: 15 to 35 -->
+  <text x="16" y="118" class="t-l">2nd</text>
+  <text x="16" y="136" class="t-s t-mut">15–35</text>
+  <rect class="f-teal" x="150" y="106" width="72" height="26" rx="4"/>
+  <text x="414" y="116" class="t-s">Low speeds, sharp corners,</text>
+  <text x="414" y="134" class="t-s">steep slopes</text>
+  <!-- 3rd: 30 to 45 -->
+  <text x="16" y="168" class="t-l">3rd</text>
+  <text x="16" y="186" class="t-s t-mut">30–45</text>
+  <rect class="f-teal" x="204" y="156" width="54" height="26" rx="4"/>
+  <text x="414" y="174" class="t-s">Bends, low-gradient slopes</text>
+  <!-- 4th: 40 and upwards -->
+  <text x="16" y="218" class="t-l">4th</text>
+  <text x="16" y="236" class="t-s t-mut">40 and up</text>
+  <path class="f-teal" d="M240 206 L384 206 L398 219 L384 232 L240 232 Z"/>
+  <text x="414" y="224" class="t-s">Cruising</text>
+  <!-- 5th: above 70 -->
+  <text x="16" y="268" class="t-l">5th</text>
+  <text x="16" y="286" class="t-s t-mut">above 70</text>
+  <path class="f-amber" d="M348 256 L384 256 L398 269 L384 282 L348 282 Z"/>
+  <text x="414" y="266" class="t-s">Cruising above 70 km/h</text>
+  <text x="414" y="284" class="t-s">(overdrive, on some cars)</text>
+  <text x="404" y="316" class="t-s t-mut">km/h</text>
+</svg>

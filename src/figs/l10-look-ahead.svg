@@ -1,0 +1,21 @@
+<svg viewBox="0 0 720 236" xmlns="http://www.w3.org/2000/svg">
+  <title>How far to look ahead: a distance in metres of at least three times your speed in km/h</title>
+  <text x="360" y="34" class="t-l t-mid">Look ahead (metres) = at least 3 × your speed (km/h)</text>
+  <text x="150" y="68" class="t-s t-mut t-end">Your speed</text>
+  <text x="170" y="68" class="t-s t-mut">Look at least this far ahead</text>
+  <!-- 30 km/h : 90 m -->
+  <text x="150" y="105" class="t-end">30 km/h</text>
+  <rect class="f-teal-s" x="170" y="86" width="153" height="28" rx="6"/>
+  <text x="246" y="105" class="t-s t-mid">30 × 3</text>
+  <text x="333" y="107" class="t-l t-teal">90 m</text>
+  <!-- 50 km/h : 150 m -->
+  <text x="150" y="151" class="t-end">50 km/h</text>
+  <rect class="f-teal-s" x="170" y="132" width="255" height="28" rx="6"/>
+  <text x="297" y="151" class="t-s t-mid">50 × 3</text>
+  <text x="435" y="153" class="t-l t-teal">150 m</text>
+  <!-- 90 km/h : 270 m -->
+  <text x="150" y="197" class="t-end">90 km/h</text>
+  <rect class="f-teal-s" x="170" y="178" width="459" height="28" rx="6"/>
+  <text x="399" y="197" class="t-s t-mid">90 × 3</text>
+  <text x="639" y="199" class="t-l t-teal">270 m</text>
+</svg>

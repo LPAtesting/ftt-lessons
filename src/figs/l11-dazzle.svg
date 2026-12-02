@@ -1,0 +1,27 @@
+<svg viewBox="0 0 720 312" xmlns="http://www.w3.org/2000/svg">
+  <title>Driver's view at night: an oncoming car's headlights dazzle, so look to the left and follow the edge of the road</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+  </defs>
+  <rect class="road" x="10" y="10" width="700" height="240" rx="10"/>
+  <path class="road-l" d="M80 250 L340 100 L380 100 L640 250 Z"/>
+  <path class="lane" d="M360 104 L360 250"/>
+  <path class="ln-green" d="M338 100 L78 250"/>
+  <path class="ln-green" d="M334 100 L74 250"/>
+  <!-- oncoming car, in the right-hand half -->
+  <circle class="zebra" cx="398" cy="130" r="30"/>
+  <rect class="car-c" x="380" y="108" width="36" height="22" rx="5"/>
+  <circle class="f-amber" cx="387" cy="132" r="7"/>
+  <circle class="f-amber" cx="409" cy="132" r="7"/>
+  <path class="ln-amber" d="M366 150 L350 166 M398 160 L398 180 M430 150 L446 166 M356 130 L338 130 M440 130 L458 130"/>
+  <!-- where to look -->
+  <circle class="ln-green" cx="166" cy="200" r="20"/>
+  <path class="ln-green" d="M340 236 L196 206" marker-end="url(#g)"/>
+  <text x="26" y="132" class="t-inv">✓ Look to your LEFT</text>
+  <text x="26" y="152" class="t-s t-inv">use the edge of the road</text>
+  <text x="26" y="170" class="t-s t-inv">to guide the car</text>
+  <text x="500" y="132" class="t-inv">✕ Do not stare</text>
+  <text x="500" y="152" class="t-s t-inv">into the oncoming headlights</text>
+  <text x="360" y="276" class="t-mid">Dazzled by oncoming headlights: look left, follow the road edge.</text>
+  <text x="360" y="298" class="t-s t-mut t-mid">If the light is blinding: slow down and stop by the side of the road.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Correct braking presses early and firmly then eases off; incorrect braking starts late and keeps pressing harder</title>
+  <!-- panel 1: correct -->
+  <rect class="f-card" x="6" y="6" width="348" height="288" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid t-green">CORRECT</text>
+  <path class="ln-mut" d="M56 66 L56 230 L330 230"/>
+  <text x="34" y="150" class="t-s t-mut t-mid" transform="rotate(-90 34 150)">pedal pressure</text>
+  <text x="56" y="250" class="t-s t-mut">well before the stop</text>
+  <text x="330" y="250" class="t-s t-mut t-end">the stop</text>
+  <path class="ln-green" d="M66 228 C74 130 90 94 112 92 C190 94 262 170 322 224"/>
+  <text x="124" y="78" class="t-s t-green">firm at first</text>
+  <text x="240" y="120" class="t-s t-green">then ease off</text>
+  <text x="180" y="280" class="t-s t-mid">Press early and firmly, then gradually less.</text>
+  <!-- panel 2: incorrect -->
+  <rect class="f-card" x="366" y="6" width="348" height="288" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid t-red">INCORRECT</text>
+  <path class="ln-mut" d="M416 66 L416 230 L690 230"/>
+  <text x="394" y="150" class="t-s t-mut t-mid" transform="rotate(-90 394 150)">pedal pressure</text>
+  <text x="416" y="250" class="t-s t-mut">well before the stop</text>
+  <text x="690" y="250" class="t-s t-mut t-end">the stop</text>
+  <path class="ln-red" d="M426 228 L560 228 C620 226 660 180 682 88"/>
+  <text x="440" y="214" class="t-s t-red">nothing at first</text>
+  <text x="636" y="110" class="t-s t-red t-end">hard, then harder</text>
+  <text x="540" y="280" class="t-s t-mid">Press late, press hard, then harder still.</text>
+</svg>

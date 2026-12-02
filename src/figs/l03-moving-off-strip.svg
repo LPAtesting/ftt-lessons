@@ -1,0 +1,52 @@
+<svg viewBox="0 0 720 316" xmlns="http://www.w3.org/2000/svg">
+  <title>The moving-off sequence in eight numbered steps, from neutral to clutch fully up</title>
+  <text x="360" y="28" class="t-l t-mid">Moving off: eight things, in this order</text>
+  <rect class="f-card" x="12" y="44" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="93" cy="70" r="15"/>
+  <text x="93" y="75" class="t-mid t-inv">1</text>
+  <text x="93" y="108" class="t-mid">Neutral first</text>
+  <text x="93" y="132" class="t-s t-mid">manual: neutral</text>
+  <text x="93" y="150" class="t-s t-mid">automatic: P</text>
+  <rect class="f-card" x="186" y="44" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="267" cy="70" r="15"/>
+  <text x="267" y="75" class="t-mid t-inv">2</text>
+  <text x="267" y="108" class="t-mid">Start the engine</text>
+  <text x="267" y="132" class="t-s t-mid">a little accelerator,</text>
+  <text x="267" y="150" class="t-s t-mid">key to START</text>
+  <rect class="f-card" x="360" y="44" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="441" cy="70" r="15"/>
+  <text x="441" y="75" class="t-mid t-inv">3</text>
+  <text x="441" y="108" class="t-mid">Look, then signal</text>
+  <text x="441" y="132" class="t-s t-mid">check in front and</text>
+  <text x="441" y="150" class="t-s t-mid">behind, then signal</text>
+  <rect class="f-card" x="534" y="44" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="615" cy="70" r="15"/>
+  <text x="615" y="75" class="t-mid t-inv">4</text>
+  <text x="615" y="108" class="t-mid">Clutch down, 1st</text>
+  <text x="615" y="132" class="t-s t-mid">left foot fully down,</text>
+  <text x="615" y="150" class="t-s t-mid">engage 1st gear</text>
+  <rect class="f-card" x="12" y="180" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="93" cy="206" r="15"/>
+  <text x="93" y="211" class="t-mid t-inv">5</text>
+  <text x="93" y="244" class="t-mid">Biting point</text>
+  <text x="93" y="268" class="t-s t-mid">revs drop slightly:</text>
+  <text x="93" y="286" class="t-s t-mid">hold the half-clutch</text>
+  <rect class="f-card" x="186" y="180" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="267" cy="206" r="15"/>
+  <text x="267" y="211" class="t-mid t-inv">6</text>
+  <text x="267" y="244" class="t-mid">Blind spots</text>
+  <text x="267" y="268" class="t-s t-mid">glance over your</text>
+  <text x="267" y="286" class="t-s t-mid">shoulder</text>
+  <rect class="f-card" x="360" y="180" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="441" cy="206" r="15"/>
+  <text x="441" y="211" class="t-mid t-inv">7</text>
+  <text x="441" y="244" class="t-mid">Handbrake off</text>
+  <text x="441" y="268" class="t-s t-mid">only now, while the</text>
+  <text x="441" y="286" class="t-s t-mid">clutch is biting</text>
+  <rect class="f-card" x="534" y="180" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="615" cy="206" r="15"/>
+  <text x="615" y="211" class="t-mid t-inv">8</text>
+  <text x="615" y="244" class="t-mid">Clutch fully up</text>
+  <text x="615" y="268" class="t-s t-mid">at walking speed,</text>
+  <text x="615" y="286" class="t-s t-mid">then accelerate</text>
+</svg>

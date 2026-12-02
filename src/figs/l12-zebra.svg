@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
+  <title>A zebra crossing with zig-zag lines before it: inside the zig-zag area do not park, overtake or accelerate</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="348" rx="14"/>
+  <rect class="pave" x="24" y="16" width="52" height="328"/>
+  <rect class="kerb" x="76" y="16" width="4" height="328"/>
+  <rect class="road" x="80" y="16" width="160" height="328"/>
+  <rect class="kerb" x="240" y="16" width="4" height="328"/>
+  <rect class="pave" x="244" y="16" width="52" height="328"/>
+  <!-- zebra stripes -->
+  <rect class="zebra" x="86" y="94" width="12" height="36"/>
+  <rect class="zebra" x="106" y="94" width="12" height="36"/>
+  <rect class="zebra" x="126" y="94" width="12" height="36"/>
+  <rect class="zebra" x="146" y="94" width="12" height="36"/>
+  <rect class="zebra" x="166" y="94" width="12" height="36"/>
+  <rect class="zebra" x="186" y="94" width="12" height="36"/>
+  <rect class="zebra" x="206" y="94" width="12" height="36"/>
+  <rect class="zebra" x="226" y="94" width="12" height="36"/>
+  <!-- stop lines -->
+  <path class="lane-solid" d="M82 142 L158 142"/>
+  <path class="lane-solid" d="M162 84 L238 84"/>
+  <!-- zig-zag lines: your approach (below) and the opposite approach (above) -->
+  <path class="lane-solid" d="M86 154 L96 168 L86 182 L96 196 L86 210 L96 224 L86 238 L96 252 L86 266 L96 280 L86 294 L96 308 L86 322 L96 336"/>
+  <path class="lane-solid" d="M155 154 L165 168 L155 182 L165 196 L155 210 L165 224 L155 238 L165 252 L155 266 L165 280 L155 294 L165 308 L155 322 L165 336"/>
+  <path class="lane-solid" d="M234 22 L224 36 L234 50 L224 64 L234 76"/>
+  <path class="lane-solid" d="M165 22 L155 36 L165 50 L155 64 L165 76"/>
+  <!-- pedestrian on the crossing -->
+  <ellipse class="car-b" cx="200" cy="112" rx="6" ry="10"/>
+  <circle class="glass" cx="200" cy="112" r="4.5"/>
+  <path class="ln-amber" d="M188 112 L166 112" marker-end="url(#a)"/>
+  <!-- you -->
+  <rect class="car" x="103" y="238" width="44" height="84" rx="10"/>
+  <rect class="glass" x="109" y="254" width="32" height="14" rx="4"/>
+  <rect class="glass" x="109" y="298" width="32" height="10" rx="4"/>
+  <!-- bracket for the zig-zag area -->
+  <path class="ln" d="M66 154 L58 154 L58 336 L66 336"/>
+  <text x="46" y="245" class="t-s t-mid" transform="rotate(-90 46 245)">zig-zag area</text>
+  <!-- right column -->
+  <text x="318" y="46" class="t-l">Zebra crossing</text>
+  <text x="318" y="68" class="t-s t-mut">Pedestrians have the right of way.</text>
+  <text x="318" y="102">Inside the zig-zag area, do NOT:</text>
+  <rect class="f-red-s" x="318" y="114" width="386" height="40" rx="8"/>
+  <path class="ln-red" d="M334 126 L350 142 M350 126 L334 142"/>
+  <text x="366" y="141" class="t-l">PARK</text>
+  <rect class="f-red-s" x="318" y="162" width="386" height="40" rx="8"/>
+  <path class="ln-red" d="M334 174 L350 190 M350 174 L334 190"/>
+  <text x="366" y="189" class="t-l">OVERTAKE</text>
+  <rect class="f-red-s" x="318" y="210" width="386" height="40" rx="8"/>
+  <path class="ln-red" d="M334 222 L350 238 M350 222 L334 238"/>
+  <text x="366" y="237" class="t-l">ACCELERATE</text>
+  <rect class="f-green-s" x="318" y="268" width="386" height="66" rx="8"/>
+  <text x="332" y="294">DO slow down and look for pedestrians.</text>
+  <text x="332" y="318" class="t-s">If you must stop, stop well before the stop line.</text>
+</svg>

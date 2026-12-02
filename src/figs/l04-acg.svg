@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 248" xmlns="http://www.w3.org/2000/svg">
+  <title>The footwork of every gear change: accelerator off, clutch down, gear, then clutch up slowly with the accelerator</title>
+  <text x="360" y="30" class="t-l t-mid">Every gear change: A, C, G</text>
+  <rect class="f-card" x="12" y="46" width="162" height="150" rx="12"/>
+  <text x="93" y="88" class="t-xl t-mid t-teal">A</text>
+  <text x="93" y="120" class="t-mid">Accelerator OFF</text>
+  <text x="93" y="146" class="t-s t-mid">lift your right foot</text>
+  <text x="93" y="164" class="t-s t-mid">(together with C)</text>
+  <rect class="f-card" x="186" y="46" width="162" height="150" rx="12"/>
+  <text x="267" y="88" class="t-xl t-mid t-teal">C</text>
+  <text x="267" y="120" class="t-mid">Clutch DOWN</text>
+  <text x="267" y="146" class="t-s t-mid">left foot, quickly</text>
+  <text x="267" y="164" class="t-s t-mid">and fully</text>
+  <rect class="f-card" x="360" y="46" width="162" height="150" rx="12"/>
+  <text x="441" y="88" class="t-xl t-mid t-teal">G</text>
+  <text x="441" y="120" class="t-mid">Gear lever</text>
+  <text x="441" y="146" class="t-s t-mid">move it to the</text>
+  <text x="441" y="164" class="t-s t-mid">new gear</text>
+  <rect class="f-card" x="534" y="46" width="162" height="150" rx="12"/>
+  <text x="615" y="88" class="t-xl t-mid t-amber">then</text>
+  <text x="615" y="120" class="t-mid">Clutch UP slowly</text>
+  <text x="615" y="146" class="t-s t-mid">and press the</text>
+  <text x="615" y="164" class="t-s t-mid">accelerator again</text>
+  <text x="360" y="226" class="t-s t-mid t-mut">Eyes on the road the whole time. Never look down at the lever or your feet.</text>
+</svg>

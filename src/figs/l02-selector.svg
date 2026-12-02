@@ -1,0 +1,32 @@
+<svg viewBox="0 0 720 324" xmlns="http://www.w3.org/2000/svg">
+  <title>Automatic selector positions P, R, N, D and L, with the use of each</title>
+  <rect class="f-grey-s" x="24" y="16" width="72" height="292" rx="36"/>
+  <!-- P -->
+  <circle class="f-teal" cx="60" cy="52" r="21"/>
+  <text x="60" y="58" class="t-l t-mid t-inv">P</text>
+  <text x="116" y="58" class="t-l">Park</text>
+  <text x="290" y="48" class="t-s">Start the engine with the selector here.</text>
+  <text x="290" y="66" class="t-s t-mut">Handbrake on first.</text>
+  <!-- R -->
+  <circle class="f-card" cx="60" cy="106" r="21"/>
+  <text x="60" y="112" class="t-l t-mid">R</text>
+  <text x="116" y="112" class="t-l">Reverse</text>
+  <text x="290" y="111" class="t-s">The car moves backwards.</text>
+  <!-- N -->
+  <circle class="f-card" cx="60" cy="160" r="21"/>
+  <text x="60" y="166" class="t-l t-mid">N</text>
+  <text x="116" y="166" class="t-l">Neutral</text>
+  <text x="290" y="165" class="t-s">No drive, like neutral in a manual car.</text>
+  <!-- D -->
+  <circle class="f-card" cx="60" cy="214" r="21"/>
+  <text x="60" y="220" class="t-l t-mid">D</text>
+  <text x="116" y="220" class="t-l">Drive</text>
+  <text x="290" y="210" class="t-s">Normal driving. Release the brakes and press the</text>
+  <text x="290" y="228" class="t-s">accelerator: the car changes gear by itself.</text>
+  <!-- L -->
+  <circle class="f-amber-s" cx="60" cy="268" r="21"/>
+  <text x="60" y="274" class="t-l t-mid">L</text>
+  <text x="116" y="274" class="t-l">Lock-up or Hold</text>
+  <text x="290" y="264" class="t-s">Holds a low gear and overrides the automatic.</text>
+  <text x="290" y="282" class="t-s t-mut">Long steep downhill, or heavy slow traffic.</text>
+</svg>

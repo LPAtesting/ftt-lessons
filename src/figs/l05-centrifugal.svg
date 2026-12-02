@@ -1,0 +1,46 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
+  <title>Centrifugal force pushes a car outward in a bend, and a chart of the appropriate and the dangerous speed for six turning radii</title>
+  <defs>
+    <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <!-- left: the force -->
+  <rect class="f-card" x="6" y="6" width="300" height="348" rx="14"/>
+  <text x="156" y="34" class="t-l t-mid">The push in a bend</text>
+  <path class="road" d="M180 330 A150 150 0 0 0 30 180 L30 100 A230 230 0 0 1 260 330 Z"/>
+  <path class="lane" d="M220 330 A190 190 0 0 0 30 140"/>
+  <g transform="translate(150.2,209.8) rotate(-45)">
+    <rect class="car" x="-13" y="-25" width="26" height="50" rx="6"/>
+    <rect class="glass" x="-9" y="-17" width="18" height="9" rx="3"/>
+    <rect class="glass" x="-9" y="12" width="18" height="6" rx="3"/>
+  </g>
+  <path class="ln-amber" d="M166 194 L216 144" marker-end="url(#am)"/>
+  <text x="294" y="72" class="t-amber t-end">Centrifugal force</text>
+  <text x="294" y="90" class="t-s t-end">pushes the car OUTWARD</text>
+  <text x="38" y="276" class="t-s">More speed or a</text>
+  <text x="38" y="294" class="t-s">sharper bend =</text>
+  <text x="38" y="312" class="t-s">a stronger push</text>
+  <!-- right: the chart -->
+  <rect class="f-card" x="316" y="6" width="398" height="348" rx="14"/>
+  <text x="515" y="30" class="t-mid">Speed for each bend radius (km/h)</text>
+  <text x="330" y="52" class="t-s t-mut">radius</text>
+  <text x="330" y="83" class="t-s">10 m</text>
+  <rect class="f-green" x="384" y="62" width="57" height="14"/><text x="447" y="74" class="t-s t-green">15</text>
+  <rect class="f-red" x="384" y="79" width="95" height="14"/><text x="485" y="91" class="t-s t-red">25</text>
+  <text x="330" y="125" class="t-s">20 m</text>
+  <rect class="f-green" x="384" y="104" width="95" height="14"/><text x="485" y="116" class="t-s t-green">25</text>
+  <rect class="f-red" x="384" y="121" width="133" height="14"/><text x="523" y="133" class="t-s t-red">35</text>
+  <text x="330" y="167" class="t-s">30 m</text>
+  <rect class="f-green" x="384" y="146" width="114" height="14"/><text x="504" y="158" class="t-s t-green">30</text>
+  <rect class="f-red" x="384" y="163" width="152" height="14"/><text x="542" y="175" class="t-s t-red">40</text>
+  <text x="330" y="209" class="t-s">40 m</text>
+  <rect class="f-green" x="384" y="188" width="133" height="14"/><text x="523" y="200" class="t-s t-green">35</text>
+  <rect class="f-red" x="384" y="205" width="171" height="14"/><text x="561" y="217" class="t-s t-red">45</text>
+  <text x="330" y="251" class="t-s">50 m</text>
+  <rect class="f-green" x="384" y="230" width="152" height="14"/><text x="542" y="242" class="t-s t-green">40</text>
+  <rect class="f-red" x="384" y="247" width="190" height="14"/><text x="580" y="259" class="t-s t-red">50</text>
+  <text x="330" y="293" class="t-s">100 m</text>
+  <rect class="f-green" x="384" y="272" width="190" height="14"/><text x="580" y="284" class="t-s t-green">50</text>
+  <rect class="f-red" x="384" y="289" width="266" height="14"/><text x="656" y="301" class="t-s t-red">70</text>
+  <rect class="f-green" x="384" y="322" width="14" height="14"/><text x="404" y="334" class="t-s">appropriate speed</text>
+  <rect class="f-red" x="540" y="322" width="14" height="14"/><text x="560" y="334" class="t-s">dangerous speed</text>
+</svg>

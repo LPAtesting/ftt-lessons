@@ -1,0 +1,39 @@
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg">
+  <title>Foot-brake failure: the four steps in order, hazard lights and move over, handbrake, change down to 2nd gear, switch off the engine</title>
+  <text x="360" y="30" class="t-l t-mid">The footbrake fails: four steps, in this order</text>
+  <!-- step 1 -->
+  <rect class="f-amber-s" x="12" y="46" width="156" height="172" rx="14"/>
+  <circle class="f-amber" cx="90" cy="78" r="17"/>
+  <text x="90" y="84" class="t-l t-inv t-mid">1</text>
+  <text x="90" y="124" class="t-mid">Hazard lights</text>
+  <text x="90" y="150" class="t-s t-mid">Switch them on and</text>
+  <text x="90" y="168" class="t-s t-mid">move safely to the</text>
+  <text x="90" y="186" class="t-s t-mid">side of the road</text>
+  <path class="f-mut" d="M171 124 L185 132 L171 140 Z"/>
+  <!-- step 2 -->
+  <rect class="f-teal-s" x="188" y="46" width="156" height="172" rx="14"/>
+  <circle class="f-teal" cx="266" cy="78" r="17"/>
+  <text x="266" y="84" class="t-l t-inv t-mid">2</text>
+  <text x="266" y="124" class="t-mid">Handbrake</text>
+  <text x="266" y="150" class="t-s t-mid">Apply it. It works</text>
+  <text x="266" y="168" class="t-s t-mid">on the two rear</text>
+  <text x="266" y="186" class="t-s t-mid">wheels only</text>
+  <path class="f-mut" d="M347 124 L361 132 L347 140 Z"/>
+  <!-- step 3 -->
+  <rect class="f-teal-s" x="364" y="46" width="156" height="172" rx="14"/>
+  <circle class="f-teal" cx="442" cy="78" r="17"/>
+  <text x="442" y="84" class="t-l t-inv t-mid">3</text>
+  <text x="442" y="124" class="t-mid">Change down</text>
+  <text x="442" y="150" class="t-s t-mid">Quickly, preferably</text>
+  <text x="442" y="168" class="t-s t-mid">to 2nd gear, then</text>
+  <text x="442" y="186" class="t-s t-mid">release the clutch</text>
+  <path class="f-mut" d="M523 124 L537 132 L523 140 Z"/>
+  <!-- step 4 -->
+  <rect class="f-grey-s" x="540" y="46" width="168" height="172" rx="14"/>
+  <circle class="f-ink" cx="624" cy="78" r="17"/>
+  <text x="624" y="84" class="t-l t-inv t-mid">4</text>
+  <text x="624" y="124" class="t-mid">Engine off</text>
+  <text x="624" y="150" class="t-s t-mid">Switch off the</text>
+  <text x="624" y="168" class="t-s t-mid">engine</text>
+  <text x="360" y="250" class="t-mid t-teal">Two things slow the car: the handbrake and the engine brake</text>
+</svg>

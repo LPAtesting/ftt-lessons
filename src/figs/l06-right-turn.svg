@@ -1,0 +1,58 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg">
+  <title>Turning right at a traffic-light junction, with the seven points a to g along the path</title>
+  <defs>
+    <marker id="w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="408" rx="14"/>
+  <rect class="road" x="178" y="14" width="144" height="392"/>
+  <rect class="road" x="14" y="90" width="446" height="120"/>
+  <!-- lane markings -->
+  <path class="lane-solid" d="M250 216 L250 406 M250 14 L250 84 M14 150 L172 150 M328 150 L460 150"/>
+  <path class="lane" d="M214 222 L214 406 M286 216 L286 406 M214 14 L214 84 M286 14 L286 84"/>
+  <path class="lane" d="M14 120 L172 120 M14 180 L172 180 M356 120 L460 120 M356 180 L460 180"/>
+  <path class="lane-solid" d="M178 216 L250 216"/>
+  <!-- pedestrian crossing on the road you turn into -->
+  <rect class="zebra" x="330" y="96" width="18" height="10"/>
+  <rect class="zebra" x="330" y="116" width="18" height="10"/>
+  <rect class="zebra" x="330" y="136" width="18" height="10"/>
+  <rect class="zebra" x="330" y="156" width="18" height="10"/>
+  <rect class="zebra" x="330" y="176" width="18" height="10"/>
+  <rect class="zebra" x="330" y="196" width="18" height="10"/>
+  <!-- oncoming vehicle -->
+  <g transform="translate(268,50) rotate(180)">
+    <rect class="car-b" x="-13" y="-26" width="26" height="52" rx="6"/>
+    <rect class="glass" x="-9" y="-18" width="18" height="9" rx="3"/>
+    <rect class="glass" x="-9" y="13" width="18" height="6" rx="3"/>
+  </g>
+  <!-- your path -->
+  <path class="lane-solid" d="M196 404 L196 346 C196 326 232 326 232 304 L232 190 C232 150 262 135 300 135 L446 135" marker-end="url(#w)"/>
+  <circle class="car" cx="196" cy="390" r="12"/><text x="196" y="395" class="t-inv t-mid">a</text>
+  <circle class="car" cx="196" cy="356" r="12"/><text x="196" y="361" class="t-inv t-mid">b</text>
+  <circle class="car" cx="214" cy="325" r="12"/><text x="214" y="330" class="t-inv t-mid">c</text>
+  <circle class="car" cx="232" cy="284" r="12"/><text x="232" y="289" class="t-inv t-mid">d</text>
+  <circle class="car" cx="232" cy="238" r="12"/><text x="232" y="243" class="t-inv t-mid">e</text>
+  <circle class="car" cx="240" cy="160" r="12"/><text x="240" y="165" class="t-inv t-mid">f</text>
+  <circle class="car" cx="404" cy="135" r="12"/><text x="404" y="140" class="t-inv t-mid">g</text>
+  <!-- notes on the picture -->
+  <text x="22" y="40" class="t-amber">Give way to</text>
+  <text x="22" y="60" class="t-amber">oncoming traffic</text>
+  <text x="22" y="300" class="t-s t-mut">Take the lane the</text>
+  <text x="22" y="318" class="t-s t-mut">road markings show</text>
+  <text x="22" y="336" class="t-s t-mut">for turning right</text>
+  <text x="334" y="236" class="t-s">Pedestrians may be</text>
+  <text x="334" y="254" class="t-s">crossing here</text>
+  <!-- the steps -->
+  <text x="478" y="44" class="t-l">Turning right: a to g</text>
+  <text x="478" y="78" class="t-teal">a</text><text x="500" y="78" class="t-s">Check front and rear</text>
+  <text x="478" y="104" class="t-teal">b</text><text x="500" y="104" class="t-s">Signal right early</text>
+  <text x="478" y="130" class="t-teal">c</text><text x="500" y="130" class="t-s">Right blind spot, then take</text>
+  <text x="500" y="148" class="t-s">the right-turn lane</text>
+  <text x="478" y="174" class="t-teal">d</text><text x="500" y="174" class="t-s">Slow down</text>
+  <text x="478" y="200" class="t-teal">e</text><text x="500" y="200" class="t-s">Light against you: stop</text>
+  <text x="500" y="218" class="t-s">behind the stop line</text>
+  <text x="478" y="244" class="t-teal">f</text><text x="500" y="244" class="t-s">Creep to the centre, give</text>
+  <text x="500" y="262" class="t-s">way to oncoming traffic.</text>
+  <text x="500" y="280" class="t-s">Go when safe or on the green</text>
+  <text x="500" y="298" class="t-s">arrow. Watch pedestrians.</text>
+  <text x="478" y="324" class="t-teal">g</text><text x="500" y="324" class="t-s">Speed up again</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg">
+  <title>Engine brake strength by gear: strongest in 1st gear and weakest in 5th</title>
+  <text x="360" y="28" class="t-l t-mid">Engine brake: the lower the gear, the stronger</text>
+  <text x="118" y="67" class="t-end">1st gear</text>
+  <rect class="f-teal" x="130" y="48" width="300" height="28" rx="5"/>
+  <text x="442" y="67" class="t-s">short, steep slope + footbrake</text>
+  <text x="118" y="109" class="t-end">2nd gear</text>
+  <rect class="f-teal" x="130" y="90" width="235" height="28" rx="5"/>
+  <text x="377" y="109" class="t-s">steep slope</text>
+  <text x="118" y="151" class="t-end">3rd gear</text>
+  <rect class="f-teal" x="130" y="132" width="170" height="28" rx="5"/>
+  <text x="312" y="151" class="t-s">gradual slope</text>
+  <text x="118" y="193" class="t-end">4th gear</text>
+  <rect class="f-mut" x="130" y="174" width="100" height="28" rx="5"/>
+  <text x="242" y="193" class="t-s">little engine brake</text>
+  <text x="118" y="235" class="t-end">5th gear</text>
+  <rect class="f-mut" x="130" y="216" width="55" height="28" rx="5"/>
+  <text x="197" y="235" class="t-s">least engine brake</text>
+  <text x="130" y="276" class="t-s t-mut">Bar lengths are a sketch to show the order, not measurements.</text>
+</svg>

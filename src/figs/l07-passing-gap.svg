@@ -1,0 +1,38 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg">
+  <title>Side gap to leave when passing: at least 1.5 metres from a moving vehicle or cyclist, about 1 metre from a parked vehicle, at least 0.5 metres from a fixed obstacle</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <!-- left: you passing B -->
+  <rect class="f-card" x="6" y="6" width="290" height="268" rx="14"/>
+  <rect class="road" x="30" y="22" width="242" height="236"/>
+  <path class="lane" d="M151 26 L151 96"/>
+  <path class="lane" d="M151 186 L151 216"/>
+  <rect class="car-b" x="62" y="112" width="44" height="84" rx="10"/>
+  <rect class="glass" x="68" y="128" width="32" height="14" rx="3"/>
+  <rect class="glass" x="68" y="170" width="32" height="10" rx="3"/>
+  <text x="84" y="163" class="t-mid">B</text>
+  <rect class="car" x="196" y="86" width="44" height="84" rx="10"/>
+  <rect class="glass" x="202" y="102" width="32" height="14" rx="3"/>
+  <rect class="glass" x="202" y="144" width="32" height="10" rx="3"/>
+  <text x="218" y="137" class="t-inv t-mid">A</text>
+  <text x="151" y="124" class="t-s t-inv t-mid">at least</text>
+  <text x="151" y="144" class="t-l t-inv t-mid">1.5 m</text>
+  <path class="ln-amber" d="M112 156 L190 156" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="151" y="244" class="t-s t-inv t-mid">A = you, overtaking B</text>
+  <!-- right: bars -->
+  <text x="320" y="40" class="t-l">Gap to leave when you pass</text>
+  <text x="320" y="82">A moving vehicle</text>
+  <rect class="f-teal" x="470" y="68" width="150" height="18" rx="4"/>
+  <text x="630" y="82" class="t-teal">1.5 m</text>
+  <text x="320" y="124">A cyclist</text>
+  <rect class="f-teal" x="470" y="110" width="150" height="18" rx="4"/>
+  <text x="630" y="124" class="t-teal">1.5 m</text>
+  <text x="320" y="166">A parked vehicle</text>
+  <rect class="f-amber" x="470" y="152" width="100" height="18" rx="4"/>
+  <text x="580" y="166" class="t-amber">about 1 m</text>
+  <text x="320" y="208">A fixed obstacle</text>
+  <rect class="f-mut" x="470" y="194" width="50" height="18" rx="4"/>
+  <text x="530" y="208" class="t-mut">0.5 m</text>
+  <text x="320" y="250" class="t-s t-mut">Handbook pages 90, 91 and 97.</text>
+</svg>

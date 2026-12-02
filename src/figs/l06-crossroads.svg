@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>An uncontrolled cross road: vehicle A gives way to vehicle B, which is coming from A's right</title>
+  <defs>
+    <marker id="w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="328" rx="14"/>
+  <rect class="road" x="150" y="14" width="100" height="312"/>
+  <rect class="road" x="14" y="120" width="376" height="100"/>
+  <path class="lane" d="M200 14 L200 116 M200 226 L200 326 M14 170 L146 170 M254 170 L390 170"/>
+  <!-- A: you, heading up -->
+  <g transform="translate(175,274)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="175" y="280" class="t-inv t-mid">A</text>
+  <!-- B: from A's right, heading left -->
+  <g transform="translate(322,195) rotate(-90)">
+    <rect class="car-b" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="324" y="200" class="t-inv t-mid">B</text>
+  <path class="lane-solid" d="M282 195 L112 195" marker-end="url(#w)"/>
+  <text x="410" y="46" class="t-l">Uncontrolled cross road</text>
+  <text x="410" y="72" class="t-s t-mut">No lights, no STOP or GIVE WAY sign.</text>
+  <text x="410" y="108" >Rule: give way to the vehicle</text>
+  <text x="410" y="128" >coming from your RIGHT</text>
+  <text x="410" y="172" class="t-amber">B goes first</text>
+  <text x="410" y="192" class="t-s">B is coming from A's right-hand side.</text>
+  <text x="410" y="236" class="t-teal">A (you) gives way</text>
+  <text x="410" y="256" class="t-s">A waits, then crosses when it is clear.</text>
+</svg>

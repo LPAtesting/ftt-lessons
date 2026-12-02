@@ -1,0 +1,31 @@
+<svg viewBox="0 0 720 336" xmlns="http://www.w3.org/2000/svg">
+  <title>Rear-wheel skid seen from above: the rear slides left, so the driver lifts off the accelerator, does not brake, and steers left, in the direction of the skid</title>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+  </defs>
+  <rect class="kerb" x="24" y="14" width="6" height="308"/>
+  <rect class="road" x="30" y="14" width="280" height="308"/>
+  <g transform="translate(180,176) rotate(20)">
+    <rect class="tyre" x="-35" y="29" width="11" height="26" rx="3"/>
+    <rect class="tyre" x="24" y="29" width="11" height="26" rx="3"/>
+    <rect class="tyre" x="-35" y="-57" width="11" height="26" rx="3" transform="rotate(-30 -29.5 -44)"/>
+    <rect class="tyre" x="24" y="-57" width="11" height="26" rx="3" transform="rotate(-30 29.5 -44)"/>
+    <rect class="car" x="-27" y="-67" width="54" height="134" rx="12"/>
+    <rect class="glass" x="-20" y="-41" width="40" height="18" rx="4"/>
+    <rect class="glass" x="-20" y="31" width="40" height="13" rx="4"/>
+  </g>
+  <path class="ln-green" d="M236 72 L150 72" marker-end="url(#g)"/>
+  <text x="192" y="54" class="t-inv t-mid">Steer LEFT</text>
+  <path class="ln-red" d="M124 268 L58 268" marker-end="url(#r)"/>
+  <text x="48" y="296" class="t-inv">Rear slides LEFT</text>
+  <text x="336" y="44" class="t-l">The rear of the car skids sideways</text>
+  <text x="336" y="88" class="t-green">1. Foot OFF the accelerator at once</text>
+  <text x="336" y="132" class="t-red">2. NEVER brake</text>
+  <text x="336" y="152" class="t-s t-mut">no brakes while you are correcting a skid</text>
+  <text x="336" y="196" class="t-teal">3. Steer in the direction of the skid</text>
+  <text x="336" y="216" class="t-s t-mut">rear slides left: steer left</text>
+  <text x="336" y="234" class="t-s t-mut">rear slides right: steer right</text>
+  <text x="336" y="280" class="t-s">Sand or pebbles make side slipping more likely:</text>
+  <text x="336" y="298" class="t-s">no hard acceleration, braking or sharp steering.</text>
+</svg>

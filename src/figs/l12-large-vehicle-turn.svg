@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>A large vehicle swings right before turning left and swings left before turning right or making a U-turn; do not pass on the side it is turning into</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <!-- panel A: turning left -->
+  <rect class="f-card" x="6" y="6" width="348" height="388" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid">Turning LEFT</text>
+  <rect class="road" x="130" y="50" width="120" height="290"/>
+  <rect class="road" x="24" y="60" width="108" height="60"/>
+  <path class="lane" d="M190 128 L190 340"/>
+  <rect class="f-red-s" x="134" y="124" width="54" height="114" rx="6"/>
+  <path class="ln-red" d="M146 162 L176 202 M176 162 L146 202"/>
+  <rect class="car-b" x="200" y="156" width="34" height="76" rx="4"/>
+  <rect class="car-b" x="201" y="128" width="32" height="26" rx="5"/>
+  <rect class="glass" x="205" y="132" width="24" height="8" rx="3"/>
+  <path class="ln-amber" d="M217 122 C217 96, 196 90, 150 90 L54 90" marker-end="url(#a)"/>
+  <rect class="car" x="139" y="250" width="44" height="84" rx="10"/>
+  <rect class="glass" x="145" y="266" width="32" height="14" rx="4"/>
+  <rect class="glass" x="145" y="310" width="32" height="10" rx="4"/>
+  <text x="258" y="172" class="t-s">lorry swings</text>
+  <text x="258" y="192" class="t-amber">RIGHT</text>
+  <text x="258" y="210" class="t-s">first</text>
+  <text x="122" y="170" class="t-s t-red t-end">danger zone:</text>
+  <text x="122" y="188" class="t-s t-red t-end">do not pass</text>
+  <text x="122" y="206" class="t-s t-red t-end">on its left</text>
+  <text x="122" y="288" class="t-end t-teal">YOU:</text>
+  <text x="122" y="306" class="t-s t-end">stay back</text>
+  <text x="180" y="366" class="t-mid">It swings RIGHT, then turns LEFT</text>
+  <text x="180" y="386" class="t-s t-mut t-mid">The gap on its left closes as it turns.</text>
+  <!-- panel B: turning right or U-turn -->
+  <rect class="f-card" x="366" y="6" width="348" height="388" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid">Turning RIGHT or U-turn</text>
+  <rect class="road" x="470" y="50" width="120" height="290"/>
+  <rect class="road" x="588" y="60" width="108" height="60"/>
+  <path class="lane" d="M530 128 L530 340"/>
+  <rect class="f-red-s" x="532" y="124" width="54" height="114" rx="6"/>
+  <path class="ln-red" d="M544 162 L574 202 M574 162 L544 202"/>
+  <rect class="car-b" x="486" y="156" width="34" height="76" rx="4"/>
+  <rect class="car-b" x="487" y="128" width="32" height="26" rx="5"/>
+  <rect class="glass" x="491" y="132" width="24" height="8" rx="3"/>
+  <path class="ln-amber" d="M503 122 C503 96, 524 90, 570 90 L666 90" marker-end="url(#a)"/>
+  <rect class="car" x="537" y="250" width="44" height="84" rx="10"/>
+  <rect class="glass" x="543" y="266" width="32" height="14" rx="4"/>
+  <rect class="glass" x="543" y="310" width="32" height="10" rx="4"/>
+  <text x="462" y="172" class="t-s t-end">lorry swings</text>
+  <text x="462" y="192" class="t-amber t-end">LEFT</text>
+  <text x="462" y="210" class="t-s t-end">first</text>
+  <text x="598" y="170" class="t-s t-red">danger zone:</text>
+  <text x="598" y="188" class="t-s t-red">do not pass</text>
+  <text x="598" y="206" class="t-s t-red">on its right</text>
+  <text x="598" y="288" class="t-teal">YOU:</text>
+  <text x="598" y="306" class="t-s">stay back</text>
+  <text x="540" y="366" class="t-mid">It swings LEFT, then turns RIGHT</text>
+  <text x="540" y="386" class="t-s t-mut t-mid">U-turn: the same. It swings LEFT first.</text>
+</svg>

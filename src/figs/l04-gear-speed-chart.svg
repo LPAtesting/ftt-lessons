@@ -1,0 +1,38 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Approximate speed range of each gear, with the change-up speeds 15 to 20, 30 to 35, 40 to 45 and 50 to 65 km/h</title>
+  <defs>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+  </defs>
+  <text x="360" y="26" class="t-l t-mid">Roughly which gear at which speed</text>
+  <text x="100" y="58" class="t-s t-end t-mut">km/h</text>
+  <text x="250" y="58" class="t-s t-mid">15–20</text>
+  <path class="ln-dash" d="M230 66 L230 262"/>
+  <path class="ln-dash" d="M270 66 L270 262"/>
+  <text x="370" y="58" class="t-s t-mid">30–35</text>
+  <path class="ln-dash" d="M350 66 L350 262"/>
+  <path class="ln-dash" d="M390 66 L390 262"/>
+  <text x="450" y="58" class="t-s t-mid">40–45</text>
+  <path class="ln-dash" d="M430 66 L430 262"/>
+  <path class="ln-dash" d="M470 66 L470 262"/>
+  <text x="570" y="58" class="t-s t-mid">50–65</text>
+  <path class="ln-dash" d="M510 66 L510 262"/>
+  <path class="ln-dash" d="M630 66 L630 262"/>
+  <text x="100" y="91" class="t-end">1st gear</text>
+  <rect class="f-teal" x="110" y="72" width="120" height="26"/>
+  <rect class="f-amber" x="230" y="72" width="40" height="26"/>
+  <text x="100" y="129" class="t-end">2nd gear</text>
+  <rect class="f-teal" x="230" y="110" width="120" height="26"/>
+  <rect class="f-amber" x="350" y="110" width="40" height="26"/>
+  <text x="100" y="167" class="t-end">3rd gear</text>
+  <rect class="f-teal" x="350" y="148" width="80" height="26"/>
+  <rect class="f-amber" x="430" y="148" width="40" height="26"/>
+  <text x="100" y="205" class="t-end">4th gear</text>
+  <rect class="f-teal" x="430" y="186" width="80" height="26"/>
+  <rect class="f-amber" x="510" y="186" width="120" height="26"/>
+  <text x="100" y="243" class="t-end">5th gear</text>
+  <rect class="f-teal" x="510" y="224" width="170" height="26"/>
+  <path class="ln-teal" d="M680 237 L704 237" marker-end="url(#t)"/>
+  <text x="595" y="242" class="t-s t-mid t-inv">cruising</text>
+  <rect class="f-amber" x="110" y="276" width="16" height="14"/>
+  <text x="134" y="288" class="t-s">Amber = the speed band where you change up to the next gear</text>
+</svg>

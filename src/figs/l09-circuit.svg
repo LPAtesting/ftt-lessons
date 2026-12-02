@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg">
+  <title>The five parts of a driving circuit: crank-shaped course, S-shaped course, parallel parking lot, perpendicular parking lot, directional change lot</title>
+  <rect class="f-card" x="12" y="8" width="132" height="204" rx="14"/>
+  <rect class="f-card" x="153" y="8" width="132" height="204" rx="14"/>
+  <rect class="f-card" x="294" y="8" width="132" height="204" rx="14"/>
+  <rect class="f-card" x="435" y="8" width="132" height="204" rx="14"/>
+  <rect class="f-card" x="576" y="8" width="132" height="204" rx="14"/>
+  <rect class="pave" x="28" y="18" width="100" height="140"/>
+  <path class="road" d="M42 158 L42 78 L92 78 L92 18 L116 18 L116 102 L66 102 L66 158 Z"/>
+  <rect class="car" x="47" y="116" width="14" height="26" rx="4"/>
+  <text x="78" y="178" class="t-mid">Crank-shaped</text><text x="78" y="198" class="t-mid">course</text>
+  <rect class="pave" x="161" y="18" width="116" height="140"/>
+  <path class="road" d="M169 88 A30 30 0 0 1 229 88 L209 88 A10 10 0 0 0 189 88 Z"/>
+  <path class="road" d="M209 88 A30 30 0 0 0 269 88 L249 88 A10 10 0 0 1 229 88 Z"/>
+  <rect class="road" x="169" y="87" width="20" height="71"/><rect class="road" x="249" y="18" width="20" height="71"/>
+  <rect class="car" x="172" y="116" width="14" height="26" rx="4"/>
+  <text x="219" y="178" class="t-mid">S-shaped</text><text x="219" y="198" class="t-mid">course</text>
+  <rect class="pave" x="310" y="18" width="44" height="140"/><rect class="road" x="354" y="18" width="56" height="140"/>
+  <rect class="road-l" x="328" y="56" width="26" height="64"/>
+  <rect class="car" x="334" y="70" width="14" height="36" rx="4"/>
+  <text x="360" y="178" class="t-mid">Parallel</text><text x="360" y="198" class="t-mid">parking lot</text>
+  <rect class="pave" x="447" y="18" width="52" height="140"/><rect class="road" x="499" y="18" width="56" height="140"/>
+  <rect class="road-l" x="455" y="74" width="44" height="28"/>
+  <rect class="car" x="459" y="81" width="36" height="14" rx="4"/>
+  <text x="501" y="178" class="t-mid">Perpendicular</text><text x="501" y="198" class="t-mid">parking lot</text>
+  <rect class="pave" x="590" y="18" width="104" height="140"/>
+  <rect class="road" x="604" y="40" width="40" height="118"/><rect class="road-l" x="644" y="58" width="44" height="30"/>
+  <rect class="car" x="648" y="66" width="36" height="14" rx="4"/>
+  <text x="642" y="178" class="t-mid">Directional</text><text x="642" y="198" class="t-mid">change lot</text>
+</svg>

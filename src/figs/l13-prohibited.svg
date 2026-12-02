@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>The 22 kinds of vehicle that are not allowed on expressways, in four groups</title>
+  <text x="360" y="34" class="t-l t-mid">NOT allowed on expressways: 22 kinds of vehicle</text>
+  <!-- tile 1 -->
+  <rect class="f-card" x="6" y="52" width="228" height="154" rx="14"/>
+  <circle class="ln-red" cx="32" cy="80" r="11"/>
+  <path class="ln-red" d="M24 88 L40 72"/>
+  <text x="54" y="85">Cycles</text>
+  <text x="24" y="118" class="t-s">Bicycles</text>
+  <text x="24" y="138" class="t-s">Tricycles</text>
+  <text x="24" y="158" class="t-s">Trishaws</text>
+  <text x="24" y="178" class="t-s">Electric bicycles (e-bikes)</text>
+  <!-- tile 2 -->
+  <rect class="f-card" x="246" y="52" width="228" height="154" rx="14"/>
+  <circle class="ln-red" cx="272" cy="80" r="11"/>
+  <path class="ln-red" d="M264 88 L280 72"/>
+  <text x="294" y="85">Small or unusual</text>
+  <text x="264" y="118" class="t-s">Invalid carriages</text>
+  <text x="264" y="138" class="t-s">Motorcycles with side-cars</text>
+  <text x="264" y="158" class="t-s">3-wheeled vans</text>
+  <text x="264" y="178" class="t-s">Low trailers</text>
+  <!-- tile 3 -->
+  <rect class="f-card" x="486" y="52" width="228" height="154" rx="14"/>
+  <circle class="ln-red" cx="512" cy="80" r="11"/>
+  <path class="ln-red" d="M504 88 L520 72"/>
+  <text x="534" y="85">Learners</text>
+  <text x="504" y="118" class="t-s">Any vehicle driven by</text>
+  <text x="504" y="138" class="t-s">a learner driver</text>
+  <!-- tile 4 -->
+  <rect class="f-card" x="6" y="218" width="708" height="170" rx="14"/>
+  <circle class="ln-red" cx="32" cy="246" r="11"/>
+  <path class="ln-red" d="M24 254 L40 238"/>
+  <text x="54" y="251">Slow working machines</text>
+  <text x="698" y="251" class="t-s t-mut t-end">They would hold up the fast traffic.</text>
+  <text x="24" y="284" class="t-s">Road rollers</text>
+  <text x="24" y="304" class="t-s">Mobile cranes</text>
+  <text x="24" y="324" class="t-s">Forklifts</text>
+  <text x="24" y="344" class="t-s">Excavators</text>
+  <text x="24" y="364" class="t-s">Road pavers</text>
+  <text x="250" y="284" class="t-s">Tractors</text>
+  <text x="250" y="304" class="t-s">Dumpers</text>
+  <text x="250" y="324" class="t-s">Wheel loaders</text>
+  <text x="250" y="344" class="t-s">Bulldozers</text>
+  <text x="250" y="364" class="t-s">Graders</text>
+  <text x="470" y="284" class="t-s">Ready-mix concrete trucks</text>
+  <text x="470" y="304" class="t-s">Mobile concrete pumps</text>
+  <text x="470" y="324" class="t-s">Hydrant dispensers</text>
+</svg>

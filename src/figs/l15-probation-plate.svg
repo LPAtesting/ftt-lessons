@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg">
+  <title>Where the probation plate goes on a car: at the top right of the front windscreen and of the rear windscreen, for the one-year probation period</title>
+  <!-- front -->
+  <rect class="f-card" x="6" y="6" width="228" height="238" rx="14"/>
+  <text x="120" y="36" class="t-l t-mid">Front</text>
+  <rect class="tyre" x="52" y="176" width="24" height="18" rx="4"/>
+  <rect class="tyre" x="164" y="176" width="24" height="18" rx="4"/>
+  <rect class="car" x="44" y="62" width="152" height="122" rx="18"/>
+  <path class="glass" d="M66 76 L174 76 L186 124 L54 124 Z"/>
+  <circle class="f-amber" cx="68" cy="152" r="9"/>
+  <circle class="f-amber" cx="172" cy="152" r="9"/>
+  <path class="f-amber" d="M146 104 L170 104 L158 82 Z"/>
+  <text x="120" y="222" class="t-s t-mid">top right, seen from outside</text>
+  <!-- rear -->
+  <rect class="f-card" x="246" y="6" width="228" height="238" rx="14"/>
+  <text x="360" y="36" class="t-l t-mid">Rear</text>
+  <rect class="tyre" x="292" y="176" width="24" height="18" rx="4"/>
+  <rect class="tyre" x="404" y="176" width="24" height="18" rx="4"/>
+  <rect class="car" x="284" y="62" width="152" height="122" rx="18"/>
+  <path class="glass" d="M306 76 L414 76 L426 124 L294 124 Z"/>
+  <rect class="f-red" x="296" y="144" width="26" height="14" rx="4"/>
+  <rect class="f-red" x="398" y="144" width="26" height="14" rx="4"/>
+  <path class="f-amber" d="M386 104 L410 104 L398 82 Z"/>
+  <text x="360" y="222" class="t-s t-mid">top right, seen from outside</text>
+  <!-- rules -->
+  <rect class="f-card" x="486" y="6" width="228" height="238" rx="14"/>
+  <text x="502" y="40" class="t-teal">Probation: 1 year</text>
+  <text x="502" y="66" class="t-s">Show the plate at the FRONT</text>
+  <text x="502" y="84" class="t-s">and the REAR all that year.</text>
+  <text x="502" y="124" class="t-red">Plate not displayed?</text>
+  <text x="502" y="150" class="t-s">1st time: a fine</text>
+  <text x="502" y="172" class="t-s">2nd time in the year:</text>
+  <text x="502" y="190" class="t-s">licence revoked</text>
+  <text x="502" y="222" class="t-s t-mut">Amber triangle: the plate</text>
+</svg>

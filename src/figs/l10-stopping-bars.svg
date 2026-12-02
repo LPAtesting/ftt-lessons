@@ -1,0 +1,82 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>Stopping distance chart for 20 to 100 km/h: reaction distance plus braking distance</title>
+  <text x="88" y="28" class="t-s t-mut t-end">km/h</text>
+  <rect class="f-amber-s" x="100" y="14" width="18" height="18" rx="4"/>
+  <text x="124" y="28" class="t-s">Reaction distance</text>
+  <rect class="f-teal-s" x="262" y="14" width="18" height="18" rx="4"/>
+  <text x="286" y="28" class="t-s">Braking distance</text>
+  <text x="430" y="28" class="t-s t-mut">Figure at the end = stopping distance</text>
+  <path class="ln-mut" d="M100 364 L628 364"/>
+  <path class="ln-mut" d="M100 364 L100 372"/>
+  <text x="100" y="390" class="t-s t-mut t-mid">0</text>
+  <path class="ln-mut" d="M188 364 L188 372"/>
+  <text x="188" y="390" class="t-s t-mut t-mid">20 m</text>
+  <path class="ln-mut" d="M276 364 L276 372"/>
+  <text x="276" y="390" class="t-s t-mut t-mid">40 m</text>
+  <path class="ln-mut" d="M364 364 L364 372"/>
+  <text x="364" y="390" class="t-s t-mut t-mid">60 m</text>
+  <path class="ln-mut" d="M452 364 L452 372"/>
+  <text x="452" y="390" class="t-s t-mut t-mid">80 m</text>
+  <path class="ln-mut" d="M540 364 L540 372"/>
+  <text x="540" y="390" class="t-s t-mut t-mid">100 m</text>
+  <path class="ln-mut" d="M628 364 L628 372"/>
+  <text x="628" y="390" class="t-s t-mut t-mid">120 m</text>
+  <text x="88" y="74" class="t-end">20</text>
+  <rect class="f-amber-s" x="100" y="56" width="26.4" height="26"/>
+  <rect class="f-teal-s" x="126.4" y="56" width="13.2" height="26"/>
+  <text x="113.2" y="74" class="t-s t-mid">6</text>
+  <text x="133" y="74" class="t-s t-mid">3</text>
+  <text x="147.6" y="74">9 m</text>
+  <text x="88" y="108" class="t-end">30</text>
+  <rect class="f-amber-s" x="100" y="90" width="39.6" height="26"/>
+  <rect class="f-teal-s" x="139.6" y="90" width="26.4" height="26"/>
+  <text x="119.8" y="108" class="t-s t-mid">9</text>
+  <text x="152.8" y="108" class="t-s t-mid">6</text>
+  <text x="174" y="108">15 m</text>
+  <text x="88" y="142" class="t-end">40</text>
+  <rect class="f-amber-s" x="100" y="124" width="48.4" height="26"/>
+  <rect class="f-teal-s" x="148.4" y="124" width="48.4" height="26"/>
+  <text x="124.2" y="142" class="t-s t-mid">11</text>
+  <text x="172.6" y="142" class="t-s t-mid">11</text>
+  <text x="204.8" y="142">22 m</text>
+  <rect class="f-grey-s" x="40" y="154" width="660" height="34" rx="8"/>
+  <text x="88" y="176" class="t-end">50</text>
+  <rect class="f-amber-s" x="100" y="158" width="61.6" height="26"/>
+  <rect class="f-teal-s" x="161.6" y="158" width="79.2" height="26"/>
+  <text x="130.8" y="176" class="t-s t-mid">14</text>
+  <text x="201.2" y="176" class="t-s t-mid">18</text>
+  <text x="248.8" y="177" class="t-l t-teal">32 m</text>
+  <text x="690" y="176" class="t-s t-mut t-end">most asked</text>
+  <text x="88" y="210" class="t-end">60</text>
+  <rect class="f-amber-s" x="100" y="192" width="74.8" height="26"/>
+  <rect class="f-teal-s" x="174.8" y="192" width="118.8" height="26"/>
+  <text x="137.4" y="210" class="t-s t-mid">17</text>
+  <text x="234.2" y="210" class="t-s t-mid">27</text>
+  <text x="301.6" y="210">44 m</text>
+  <text x="88" y="244" class="t-end">70</text>
+  <rect class="f-amber-s" x="100" y="226" width="83.6" height="26"/>
+  <rect class="f-teal-s" x="183.6" y="226" width="171.6" height="26"/>
+  <text x="141.8" y="244" class="t-s t-mid">19</text>
+  <text x="269.4" y="244" class="t-s t-mid">39</text>
+  <text x="363.2" y="244">58 m</text>
+  <rect class="f-grey-s" x="40" y="256" width="660" height="34" rx="8"/>
+  <text x="88" y="278" class="t-end">80</text>
+  <rect class="f-amber-s" x="100" y="260" width="96.8" height="26"/>
+  <rect class="f-teal-s" x="196.8" y="260" width="237.6" height="26"/>
+  <text x="148.4" y="278" class="t-s t-mid">22</text>
+  <text x="315.6" y="278" class="t-s t-mid">54</text>
+  <text x="442.4" y="279" class="t-l t-teal">76 m</text>
+  <text x="690" y="278" class="t-s t-mut t-end">most asked</text>
+  <text x="88" y="312" class="t-end">90</text>
+  <rect class="f-amber-s" x="100" y="294" width="110" height="26"/>
+  <rect class="f-teal-s" x="210" y="294" width="299.2" height="26"/>
+  <text x="155" y="312" class="t-s t-mid">25</text>
+  <text x="359.6" y="312" class="t-s t-mid">68</text>
+  <text x="517.2" y="312">93 m</text>
+  <text x="88" y="346" class="t-end">100</text>
+  <rect class="f-amber-s" x="100" y="328" width="123.2" height="26"/>
+  <rect class="f-teal-s" x="223.2" y="328" width="369.6" height="26"/>
+  <text x="161.6" y="346" class="t-s t-mid">28</text>
+  <text x="408" y="346" class="t-s t-mid">84</text>
+  <text x="600.8" y="346">112 m</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 364" xmlns="http://www.w3.org/2000/svg">
+  <title>Courtesy in a traffic queue: leave a gap at the side road so that an oncoming car can turn right and a car can come out; do not block the junction</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+  </defs>
+  <!-- panel A: courteous -->
+  <rect class="f-card" x="6" y="6" width="348" height="352" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid t-green">Courteous</text>
+  <rect class="road" x="120" y="48" width="120" height="252"/>
+  <rect class="road" x="20" y="136" width="100" height="80"/>
+  <path class="lane" d="M180 52 L180 298"/>
+  <rect class="car-g" x="129" y="52" width="42" height="76" rx="10"/>
+  <rect class="glass" x="135" y="66" width="30" height="12" rx="3"/>
+  <rect class="glass" x="135" y="108" width="30" height="8" rx="3"/>
+  <rect class="car" x="129" y="222" width="42" height="76" rx="10"/>
+  <rect class="glass" x="135" y="236" width="30" height="12" rx="3"/>
+  <rect class="glass" x="135" y="278" width="30" height="8" rx="3"/>
+  <text x="150" y="268" class="t-inv t-mid">A</text>
+  <rect class="car-b" x="189" y="52" width="42" height="76" rx="10"/>
+  <rect class="glass" x="195" y="64" width="30" height="8" rx="3"/>
+  <rect class="glass" x="195" y="102" width="30" height="12" rx="3"/>
+  <text x="210" y="94" class="t-inv t-mid">B</text>
+  <rect class="car-c" x="30" y="139" width="76" height="36" rx="10"/>
+  <rect class="glass" x="42" y="145" width="8" height="24" rx="3"/>
+  <rect class="glass" x="82" y="145" width="12" height="24" rx="3"/>
+  <text x="66" y="162" class="t-inv t-mid">D</text>
+  <path class="ln-green" d="M210 132 Q210 198 128 198" marker-end="url(#g)"/>
+  <path class="ln-green" d="M110 157 L160 157" marker-end="url(#g)"/>
+  <text x="180" y="324" class="t-green t-mid">A leaves a gap at the side road</text>
+  <text x="180" y="344" class="t-s t-mid">B can turn right. D can come out.</text>
+  <!-- panel B: discourteous -->
+  <rect class="f-card" x="366" y="6" width="348" height="352" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid t-red">Discourteous</text>
+  <rect class="road" x="480" y="48" width="120" height="252"/>
+  <rect class="road" x="380" y="136" width="100" height="80"/>
+  <path class="lane" d="M540 52 L540 298"/>
+  <rect class="car-g" x="489" y="52" width="42" height="76" rx="10"/>
+  <rect class="glass" x="495" y="66" width="30" height="12" rx="3"/>
+  <rect class="glass" x="495" y="108" width="30" height="8" rx="3"/>
+  <rect class="car" x="489" y="138" width="42" height="76" rx="10"/>
+  <rect class="glass" x="495" y="152" width="30" height="12" rx="3"/>
+  <rect class="glass" x="495" y="194" width="30" height="8" rx="3"/>
+  <text x="510" y="184" class="t-inv t-mid">A</text>
+  <rect class="car-b" x="549" y="52" width="42" height="76" rx="10"/>
+  <rect class="glass" x="555" y="64" width="30" height="8" rx="3"/>
+  <rect class="glass" x="555" y="102" width="30" height="12" rx="3"/>
+  <text x="570" y="94" class="t-inv t-mid">B</text>
+  <rect class="car-c" x="390" y="139" width="76" height="36" rx="10"/>
+  <rect class="glass" x="402" y="145" width="8" height="24" rx="3"/>
+  <rect class="glass" x="442" y="145" width="12" height="24" rx="3"/>
+  <text x="426" y="162" class="t-inv t-mid">D</text>
+  <text x="540" y="324" class="t-red t-mid">A blocks the side road</text>
+  <text x="540" y="344" class="t-s t-mid">B and D are stuck. The jam grows.</text>
+</svg>

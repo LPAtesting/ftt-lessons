@@ -1,0 +1,37 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg">
+  <title>Clutch pedal up means the clutch is engaged and power reaches the gearbox; pedal down means disengaged and no power</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+  </defs>
+  <!-- panel 1: pedal up -->
+  <rect class="f-card" x="6" y="6" width="348" height="238" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid">Pedal fully UP</text>
+  <rect class="f-grey-s" x="24" y="86" width="90" height="60" rx="8"/>
+  <text x="69" y="121" class="t-mid">Engine</text>
+  <path class="ln" d="M114 116 L140 116"/>
+  <rect class="f-green" x="140" y="80" width="12" height="72" rx="3"/>
+  <rect class="f-green" x="152" y="80" width="12" height="72" rx="3"/>
+  <path class="ln" d="M164 116 L196 116"/>
+  <rect class="f-grey-s" x="196" y="86" width="100" height="60" rx="8"/>
+  <text x="246" y="121" class="t-mid">Gearbox</text>
+  <path class="ln-green" d="M302 116 L338 116" marker-end="url(#g)"/>
+  <text x="321" y="100" class="t-s t-mid">wheels</text>
+  <text x="180" y="190" class="t-l t-mid t-green">Clutch ENGAGED</text>
+  <text x="180" y="214" class="t-s t-mid">Engine power reaches the gearbox.</text>
+  <!-- panel 2: pedal down -->
+  <rect class="f-card" x="366" y="6" width="348" height="238" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid">Pedal fully DOWN</text>
+  <rect class="f-grey-s" x="384" y="86" width="90" height="60" rx="8"/>
+  <text x="429" y="121" class="t-mid">Engine</text>
+  <path class="ln" d="M474 116 L500 116"/>
+  <rect class="f-red" x="500" y="80" width="12" height="72" rx="3"/>
+  <rect class="f-mut" x="526" y="80" width="12" height="72" rx="3"/>
+  <path class="ln" d="M538 116 L556 116"/>
+  <rect class="f-grey-s" x="556" y="86" width="100" height="60" rx="8"/>
+  <text x="606" y="121" class="t-mid">Gearbox</text>
+  <path class="ln-dash" d="M662 116 L700 116"/>
+  <text x="681" y="100" class="t-s t-mid t-mut">wheels</text>
+  <text x="519" y="172" class="t-s t-mid t-red">gap</text>
+  <text x="540" y="198" class="t-l t-mid t-red">Clutch DISENGAGED</text>
+  <text x="540" y="222" class="t-s t-mid">No engine power reaches the gearbox.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 332" xmlns="http://www.w3.org/2000/svg">
+  <title>The six controls of a manual car: what each one does and how you work it</title>
+  <text x="8" y="20" class="t-s t-mut">HAND CONTROLS</text>
+  <!-- steering wheel -->
+  <rect class="f-card" x="6" y="30" width="228" height="130" rx="14"/>
+  <text x="22" y="62" class="t-l">Steering wheel</text>
+  <text x="22" y="88" class="t-s">Controls your direction.</text>
+  <text x="22" y="106" class="t-s">Turns the 2 FRONT wheels.</text>
+  <rect class="f-teal-s" x="22" y="120" width="196" height="26" rx="13"/>
+  <text x="120" y="138" class="t-s t-mid">Two hands when moving</text>
+  <!-- gear lever -->
+  <rect class="f-card" x="246" y="30" width="228" height="130" rx="14"/>
+  <text x="262" y="62" class="t-l">Gear lever</text>
+  <text x="262" y="88" class="t-s">Changes gear to regulate</text>
+  <text x="262" y="106" class="t-s">power and speed.</text>
+  <rect class="f-teal-s" x="262" y="120" width="196" height="26" rx="13"/>
+  <text x="360" y="138" class="t-s t-mid">Left palm, clutch down</text>
+  <!-- handbrake -->
+  <rect class="f-card" x="486" y="30" width="228" height="130" rx="14"/>
+  <text x="502" y="62" class="t-l">Handbrake</text>
+  <text x="502" y="88" class="t-s">Keeps the car stationary.</text>
+  <text x="502" y="106" class="t-s">Holds the 2 REAR wheels.</text>
+  <rect class="f-teal-s" x="502" y="120" width="196" height="26" rx="13"/>
+  <text x="600" y="138" class="t-s t-mid">For a stationary car</text>
+  <text x="8" y="186" class="t-s t-mut">PEDALS, left to right in the footwell</text>
+  <!-- clutch -->
+  <rect class="f-card" x="6" y="196" width="228" height="130" rx="14"/>
+  <text x="22" y="228" class="t-l">Clutch pedal</text>
+  <text x="22" y="254" class="t-s">Connects or disconnects</text>
+  <text x="22" y="272" class="t-s">engine power.</text>
+  <rect class="f-amber-s" x="22" y="286" width="196" height="26" rx="13"/>
+  <text x="120" y="304" class="t-s t-mid">Ball of the LEFT foot</text>
+  <!-- brake -->
+  <rect class="f-card" x="246" y="196" width="228" height="130" rx="14"/>
+  <text x="262" y="228" class="t-l">Brake pedal</text>
+  <text x="262" y="254" class="t-s">Reduces speed or stops</text>
+  <text x="262" y="272" class="t-s">the car.</text>
+  <rect class="f-amber-s" x="262" y="286" width="196" height="26" rx="13"/>
+  <text x="360" y="304" class="t-s t-mid">Ball of the RIGHT foot</text>
+  <!-- accelerator -->
+  <rect class="f-card" x="486" y="196" width="228" height="130" rx="14"/>
+  <text x="502" y="228" class="t-l">Accelerator pedal</text>
+  <text x="502" y="254" class="t-s">Regulates your speed.</text>
+  <text x="502" y="272" class="t-s">The most sensitive pedal.</text>
+  <rect class="f-amber-s" x="502" y="286" width="196" height="26" rx="13"/>
+  <text x="600" y="304" class="t-s t-mid">Ball of the RIGHT foot</text>
+</svg>

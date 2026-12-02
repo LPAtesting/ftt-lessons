@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 350" xmlns="http://www.w3.org/2000/svg">
+  <title>Vehicle maintenance in three lists: daily checks before driving, weekly checks of levels and pressure, periodic servicing at the workshop</title>
+  <!-- daily -->
+  <rect class="f-teal-s" x="6" y="6" width="228" height="338" rx="14"/>
+  <text x="120" y="36" class="t-l t-teal t-mid">DAILY</text>
+  <text x="120" y="58" class="t-s t-mut t-mid">before you drive: look and try</text>
+  <text x="22" y="92" class="t-s">• Number plates clean</text>
+  <text x="22" y="118" class="t-s">• Any punctured tyre</text>
+  <text x="22" y="144" class="t-s">• All lights working</text>
+  <text x="22" y="170" class="t-s">• Both windscreens clean</text>
+  <text x="22" y="196" class="t-s">• Leaks under the car</text>
+  <text x="22" y="222" class="t-s">• Warning lights and gauges</text>
+  <text x="22" y="248" class="t-s">• Moving off: odd noises,</text>
+  <text x="34" y="266" class="t-s">vibration, brakes, pulling</text>
+  <text x="34" y="284" class="t-s">to a side, heavy steering</text>
+  <text x="120" y="324" class="t-teal t-mid">What you can SEE or FEEL</text>
+  <!-- weekly -->
+  <rect class="f-amber-s" x="246" y="6" width="228" height="338" rx="14"/>
+  <text x="360" y="36" class="t-l t-amber t-mid">WEEKLY</text>
+  <text x="360" y="58" class="t-s t-mut t-mid">levels, pressure, the boot</text>
+  <text x="262" y="92" class="t-s">• Radiator coolant, cap tight</text>
+  <text x="262" y="118" class="t-s">• Windscreen cleaning liquid</text>
+  <text x="262" y="144" class="t-s">• Enough engine oil</text>
+  <text x="262" y="170" class="t-s">• Battery terminals and water</text>
+  <text x="262" y="196" class="t-s">• Brake fluid level</text>
+  <text x="262" y="222" class="t-s">• Tyre pressure, spare too</text>
+  <text x="262" y="248" class="t-s">• Spare tyre, jack, handle,</text>
+  <text x="274" y="266" class="t-s">wheel-nut wrench (boot)</text>
+  <text x="360" y="324" class="t-amber t-mid">LEVELS and PRESSURE</text>
+  <!-- periodic -->
+  <rect class="f-grey-s" x="486" y="6" width="228" height="338" rx="14"/>
+  <text x="600" y="36" class="t-l t-mid">PERIODIC</text>
+  <text x="600" y="58" class="t-s t-mut t-mid">at an authorised workshop</text>
+  <text x="502" y="92" class="t-s">• Engine oil</text>
+  <text x="502" y="118" class="t-s">• Oil filter</text>
+  <text x="502" y="144" class="t-s">• Gear-box oil</text>
+  <text x="502" y="170" class="t-s">• Air cleaner</text>
+  <text x="502" y="196" class="t-s">• Chassis</text>
+  <text x="502" y="222" class="t-s">• Ignition system</text>
+  <text x="502" y="248" class="t-s">• Suspension</text>
+  <text x="502" y="274" class="t-s">• Brake linings</text>
+  <text x="600" y="324" class="t-mid">PARTS a mechanic services</text>
+</svg>

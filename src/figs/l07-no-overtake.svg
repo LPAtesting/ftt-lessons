@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Five places where you should not overtake: sharp bend, pedestrian crossing, road junction, narrow bridge, steep slope; and three situations</title>
+  <!-- tile 1: sharp bend -->
+  <rect class="f-card" x="12" y="8" width="132" height="200" rx="14"/>
+  <path class="road" d="M40 148 L40 72 Q40 40 72 40 L132 40 L132 78 L88 78 Q78 78 78 88 L78 148 Z"/>
+  <path class="lane" d="M59 146 L59 76 Q59 59 76 59 L130 59"/>
+  <text x="78" y="180" class="t-mid">Sharp bend</text>
+  <!-- tile 2: pedestrian crossing -->
+  <rect class="f-card" x="153" y="8" width="132" height="200" rx="14"/>
+  <rect class="road" x="189" y="26" width="60" height="124"/>
+  <rect class="zebra" x="193" y="70" width="8" height="34"/>
+  <rect class="zebra" x="207" y="70" width="8" height="34"/>
+  <rect class="zebra" x="221" y="70" width="8" height="34"/>
+  <rect class="zebra" x="235" y="70" width="8" height="34"/>
+  <text x="219" y="174" class="t-mid">Pedestrian</text>
+  <text x="219" y="194" class="t-mid">crossing</text>
+  <!-- tile 3: road junction -->
+  <rect class="f-card" x="294" y="8" width="132" height="200" rx="14"/>
+  <rect class="road" x="338" y="26" width="44" height="124"/>
+  <rect class="road" x="306" y="68" width="108" height="40"/>
+  <path class="lane" d="M360 28 L360 66"/>
+  <path class="lane" d="M360 110 L360 148"/>
+  <text x="360" y="180" class="t-mid">Road junction</text>
+  <!-- tile 4: narrow bridge -->
+  <rect class="f-card" x="435" y="8" width="132" height="200" rx="14"/>
+  <rect class="water" x="447" y="62" width="108" height="52"/>
+  <path class="road" d="M471 26 L531 26 L531 52 L517 66 L517 110 L531 124 L531 150 L471 150 L471 124 L485 110 L485 66 L471 52 Z"/>
+  <text x="501" y="180" class="t-mid">Narrow bridge</text>
+  <!-- tile 5: steep slope -->
+  <rect class="f-card" x="576" y="8" width="132" height="200" rx="14"/>
+  <path class="f-grey-s" d="M590 150 L694 150 L694 60 Z"/>
+  <g transform="translate(640,104) rotate(-40.9)">
+    <rect class="car" x="-22" y="-16" width="44" height="13" rx="4"/>
+    <path class="car" d="M-12 -16 L-6 -27 L10 -27 L16 -16 Z"/>
+    <circle class="tyre" cx="-12" cy="-2" r="6"/><circle class="tyre" cx="12" cy="-2" r="6"/>
+  </g>
+  <text x="642" y="180" class="t-mid">Steep slope</text>
+  <!-- three situations -->
+  <rect class="f-red-s" x="12" y="220" width="696" height="72" rx="14"/>
+  <text x="30" y="246" class="t-red">Also do NOT overtake:</text>
+  <text x="30" y="272" class="t-s">more than one vehicle at a time</text>
+  <text x="262" y="272" class="t-s">if the vehicle ahead speeds up</text>
+  <text x="486" y="272" class="t-s">when you cannot see ahead</text>
+</svg>

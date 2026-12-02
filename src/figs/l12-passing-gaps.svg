@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Passing gaps: at least 0.5 m from a fixed obstacle, about 1 m from a parked vehicle, at least 1.5 m from a cyclist or a moving vehicle</title>
+  <defs>
+    <marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <!-- panel 1: fixed obstacle -->
+  <rect class="f-card" x="6" y="6" width="228" height="308" rx="14"/>
+  <rect class="road" x="20" y="20" width="200" height="202"/>
+  <rect class="f-amber-s" x="30" y="96" width="40" height="70" rx="4"/>
+  <rect class="f-red" x="30" y="106" width="40" height="8"/>
+  <rect class="f-red" x="30" y="127" width="40" height="8"/>
+  <rect class="f-red" x="30" y="148" width="40" height="8"/>
+  <rect class="car" x="100" y="89" width="44" height="84" rx="10"/>
+  <rect class="glass" x="106" y="105" width="32" height="14" rx="4"/>
+  <rect class="glass" x="106" y="149" width="32" height="10" rx="4"/>
+  <path class="lane-solid" d="M73 190 L97 190" marker-start="url(#w)" marker-end="url(#w)"/>
+  <path class="ln-dash" d="M71 168 L71 200 M99 175 L99 200"/>
+  <text x="120" y="250" class="t-s t-mut t-mid">Fixed obstacle (road works)</text>
+  <text x="120" y="270" class="t-s t-mid">at least</text>
+  <text x="120" y="302" class="t-xl t-teal t-mid">0.5 m</text>
+  <!-- panel 2: parked vehicle with a door opening -->
+  <rect class="f-card" x="246" y="6" width="228" height="308" rx="14"/>
+  <rect class="road" x="260" y="20" width="200" height="202"/>
+  <rect class="car-g" x="270" y="89" width="44" height="84" rx="10"/>
+  <rect class="glass" x="276" y="105" width="32" height="14" rx="4"/>
+  <rect class="glass" x="276" y="149" width="32" height="10" rx="4"/>
+  <path class="ln-amber" d="M314 116 L336 142"/>
+  <rect class="car" x="374" y="89" width="44" height="84" rx="10"/>
+  <rect class="glass" x="380" y="105" width="32" height="14" rx="4"/>
+  <rect class="glass" x="380" y="149" width="32" height="10" rx="4"/>
+  <path class="lane-solid" d="M317 190 L371 190" marker-start="url(#w)" marker-end="url(#w)"/>
+  <path class="ln-dash" d="M315 175 L315 200 M373 175 L373 200"/>
+  <text x="360" y="250" class="t-s t-mut t-mid">Parked vehicle: doors open</text>
+  <text x="360" y="270" class="t-s t-mid">about</text>
+  <text x="360" y="302" class="t-xl t-teal t-mid">1 m</text>
+  <!-- panel 3: cyclist or moving vehicle -->
+  <rect class="f-card" x="486" y="6" width="228" height="308" rx="14"/>
+  <rect class="road" x="500" y="20" width="200" height="202"/>
+  <rect class="tyre" x="518" y="108" width="4" height="46" rx="2"/>
+  <ellipse class="car-b" cx="520" cy="131" rx="10" ry="6"/>
+  <circle class="glass" cx="520" cy="131" r="4.5"/>
+  <rect class="car" x="620" y="89" width="44" height="84" rx="10"/>
+  <rect class="glass" x="626" y="105" width="32" height="14" rx="4"/>
+  <rect class="glass" x="626" y="149" width="32" height="10" rx="4"/>
+  <path class="lane-solid" d="M533 190 L617 190" marker-start="url(#w)" marker-end="url(#w)"/>
+  <path class="ln-dash" d="M531 140 L531 200 M619 175 L619 200"/>
+  <text x="600" y="250" class="t-s t-mut t-mid">Cyclist or moving vehicle</text>
+  <text x="600" y="270" class="t-s t-mid">at least</text>
+  <text x="600" y="302" class="t-xl t-teal t-mid">1.5 m</text>
+</svg>

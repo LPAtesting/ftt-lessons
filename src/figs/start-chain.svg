@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg">
+  <title>Driving is a chain: perception, judgement, reaction</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="f-mut"/></marker>
+  </defs>
+  <rect class="f-teal-s" x="16" y="30" width="200" height="120" rx="14"/>
+  <text x="116" y="62" class="t-l t-mid t-teal">1 · Perception</text>
+  <text x="116" y="92" class="t-s t-mid">See it: plan ahead and</text>
+  <text x="116" y="110" class="t-s t-mid">keep observing</text>
+  <path class="ln-mut" d="M222 90 L252 90" marker-end="url(#a)"/>
+  <rect class="f-amber-s" x="260" y="30" width="200" height="120" rx="14"/>
+  <text x="360" y="62" class="t-l t-mid t-amber">2 · Judgement</text>
+  <text x="360" y="92" class="t-s t-mid">Read the situation and</text>
+  <text x="360" y="110" class="t-s t-mid">decide what to do</text>
+  <path class="ln-mut" d="M466 90 L496 90" marker-end="url(#a)"/>
+  <rect class="f-green-s" x="504" y="30" width="200" height="120" rx="14"/>
+  <text x="604" y="62" class="t-l t-mid t-green">3 · Reaction</text>
+  <text x="604" y="92" class="t-s t-mid">Act on it in time,</text>
+  <text x="604" y="110" class="t-s t-mid">in the proper manner</text>
+  <rect class="f-red-s" x="16" y="172" width="444" height="44" rx="10"/>
+  <text x="238" y="199" class="t-s t-mid t-red">Most accidents start here: poor perception and poor judgement</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg">
+  <title>The demerit points ladder: a new driver is revoked at 13 points in the probation year; other drivers are suspended at 24 points in 24 months and for longer each time after that</title>
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-ink"/></marker>
+  </defs>
+  <!-- left: new driver -->
+  <rect class="f-card" x="6" y="6" width="294" height="360" rx="14"/>
+  <text x="153" y="36" class="t-l t-mid">New driver (1st year)</text>
+  <rect class="f-amber-s" x="20" y="54" width="266" height="60" rx="10"/>
+  <text x="153" y="80" class="t-mid">13 or more points</text>
+  <text x="153" y="100" class="t-s t-mid">within the probation year</text>
+  <path class="ln" d="M153 116 L153 138" marker-end="url(#k)"/>
+  <rect class="f-red-s" x="20" y="142" width="266" height="44" rx="10"/>
+  <text x="153" y="171" class="t-l t-red t-mid">Licence REVOKED</text>
+  <path class="ln" d="M153 188 L153 210" marker-end="url(#k)"/>
+  <rect class="f-grey-s" x="20" y="214" width="266" height="60" rx="10"/>
+  <text x="153" y="240" class="t-mid">Wait 1 year, then</text>
+  <text x="153" y="260" class="t-mid">retake ALL the tests</text>
+  <text x="20" y="302" class="t-teal">No probation plate?</text>
+  <text x="20" y="324" class="t-s">1st time: a fine</text>
+  <text x="20" y="344" class="t-s">2nd time in the year: licence revoked</text>
+  <!-- right: other drivers -->
+  <rect class="f-card" x="312" y="6" width="402" height="360" rx="14"/>
+  <text x="513" y="36" class="t-l t-mid">Other drivers</text>
+  <text x="330" y="66" class="t-s t-mut">Suspension</text>
+  <text x="420" y="66" class="t-s t-mut">Points that trigger it</text>
+  <text x="604" y="66" class="t-s t-mut">How long</text>
+  <rect class="f-amber-s" x="322" y="76" width="382" height="36" rx="8"/>
+  <text x="330" y="100">1st</text>
+  <text x="420" y="100" class="t-s">24 or more in 24 months</text>
+  <text x="604" y="100">12 weeks</text>
+  <rect class="f-amber-s" x="322" y="116" width="382" height="36" rx="8"/>
+  <text x="330" y="140">2nd</text>
+  <text x="420" y="140" class="t-s">12 or more in 12 months</text>
+  <text x="604" y="140">24 weeks</text>
+  <rect class="f-red-s" x="322" y="156" width="382" height="36" rx="8"/>
+  <text x="330" y="180">3rd</text>
+  <text x="420" y="180" class="t-s">12 or more in 12 months</text>
+  <text x="604" y="180" class="t-red">1 year</text>
+  <rect class="f-red-s" x="322" y="196" width="382" height="36" rx="8"/>
+  <text x="330" y="220">4th</text>
+  <text x="420" y="220" class="t-s">12 or more in 12 months</text>
+  <text x="604" y="220" class="t-red">2 years</text>
+  <rect class="f-red-s" x="322" y="236" width="382" height="36" rx="8"/>
+  <text x="330" y="260">5th on</text>
+  <text x="420" y="260" class="t-s">12 or more in 12 months</text>
+  <text x="604" y="260" class="t-red">3 years</text>
+  <text x="330" y="298" class="t-s t-red">Suspended for 1 year or longer: licence REVOKED,</text>
+  <text x="330" y="316" class="t-s t-red">and you retake all the tests</text>
+  <text x="330" y="344" class="t-s t-mut">12 months with no offence: your points are removed</text>
+  <!-- bottom strip -->
+  <rect class="f-teal-s" x="6" y="376" width="708" height="38" rx="12"/>
+  <text x="360" y="400" class="t-mid">13 or more points: no PDL, no test booking, no test</text>
+</svg>

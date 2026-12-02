@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg">
+  <title>The light has just turned amber: a car far from the stop line slows and stops at the line, a car too near to stop safely may proceed</title>
+  <defs>
+    <marker id="w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="268" rx="14"/>
+  <text x="22" y="40" class="t-l">The light has JUST turned amber</text>
+  <text x="22" y="62" class="t-s t-mut">One car, two possible positions: a (far) and b (very near)</text>
+  <rect class="road" x="14" y="120" width="692" height="70"/>
+  <rect class="road-l" x="566" y="120" width="140" height="70"/>
+  <path class="lane-solid" d="M562 120 L562 190"/>
+  <text x="556" y="110" class="t-s t-end">stop line</text>
+  <!-- traffic light -->
+  <rect class="f-ink" x="590" y="22" width="28" height="76" rx="8"/>
+  <circle class="f-mut" cx="604" cy="38" r="8"/>
+  <circle class="f-amber" cx="604" cy="60" r="8"/>
+  <circle class="f-mut" cx="604" cy="82" r="8"/>
+  <rect class="f-ink" x="602" y="98" width="4" height="20"/>
+  <text x="628" y="65" class="t-amber">AMBER</text>
+  <!-- car a -->
+  <rect class="car" x="108" y="133" width="84" height="44" rx="10"/>
+  <rect class="glass" x="160" y="139" width="14" height="32" rx="4"/>
+  <rect class="glass" x="122" y="139" width="10" height="32" rx="4"/>
+  <text x="146" y="160" class="t-inv t-mid">a</text>
+  <!-- car b -->
+  <rect class="car" x="458" y="133" width="84" height="44" rx="10"/>
+  <rect class="glass" x="510" y="139" width="14" height="32" rx="4"/>
+  <rect class="glass" x="472" y="139" width="10" height="32" rx="4"/>
+  <text x="496" y="160" class="t-inv t-mid">b</text>
+  <path class="lane-solid" d="M574 155 L676 155" marker-end="url(#w)"/>
+  <text x="150" y="216" class="t-mid">a: enough distance</text>
+  <text x="150" y="236" class="t-s t-mid">Slow down and stop at the stop line</text>
+  <text x="480" y="216" class="t-mid">b: too near to stop safely</text>
+  <text x="480" y="236" class="t-s t-mid">You may proceed</text>
+  <text x="22" y="262" class="t-s t-mut">Do not speed up towards the lights: be ready for them to change.</text>
+</svg>

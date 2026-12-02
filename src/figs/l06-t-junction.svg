@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>An uncontrolled T-junction: vehicle A on the minor road gives way to vehicles B and C on the major road</title>
+  <defs>
+    <marker id="w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="328" rx="14"/>
+  <rect class="road" x="14" y="70" width="376" height="100"/>
+  <rect class="road" x="150" y="170" width="100" height="156"/>
+  <path class="lane" d="M14 120 L390 120 M200 184 L200 326"/>
+  <text x="200" y="58" class="t-s t-mid t-mut">MAJOR road (carries on)</text>
+  <text x="264" y="306" class="t-s t-mut">MINOR road (ends)</text>
+  <!-- A: you, on the minor road -->
+  <g transform="translate(175,266)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="175" y="272" class="t-inv t-mid">A</text>
+  <!-- B: major road, heading left -->
+  <g transform="translate(326,145) rotate(-90)">
+    <rect class="car-b" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="328" y="150" class="t-inv t-mid">B</text>
+  <path class="lane-solid" d="M286 145 L130 145" marker-end="url(#w)"/>
+  <!-- C: major road, heading right -->
+  <g transform="translate(64,95) rotate(90)">
+    <rect class="car-c" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="62" y="100" class="t-inv t-mid">C</text>
+  <path class="lane-solid" d="M104 95 L270 95" marker-end="url(#w)"/>
+  <text x="410" y="46" class="t-l">Uncontrolled T-junction</text>
+  <text x="410" y="72" class="t-s t-mut">No lights, no STOP or GIVE WAY sign.</text>
+  <text x="410" y="108" >Rule: give way to vehicles</text>
+  <text x="410" y="128" >on the MAJOR road</text>
+  <text x="410" y="172" class="t-amber">B and C go first</text>
+  <text x="410" y="192" class="t-s">They are on the major road.</text>
+  <text x="410" y="236" class="t-teal">A (you) gives way</text>
+  <text x="410" y="256" class="t-s">A is on the minor road, so A waits.</text>
+</svg>

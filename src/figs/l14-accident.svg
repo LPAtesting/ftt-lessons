@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>After an accident: with no injury move the vehicles to the roadside, with an injury leave the vehicles and call the police and an ambulance</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+  </defs>
+  <!-- panel A: no injury -->
+  <rect class="f-card" x="6" y="6" width="348" height="276" rx="14"/>
+  <text x="180" y="36" class="t-l t-mid t-green">NOBODY is hurt</text>
+  <rect class="pave" x="20" y="56" width="14" height="212"/>
+  <rect class="kerb" x="34" y="56" width="5" height="212"/>
+  <rect class="road" x="39" y="56" width="120" height="212"/>
+  <path class="lane" d="M99 60 L99 266"/>
+  <rect class="car" x="45" y="66" width="42" height="80" rx="10"/>
+  <rect class="glass" x="51" y="82" width="30" height="13" rx="3"/>
+  <rect class="glass" x="51" y="124" width="30" height="9" rx="3"/>
+  <text x="66" y="116" class="t-inv t-mid">A</text>
+  <rect class="car-b" x="45" y="170" width="42" height="80" rx="10"/>
+  <rect class="glass" x="51" y="186" width="30" height="13" rx="3"/>
+  <rect class="glass" x="51" y="228" width="30" height="9" rx="3"/>
+  <text x="66" y="220" class="t-inv t-mid">B</text>
+  <path class="ln-green" d="M146 106 L96 106" marker-end="url(#g)"/>
+  <path class="ln-green" d="M146 210 L96 210" marker-end="url(#g)"/>
+  <text x="170" y="84">Move the vehicles</text>
+  <text x="170" y="104">to the roadside</text>
+  <text x="170" y="136" class="t-s">Settle it between you.</text>
+  <text x="170" y="154" class="t-s">If you cannot, both</text>
+  <text x="170" y="172" class="t-s">tell your insurers.</text>
+  <text x="170" y="210" class="t-green">No police report</text>
+  <text x="170" y="230" class="t-green">is needed</text>
+  <!-- panel B: injury -->
+  <rect class="f-card" x="366" y="6" width="348" height="276" rx="14"/>
+  <text x="540" y="36" class="t-l t-mid t-red">SOMEONE is hurt</text>
+  <rect class="pave" x="380" y="56" width="14" height="212"/>
+  <rect class="kerb" x="394" y="56" width="5" height="212"/>
+  <rect class="road" x="399" y="56" width="120" height="212"/>
+  <path class="lane" d="M459 60 L459 230"/>
+  <rect class="car-b" x="418" y="92" width="80" height="42" rx="10"/>
+  <rect class="glass" x="434" y="98" width="13" height="30" rx="3"/>
+  <rect class="glass" x="476" y="98" width="9" height="30" rx="3"/>
+  <text x="462" y="118" class="t-inv t-mid">B</text>
+  <rect class="car" x="437" y="138" width="42" height="80" rx="10"/>
+  <rect class="glass" x="443" y="154" width="30" height="13" rx="3"/>
+  <rect class="glass" x="443" y="196" width="30" height="9" rx="3"/>
+  <text x="458" y="188" class="t-inv t-mid">A</text>
+  <text x="459" y="250" class="t-s t-inv t-mid">stay put</text>
+  <text x="530" y="84" class="t-red">Do NOT move the</text>
+  <text x="530" y="104" class="t-red">vehicles</text>
+  <text x="530" y="136" class="t-s">Ask passers-by to warn</text>
+  <text x="530" y="154" class="t-s">the other traffic.</text>
+  <text x="530" y="190">Call the police and</text>
+  <text x="530" y="210">an ambulance</text>
+  <text x="530" y="244" class="t-s">Then tell your insurer.</text>
+  <!-- common strip -->
+  <rect class="f-amber-s" x="6" y="292" width="708" height="42" rx="12"/>
+  <text x="360" y="318" class="t-mid">In EVERY accident: stop, and switch on the hazard lights</text>
+</svg>

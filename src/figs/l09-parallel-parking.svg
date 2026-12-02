@@ -1,0 +1,59 @@
+<svg viewBox="0 0 720 410" xmlns="http://www.w3.org/2000/svg">
+  <title>Parallel parking in four stages: full lock left, straighten at 45 degrees, full lock right, finish in the centre of the lot</title>
+  <rect class="f-card" x="6" y="6" width="168" height="398" rx="14"/>
+  <text x="90" y="32" class="t-mid">1. Full lock left</text>
+  <rect class="pave" x="14" y="46" width="56" height="244"/>
+  <rect class="road" x="70" y="46" width="96" height="244"/>
+  <rect class="road-l" x="20" y="130" width="50" height="140"/>
+  <rect class="kerb" x="16" y="130" width="4" height="140"/>
+  <rect class="kerb" x="66" y="46" width="4" height="84"/><rect class="kerb" x="66" y="270" width="4" height="20"/>
+  <g transform="translate(112,101)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="ln-amber" d="M70 96 L90 96"/>
+  <text x="41" y="101" class="t-s t-mid">0.5–1 m</text>
+  <circle class="f-green" cx="69" cy="130" r="5"/>
+  <text x="90" y="314" class="t-s t-mid">Start parallel to the</text>
+  <text x="90" y="332" class="t-s t-mid">kerb, 0.5 to 1 m away.</text>
+  <text x="90" y="350" class="t-s t-mid">Reverse. Back bumper</text>
+  <text x="90" y="368" class="t-s t-mid">0.5 m past the corner:</text>
+  <text x="90" y="386" class="t-s t-mid">full lock LEFT.</text>
+  <rect class="f-card" x="186" y="6" width="168" height="398" rx="14"/>
+  <text x="270" y="32" class="t-mid">2. Straighten</text>
+  <rect class="pave" x="194" y="46" width="56" height="244"/>
+  <rect class="road" x="250" y="46" width="96" height="244"/>
+  <rect class="road-l" x="200" y="130" width="50" height="140"/>
+  <rect class="kerb" x="196" y="130" width="4" height="140"/>
+  <rect class="kerb" x="246" y="46" width="4" height="84"/><rect class="kerb" x="246" y="270" width="4" height="20"/>
+  <g transform="translate(290,150) rotate(45)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <text x="318" y="226" class="t-l t-inv t-mid">45°</text>
+  <circle class="f-green" cx="249" cy="130" r="5"/>
+  <text x="270" y="314" class="t-s t-mid">At 45° to the kerb,</text>
+  <text x="270" y="332" class="t-s t-mid">straighten the wheel</text>
+  <text x="270" y="350" class="t-s t-mid">and keep reversing in</text>
+  <text x="270" y="368" class="t-s t-mid">a straight line.</text>
+  <rect class="f-card" x="366" y="6" width="168" height="398" rx="14"/>
+  <text x="450" y="32" class="t-mid">3. Full lock right</text>
+  <rect class="pave" x="374" y="46" width="56" height="244"/>
+  <rect class="road" x="430" y="46" width="96" height="244"/>
+  <rect class="road-l" x="380" y="130" width="50" height="140"/>
+  <rect class="kerb" x="376" y="130" width="4" height="140"/>
+  <rect class="kerb" x="426" y="46" width="4" height="84"/><rect class="kerb" x="426" y="270" width="4" height="20"/>
+  <g transform="translate(444,178) rotate(45)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <circle class="f-green" cx="429" cy="130" r="5"/>
+  <text x="450" y="314" class="t-s t-mid">Half-way in, front</text>
+  <text x="450" y="332" class="t-s t-mid">bumper level with the</text>
+  <text x="450" y="350" class="t-s t-mid">corner: full lock</text>
+  <text x="450" y="368" class="t-s t-mid">RIGHT.</text>
+  <rect class="f-card" x="546" y="6" width="168" height="398" rx="14"/>
+  <text x="630" y="32" class="t-mid">4. Centre of lot</text>
+  <rect class="pave" x="554" y="46" width="56" height="244"/>
+  <rect class="road" x="610" y="46" width="96" height="244"/>
+  <rect class="road-l" x="560" y="130" width="50" height="140"/>
+  <rect class="kerb" x="556" y="130" width="4" height="140"/>
+  <rect class="kerb" x="606" y="46" width="4" height="84"/><rect class="kerb" x="606" y="270" width="4" height="20"/>
+  <g transform="translate(585,200)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <circle class="f-green" cx="609" cy="130" r="5"/>
+  <text x="630" y="314" class="t-s t-mid">Nearly parallel: quick</text>
+  <text x="630" y="332" class="t-s t-mid">turn left, stop before</text>
+  <text x="630" y="350" class="t-s t-mid">the rear kerb. Then</text>
+  <text x="630" y="368" class="t-s t-mid">forward to the centre.</text>
+</svg>

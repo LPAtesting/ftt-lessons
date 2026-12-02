@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>Which lane to use: with two lanes the left is for normal driving and the right for overtaking and turning right; with three lanes the left is for slower vehicles, the centre for faster vehicles and the right for overtaking and turning right</title>
+  <!-- two lanes -->
+  <rect class="f-card" x="6" y="6" width="294" height="328" rx="14"/>
+  <text x="153" y="32" class="t-l t-mid">Two lanes</text>
+  <text x="93" y="62" class="t-mid t-teal">LEFT lane</text>
+  <text x="93" y="82" class="t-s t-mid">normal driving</text>
+  <text x="213" y="62" class="t-mid t-amber">RIGHT lane</text>
+  <text x="213" y="82" class="t-s t-mid">overtaking and</text>
+  <text x="213" y="98" class="t-s t-mid">turning right</text>
+  <rect class="kerb" x="25" y="112" width="8" height="210"/>
+  <rect class="road" x="33" y="112" width="240" height="210"/>
+  <rect class="kerb" x="273" y="112" width="8" height="210"/>
+  <path class="lane" d="M153 112 L153 322"/>
+  <rect class="car" x="71" y="212" width="44" height="84" rx="10"/>
+  <rect class="glass" x="77" y="228" width="32" height="14" rx="4"/>
+  <rect class="glass" x="77" y="270" width="32" height="10" rx="4"/>
+  <rect class="car-b" x="191" y="140" width="44" height="84" rx="10"/>
+  <rect class="glass" x="197" y="156" width="32" height="14" rx="4"/>
+  <rect class="glass" x="197" y="198" width="32" height="10" rx="4"/>
+  <!-- three lanes -->
+  <rect class="f-card" x="312" y="6" width="402" height="328" rx="14"/>
+  <text x="513" y="32" class="t-l t-mid">Three lanes</text>
+  <text x="393" y="62" class="t-mid t-mut">LEFT lane</text>
+  <text x="393" y="82" class="t-s t-mid">slower vehicles</text>
+  <text x="513" y="62" class="t-mid t-teal">CENTRE lane</text>
+  <text x="513" y="82" class="t-s t-mid">faster vehicles</text>
+  <text x="633" y="62" class="t-mid t-amber">RIGHT lane</text>
+  <text x="633" y="82" class="t-s t-mid">overtaking and</text>
+  <text x="633" y="98" class="t-s t-mid">turning right</text>
+  <rect class="kerb" x="325" y="112" width="8" height="210"/>
+  <rect class="road" x="333" y="112" width="360" height="210"/>
+  <rect class="kerb" x="693" y="112" width="8" height="210"/>
+  <path class="lane" d="M453 112 L453 322"/>
+  <path class="lane" d="M573 112 L573 322"/>
+  <rect class="car-g" x="371" y="226" width="44" height="84" rx="10"/>
+  <rect class="glass" x="377" y="242" width="32" height="14" rx="4"/>
+  <rect class="glass" x="377" y="284" width="32" height="10" rx="4"/>
+  <rect class="car" x="491" y="176" width="44" height="84" rx="10"/>
+  <rect class="glass" x="497" y="192" width="32" height="14" rx="4"/>
+  <rect class="glass" x="497" y="234" width="32" height="10" rx="4"/>
+  <rect class="car-b" x="611" y="126" width="44" height="84" rx="10"/>
+  <rect class="glass" x="617" y="142" width="32" height="14" rx="4"/>
+  <rect class="glass" x="617" y="184" width="32" height="10" rx="4"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg">
+  <title>Four meters on the instrument panel: speedometer, tachometer, odometer and trip odometer</title>
+  <!-- A speedometer -->
+  <rect class="f-card" x="6" y="6" width="168" height="228" rx="14"/>
+  <circle class="f-teal" cx="30" cy="30" r="13"/>
+  <text x="30" y="35" class="t-s t-inv t-mid">A</text>
+  <path class="ln" d="M42 118 A48 48 0 0 1 138 118"/>
+  <path class="ln-red" d="M90 118 L116 84"/>
+  <circle class="f-ink" cx="90" cy="118" r="4"/>
+  <text x="90" y="140" class="t-s t-mut t-mid">km/h</text>
+  <text x="90" y="170" class="t-mid">Speedometer</text>
+  <text x="90" y="192" class="t-s t-mid">your speed now</text>
+  <!-- B tachometer -->
+  <rect class="f-card" x="186" y="6" width="168" height="228" rx="14"/>
+  <circle class="f-teal" cx="210" cy="30" r="13"/>
+  <text x="210" y="35" class="t-s t-inv t-mid">B</text>
+  <path class="ln" d="M222 118 A48 48 0 0 1 318 118"/>
+  <path class="ln-red" d="M270 118 L240 92"/>
+  <circle class="f-ink" cx="270" cy="118" r="4"/>
+  <text x="270" y="140" class="t-s t-mut t-mid">x1000 r/min</text>
+  <text x="270" y="170" class="t-mid">Tachometer</text>
+  <text x="270" y="192" class="t-s t-mid">rev counter: engine</text>
+  <text x="270" y="210" class="t-s t-mid">revolutions per minute</text>
+  <!-- C odometer -->
+  <rect class="f-card" x="366" y="6" width="168" height="228" rx="14"/>
+  <circle class="f-teal" cx="390" cy="30" r="13"/>
+  <text x="390" y="35" class="t-s t-inv t-mid">C</text>
+  <rect class="f-grey-s" x="392" y="72" width="116" height="40" rx="8"/>
+  <text x="450" y="99" class="t-l t-mid">045210</text>
+  <text x="450" y="140" class="t-s t-mut t-mid">km</text>
+  <text x="450" y="170" class="t-mid">Odometer</text>
+  <text x="450" y="192" class="t-s t-mid">mileage travelled,</text>
+  <text x="450" y="210" class="t-s t-mid">keeps adding up</text>
+  <!-- D trip odometer -->
+  <rect class="f-card" x="546" y="6" width="168" height="228" rx="14"/>
+  <circle class="f-teal" cx="570" cy="30" r="13"/>
+  <text x="570" y="35" class="t-s t-inv t-mid">D</text>
+  <rect class="f-grey-s" x="572" y="72" width="116" height="40" rx="8"/>
+  <text x="630" y="99" class="t-l t-mid">012.4</text>
+  <text x="630" y="140" class="t-s t-mut t-mid">km (reset button)</text>
+  <text x="630" y="170" class="t-mid">Trip odometer</text>
+  <text x="630" y="192" class="t-s t-mid">mileage for one trip,</text>
+  <text x="630" y="210" class="t-s t-mid">can be reset</text>
+</svg>
