@@ -4,7 +4,7 @@
 Run from this folder:   python3 build.py
 Check one lesson only:  python3 build.py --check src/lessons/l05.md   (writes nothing)
 
-Reads   src/lessons/<key>.md     (one lesson per file: start, l01 ... l15)
+Reads   src/lessons/<key>.md     (one lesson per file: start, l01 ... l16)
         src/figs/<name>.svg      (diagrams, drawn for this site)
         src/cheatsheet.md
 Writes  index.html, start.html, l01.html ..., pictures.html, mock.html,
@@ -32,13 +32,14 @@ HANDBOOK_NAME = "Final Theory of Driving: The Official Handbook (Traffic Police,
 # FTT format, used by the mock test page
 MOCK_N, MOCK_MIN, MOCK_PASS = 50, 50, 45
 
-LESSON_ORDER = ["start"] + [f"l{n:02d}" for n in range(1, 16)]
+LESSON_ORDER = ["start"] + [f"l{n:02d}" for n in range(1, 17)]
 TRACKS = [
     ("The car", "Know the controls before you move", ["l01", "l02"]),
     ("Basic driving techniques", "What the circuit tests: clutch, gears, bends, junctions, slopes, parking", ["l03", "l04", "l05", "l06", "l07", "l08", "l09"]),
     ("Numbers", "Every distance, time and speed the FTT can ask", ["l10"]),
     ("Driving in traffic", "Defensive driving, other road users, expressways, emergencies", ["l11", "l12", "l13", "l14"]),
     ("Rules and penalties", "Licence, demerit points, maintenance and courtesy", ["l15"]),
+    ("Official practice", "What the Traffic Police practice sets mark as correct, checked against the handbook", ["l16"]),
 ]
 
 
@@ -153,6 +154,8 @@ def inline(s):
         return f'<a class="xref" href="{key}.html">{label}</a>'
     s = re.sub(r"\[\[L:(\w+)(?:\|([^\]]+))?\]\]", _ll, s)
     s = re.sub(r"\{HB ([0-9][0-9,\- –]*)\}", lambda m: hb_link(m.group(1).strip()), s)
+    # [label](https://...) : a link to an outside page, opened in a new tab
+    s = re.sub(r"\[([^\]]+)\]\((https://[^)\s]+)\)", r'<a class="ext" href="\2" target="_blank" rel="noopener">\1</a>', s)
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![A-Za-z0-9*])\*(?![\s*])(.+?)(?<![\s*])\*(?![A-Za-z0-9*])", r"<em>\1</em>", s)

@@ -2,7 +2,7 @@
   <title>Learner-driver restricted hours compared with normal bus-lane hours: in the evening learners are kept out from 4 to 7 pm and the bus lane runs from 5 to 8 pm</title>
   <text x="20" y="30" class="t-l">Two sets of hours that get mixed up</text>
   <!-- row 1 -->
-  <text x="20" y="62" class="t-amber">Learner drivers kept out: weekdays and Sundays</text>
+  <text x="20" y="62" class="t-amber">Learner drivers kept out: weekdays (not Sundays or public holidays)</text>
   <path class="ln-mut" d="M30 84 L702 84"/>
   <rect class="f-amber" x="54" y="72" width="96" height="24" rx="5"/>
   <rect class="f-amber" x="294" y="72" width="72" height="24" rx="5"/>

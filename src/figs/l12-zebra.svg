@@ -1,5 +1,5 @@
 <svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
-  <title>A zebra crossing with zig-zag lines before it: inside the zig-zag area do not park, overtake or accelerate</title>
+  <title>A zebra crossing with zig-zag lines before it: inside the zig-zag area do not stop, park, overtake or accelerate</title>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
   </defs>
@@ -43,7 +43,7 @@
   <text x="318" y="102">Inside the zig-zag area, do NOT:</text>
   <rect class="f-red-s" x="318" y="114" width="386" height="40" rx="8"/>
   <path class="ln-red" d="M334 126 L350 142 M350 126 L334 142"/>
-  <text x="366" y="141" class="t-l">PARK</text>
+  <text x="366" y="141" class="t-l">STOP OR PARK</text>
   <rect class="f-red-s" x="318" y="162" width="386" height="40" rx="8"/>
   <path class="ln-red" d="M334 174 L350 190 M350 174 L334 190"/>
   <text x="366" y="189" class="t-l">OVERTAKE</text>
@@ -52,5 +52,5 @@
   <text x="366" y="237" class="t-l">ACCELERATE</text>
   <rect class="f-green-s" x="318" y="268" width="386" height="66" rx="8"/>
   <text x="332" y="294">DO slow down and look for pedestrians.</text>
-  <text x="332" y="318" class="t-s">If you must stop, stop well before the stop line.</text>
+  <text x="332" y="318" class="t-s">For pedestrians, stop well before the stop line.</text>
 </svg>

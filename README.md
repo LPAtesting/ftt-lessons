@@ -2,7 +2,7 @@
 
 A static study website for the Final Theory Test (Class 3 / 3A), in the same style as the LAW302 Conflict Lessons site: plain-English boxes, pictures, flowcharts, memory hooks and a large bank of multiple-choice questions with every option explained.
 
-- **Start Here**, then **15 lessons** that follow the official handbook in order.
+- **Start Here**, then **15 lessons** that follow the official handbook in order, and **Lesson 16** on what the 23 official Traffic Police practice sets mark as correct.
 - **Pictures** page: every diagram and flowchart in one place.
 - **Mock test**: 50 random questions, 50 minutes, pass at 45, like the real test. No feedback until the end.
 - **Review**: drill the questions you missed, the ⚑ weak spots from your earlier practice tests, or a random 20.
@@ -18,6 +18,7 @@ Open `index.html` in a browser. There is no build step for reading: the HTML fil
 | Your FTE notes (6 pages) | Every point is worked into the matching lesson in a "From your FTE notes" box. Where a note disagrees with the handbook, a red "check this one" box says so. |
 | Your earlier practice tests and saved wrong answers | Used only to see which topics and which wrong turns matter. Questions on those points are flagged ⚑. All questions here are newly written. |
 | Online research | Test format and recent rule changes, checked against official pages. |
+| The 23 official FTT practice sets (Traffic Police, on FormSG) | Read on 2 Dec 2026 and compared with every lesson. Lesson 16 links to each set and covers the answers that differ from the 2026 handbook (two-second rule, one car length per 16 km/h, child under 8). Nothing is copied from the sets. |
 
 The diagrams are original drawings (SVG) made for this site.
 
@@ -25,7 +26,7 @@ The diagrams are original drawings (SVG) made for this site.
 
 | Path | What it is |
 |---|---|
-| `index.html`, `start.html`, `l01.html` … `l15.html`, `pictures.html`, `mock.html`, `review.html`, `cheatsheet.html` | The built website (generated; don't edit by hand) |
+| `index.html`, `start.html`, `l01.html` … `l16.html`, `pictures.html`, `mock.html`, `review.html`, `cheatsheet.html` | The built website (generated; don't edit by hand) |
 | `assets/style.css`, `assets/app.js` | Styling (light and dark) and the quiz / mock-test engine |
 | `assets/questions.js` | Every MCQ (generated) |
 | `src/lessons/*.md` | The lesson text, flowcharts and questions: edit these |
@@ -62,6 +63,7 @@ pages: 33, 60–61, 82–84
 - Ordinary markdown: paragraphs, `- ` bullets, `1. ` numbered lists, `| tables |`, `**bold**`, `*italic*`, `==highlight==`.
 - `{HB 45}` or `{HB 45-47}` shows a 📖 chip for the **printed** page of the official handbook.
 - `[[L:l08]]` links to a lesson (`[[L:l08|slopes]]` with your own label).
+- `[label](https://…)` links to an outside page (opens in a new tab).
 - Boxes, each closed by a line with only `:::`
 
 | Box | Shown as | Use it for |

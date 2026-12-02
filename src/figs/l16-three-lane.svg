@@ -1,0 +1,52 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>One direction of a three-lane dual carriageway: the left lane is for normal driving, the right-most lane is for overtaking or turning right ahead, and slow car B in the centre lane holds up the traffic behind it</title>
+  <defs>
+    <marker id="tl-w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="388" rx="14"/>
+  <!-- your carriageway, traffic heads up the picture; kerb on the left, divider on the right -->
+  <rect class="pave" x="20" y="16" width="24" height="368"/>
+  <rect class="kerb" x="44" y="16" width="6" height="368"/>
+  <rect class="road" x="50" y="16" width="210" height="368"/>
+  <rect class="kerb" x="260" y="16" width="6" height="368"/>
+  <rect class="grass" x="266" y="16" width="20" height="368"/>
+  <rect class="kerb" x="286" y="16" width="6" height="368"/>
+  <!-- edge of the carriageway going the other way -->
+  <rect class="road" x="292" y="16" width="26" height="368"/>
+  <path class="lane-solid" d="M305 60 L305 120" marker-end="url(#tl-w)"/>
+  <path class="lane" d="M120 52 L120 384 M190 52 L190 384"/>
+  <text x="85" y="40" class="t-s t-inv t-mid">LEFT</text>
+  <text x="155" y="40" class="t-s t-inv t-mid">CENTRE</text>
+  <text x="225" y="40" class="t-s t-inv t-mid">RIGHT</text>
+  <!-- slow car B in the centre lane -->
+  <rect class="car-b" x="133" y="100" width="44" height="84" rx="10"/>
+  <rect class="glass" x="139" y="116" width="32" height="14" rx="4"/>
+  <rect class="glass" x="139" y="158" width="32" height="10" rx="4"/>
+  <text x="155" y="151" class="t-inv t-mid">B</text>
+  <!-- B should keep left -->
+  <path class="lane-solid" d="M155 94 C155 70 85 86 85 62" marker-end="url(#tl-w)"/>
+  <!-- traffic held up behind B -->
+  <rect class="car-g" x="133" y="194" width="44" height="84" rx="10"/>
+  <rect class="glass" x="139" y="210" width="32" height="14" rx="4"/>
+  <rect class="glass" x="139" y="252" width="32" height="10" rx="4"/>
+  <rect class="car-g" x="133" y="288" width="44" height="84" rx="10"/>
+  <rect class="glass" x="139" y="304" width="32" height="14" rx="4"/>
+  <rect class="glass" x="139" y="346" width="32" height="10" rx="4"/>
+  <!-- callouts -->
+  <rect class="f-teal-s" x="336" y="16" width="370" height="48" rx="10"/>
+  <text x="352" y="46">Left lane: normal driving</text>
+  <rect class="f-grey-s" x="336" y="72" width="370" height="48" rx="10"/>
+  <text x="352" y="102">Centre lane</text>
+  <rect class="f-amber-s" x="336" y="128" width="370" height="68" rx="10"/>
+  <text x="352" y="156">Right-most lane: overtaking, or</text>
+  <text x="352" y="178">when you will turn right ahead</text>
+  <rect class="f-red-s" x="336" y="212" width="370" height="72" rx="10"/>
+  <rect class="car-b" x="352" y="227" width="22" height="42" rx="5"/>
+  <text x="363" y="253" class="t-inv t-mid">B</text>
+  <text x="388" y="243">40 km/h in the centre lane</text>
+  <text x="388" y="265">holds everyone up: keep left</text>
+  <!-- divider label -->
+  <circle class="f-mut" cx="276" cy="316" r="3"/>
+  <path class="ln-mut" d="M276 316 L346 316"/>
+  <text x="352" y="321" class="t-s t-mut">Centre divider</text>
+</svg>

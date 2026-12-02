@@ -1,0 +1,27 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Two traffic lights: amber flashing on and off means the lights are out of order, so slow down and go on with caution; steady amber means stop behind the stop line unless you have already passed it</title>
+  <!-- left: amber flashing -->
+  <rect class="f-card" x="6" y="6" width="348" height="308" rx="14"/>
+  <text x="180" y="40" class="t-l t-mid">Amber flashing on and off</text>
+  <rect class="f-ink" x="152" y="60" width="56" height="150" rx="14"/>
+  <rect class="f-ink" x="177" y="210" width="6" height="18"/>
+  <circle class="f-mut" cx="180" cy="87" r="18"/>
+  <circle class="f-amber" cx="180" cy="135" r="18"/>
+  <circle class="f-mut" cx="180" cy="183" r="18"/>
+  <!-- short rays: the lamp is flashing -->
+  <path class="ln-amber" d="M218 135 L236 135 M214 117 L229 109 M214 153 L229 161"/>
+  <path class="ln-amber" d="M142 135 L124 135 M146 117 L131 109 M146 153 L131 161"/>
+  <text x="180" y="258" class="t-mid">The lights are out of order</text>
+  <text x="180" y="282" class="t-mid">Slow down and go on with caution</text>
+  <!-- right: steady amber -->
+  <rect class="f-card" x="366" y="6" width="348" height="308" rx="14"/>
+  <text x="540" y="40" class="t-l t-mid">Steady amber</text>
+  <rect class="f-ink" x="512" y="60" width="56" height="150" rx="14"/>
+  <rect class="f-ink" x="537" y="210" width="6" height="18"/>
+  <circle class="f-mut" cx="540" cy="87" r="18"/>
+  <circle class="f-amber" cx="540" cy="135" r="18"/>
+  <circle class="f-mut" cx="540" cy="183" r="18"/>
+  <text x="540" y="258" class="t-mid">Stop behind the stop line</text>
+  <text x="540" y="282" class="t-s t-mid">Carry on only if you have passed it</text>
+  <text x="540" y="300" class="t-s t-mid">or are too close to stop safely</text>
+</svg>

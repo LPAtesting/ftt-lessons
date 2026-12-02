@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 384" xmlns="http://www.w3.org/2000/svg">
+  <title>A green light seen from far away may change, so slow down and be ready to stop; if it turns amber after you have passed the stop line, carry on</title>
+  <defs>
+    <marker id="g1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <!-- 1: green, still far away -->
+  <rect class="f-card" x="6" y="6" width="708" height="182" rx="14"/>
+  <text x="22" y="36">Green seen from far away: it may change</text>
+  <text x="22" y="58" class="t-teal">Slow down and be ready to stop</text>
+  <rect class="road" x="14" y="110" width="692" height="66"/>
+  <rect class="road-l" x="474" y="110" width="232" height="66"/>
+  <path class="lane-solid" d="M470 110 L470 176"/>
+  <text x="462" y="100" class="t-s t-end">stop line</text>
+  <rect class="f-ink" x="482" y="16" width="28" height="76" rx="8"/>
+  <rect class="f-ink" x="494" y="92" width="4" height="18"/>
+  <circle class="f-mut" cx="496" cy="32" r="8"/>
+  <circle class="f-mut" cx="496" cy="54" r="8"/>
+  <circle class="f-green" cx="496" cy="76" r="8"/>
+  <text x="520" y="81" class="t-green">GREEN</text>
+  <rect class="car" x="110" y="121" width="84" height="44" rx="10"/>
+  <rect class="glass" x="162" y="127" width="14" height="32" rx="4"/>
+  <rect class="glass" x="124" y="127" width="10" height="32" rx="4"/>
+  <text x="100" y="148" class="t-s t-inv t-end">A: you</text>
+  <path class="lane-solid" d="M208 143 L300 143" marker-end="url(#g1)"/>
+  <!-- 2: amber, just past the stop line -->
+  <rect class="f-card" x="6" y="196" width="708" height="182" rx="14"/>
+  <text x="22" y="226">Amber after you have passed the stop line: carry on</text>
+  <rect class="road" x="14" y="300" width="692" height="66"/>
+  <rect class="road-l" x="474" y="300" width="232" height="66"/>
+  <path class="lane-solid" d="M470 300 L470 366"/>
+  <text x="462" y="290" class="t-s t-end">stop line</text>
+  <rect class="f-ink" x="482" y="206" width="28" height="76" rx="8"/>
+  <rect class="f-ink" x="494" y="282" width="4" height="18"/>
+  <circle class="f-mut" cx="496" cy="222" r="8"/>
+  <circle class="f-amber" cx="496" cy="244" r="8"/>
+  <circle class="f-mut" cx="496" cy="266" r="8"/>
+  <text x="520" y="249" class="t-amber">AMBER</text>
+  <rect class="car" x="482" y="311" width="84" height="44" rx="10"/>
+  <rect class="glass" x="534" y="317" width="14" height="32" rx="4"/>
+  <rect class="glass" x="496" y="317" width="10" height="32" rx="4"/>
+  <text x="458" y="338" class="t-s t-inv t-end">A, a moment later</text>
+  <path class="lane-solid" d="M580 333 L684 333" marker-end="url(#g1)"/>
+</svg>

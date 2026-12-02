@@ -1,0 +1,55 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>Overtaking on the left: vehicle B has stopped near the centre line with its right indicator flashing, waiting to turn right into a side road, so car A passes on B's left</title>
+  <defs>
+    <marker id="ol-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+    <marker id="ol-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="388" rx="14"/>
+  <!-- wide two-way road, your side heads up the picture; kerb on the left -->
+  <rect class="pave" x="20" y="16" width="24" height="368"/>
+  <rect class="kerb" x="44" y="16" width="6" height="368"/>
+  <rect class="road" x="50" y="16" width="200" height="368"/>
+  <rect class="kerb" x="250" y="16" width="6" height="368"/>
+  <rect class="pave" x="256" y="16" width="80" height="368"/>
+  <!-- side road on the right -->
+  <rect class="road" x="250" y="96" width="86" height="80"/>
+  <rect class="kerb" x="256" y="90" width="80" height="6"/>
+  <rect class="kerb" x="256" y="176" width="80" height="6"/>
+  <text x="296" y="204" class="t-s t-mid">Side road</text>
+  <path class="lane" d="M170 16 L170 384"/>
+  <!-- oncoming car -->
+  <rect class="car-g" x="188" y="22" width="44" height="84" rx="10"/>
+  <rect class="glass" x="194" y="38" width="32" height="10" rx="4"/>
+  <rect class="glass" x="194" y="76" width="32" height="14" rx="4"/>
+  <!-- B's intended right turn -->
+  <path class="ln-amber" d="M144 178 C144 146 190 136 236 136 L312 136" stroke-dasharray="8 6" marker-end="url(#ol-a)"/>
+  <!-- your path, passing on B's left -->
+  <path class="ln-teal" d="M84 286 L84 50" marker-end="url(#ol-t)"/>
+  <!-- B, stopped near the centre line -->
+  <rect class="car-b" x="122" y="184" width="44" height="84" rx="10"/>
+  <rect class="glass" x="128" y="200" width="32" height="14" rx="4"/>
+  <rect class="glass" x="128" y="242" width="32" height="10" rx="4"/>
+  <text x="144" y="235" class="t-inv t-mid">B</text>
+  <!-- B's right indicator, front and rear -->
+  <circle class="f-amber" cx="165" cy="191" r="5"/>
+  <path class="lane-y" d="M174 185 L183 179 M176 192 L187 192 M174 199 L183 205"/>
+  <circle class="f-amber" cx="165" cy="261" r="5"/>
+  <path class="lane-y" d="M174 255 L183 249 M176 262 L187 262 M174 269 L183 275"/>
+  <!-- A: you -->
+  <rect class="car" x="62" y="292" width="44" height="84" rx="10"/>
+  <rect class="glass" x="68" y="308" width="32" height="14" rx="4"/>
+  <rect class="glass" x="68" y="350" width="32" height="10" rx="4"/>
+  <text x="114" y="340" class="t-s t-inv">A: you</text>
+  <!-- right column -->
+  <text x="356" y="44" class="t-l">Overtaking on the left</text>
+  <rect class="f-teal-s" x="348" y="62" width="358" height="104" rx="10"/>
+  <text x="362" y="88">You may overtake on the left</text>
+  <text x="362" y="108">when the driver in front has</text>
+  <text x="362" y="128">signalled right and is</text>
+  <text x="362" y="148">turning right</text>
+  <text x="362" y="196" class="t-s">The normal rule: overtake on the right</text>
+  <circle class="f-amber" cx="366" cy="238" r="5"/>
+  <path class="lane-y" d="M375 232 L384 226 M377 239 L388 239 M375 246 L384 252"/>
+  <text x="398" y="243" class="t-s">B's right indicator is flashing</text>
+  <text x="356" y="372" class="t-s t-mut">A = you · B = waiting to turn right</text>
+</svg>

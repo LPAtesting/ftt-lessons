@@ -42,7 +42,7 @@
   <text x="420" y="220" class="t-s">12 or more in 12 months</text>
   <text x="604" y="220" class="t-red">2 years</text>
   <rect class="f-red-s" x="322" y="236" width="382" height="36" rx="8"/>
-  <text x="330" y="260">5th on</text>
+  <text x="330" y="260">5th</text>
   <text x="420" y="260" class="t-s">12 or more in 12 months</text>
   <text x="604" y="260" class="t-red">3 years</text>
   <text x="330" y="298" class="t-s t-red">Suspended for 1 year or longer: licence REVOKED,</text>

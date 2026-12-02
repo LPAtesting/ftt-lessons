@@ -570,3 +570,5 @@ svg.fg { display: block; width: 100%; height: auto; max-width: 720px; margin: 0 
   .top nav a { white-space: nowrap; }
 }
 @media print { .pic-body::before, .qc-fig::before { display: none; } }
+a.ext { font-weight: 700; color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
+a.ext::after { content: " ↗"; font-size: .8em; }

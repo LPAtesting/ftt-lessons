@@ -31,5 +31,5 @@
   <circle class="f-teal" cx="612" cy="165" r="15"/>
   <text x="468" y="170" class="t-s t-inv t-mid">L</text>
   <text x="612" y="170" class="t-s t-inv t-mid">R</text>
-  <text x="540" y="274" class="t-s t-mid">Pick whichever feels more comfortable.</text>
+  <text x="540" y="274" class="t-s t-mid">Pick the more comfortable of these two.</text>
 </svg>

@@ -12,12 +12,12 @@ pages: 4
 - **Pass mark: 45 out of 50** (90%). You can only afford five mistakes. This figure is what the driving schools publish; it is not printed in the handbook.
 - A few questions in each paper are **picture questions**: a small overhead or driver's-view scene with vehicles labelled A, B, C.
 - You must have passed the **BTT** first. The practical test later needs a valid **PDL** and a valid FTT pass {HB 108}.
-- An FTT pass is **valid for 2 years** (driving-school information). Pass the practical test inside that time.
+- An FTT pass is **valid for 2 years**: the Basic Theory handbook says you must pass the practical test within two years, or retake the FTT.
 - The test is taken at a driving centre (BBDC, SSDC or CDC).
 :::
 
 :::note Where the questions come from
-All of it is in the official handbook, *Final Theory of Driving* (Traffic Police; the current English edition was published on 2 January 2026). The Traffic Police also publish free practice sets online. This site restates the handbook in plain words, lesson by lesson, and points to the printed page with chips like {HB 86}.
+All of it is in the official handbook, *Final Theory of Driving* (Traffic Police; the current English edition was published on 2 January 2026). The Traffic Police also publish 23 free practice sets online: [[L:l16|Lesson 16]] lists them and goes through what they mark as correct. This site restates the handbook in plain words, lesson by lesson, and points to the printed page with chips like {HB 86}.
 :::
 
 :::memory How to pass with room to spare
@@ -81,11 +81,16 @@ When an option says "Both of the above", it is very often the answer in the real
 + Patience, consideration and courtesy || Correct, together with a sense of responsibility for others.
 - Boldness and quick overtaking || These are the opposite of what is asked.
 - Knowing every short cut || Route knowledge is not a quality of the safe driver.
+? SAFE DRIVER · PICTURE | In the picture of the chain, where do most accidents start?
+! start-chain
++ With poor perception and poor judgement || Correct. The driver did not see it, or read it wrongly.
+- With slow reactions alone || Reaction is the last link. Most accidents start earlier in the chain.
+- With mechanical failure || The chain is about the driver, not the car.
 :::
 
 # Your starting point: where you lost marks before
 
-Your saved wrong answers from earlier practice were read before these lessons were written. Twenty-three wrong answers, and **twelve of them were about the clutch and the engine brake**. Questions on these points are flagged ⚑ throughout the site, and the Review page has a "My weak spots" set.
+Your saved wrong answers from earlier practice were read before these lessons were written. Twenty-three wrong answers, and **ten of them were about the clutch and the engine brake** (the first seven rows below). Questions on these points are flagged ⚑ throughout the site, and the Review page has a "My weak spots" set.
 
 | What you got wrong | The marked answer | Lesson |
 |---|---|---|
@@ -128,19 +133,21 @@ It is the other way round. In aquaplaning the tyres glide on a film of water, so
 The handbook says **not** to sit facing forward and rely on the rear-view mirror. Turn your body to the left and look through the **rear windscreen**, with glances at the mirrors. {HB 63} See [[L:l09]].
 :::
 
-:::note Two more that are "school answers", not handbook rules
-- **"One car length for every 10 km/h"** as the safe following distance appears in the practice bank. The current handbook teaches the **three-second rule** instead. {HB 86}
-- **6 seconds** in bad conditions and **12 seconds** for scanning ahead are driving-school figures. The handbook itself gives only the three-second rule. Older practice sets still say "two-second rule": the 2026 handbook says **three**.
+:::note Practice-bank answers that are not handbook rules
+- **Two seconds or three?** The 2026 handbook teaches the **three-second rule** {HB 86}. The official Traffic Police practice sets still mark the **two-second rule**. Learn both and pick the one the question offers: see [[L:l16|Lesson 16]].
+- **Car lengths.** The official practice sets mark **one car length for every 16 km/h**. Your notes and one school paper say one car length for every 10 km/h. Neither is in the current handbook.
+- **6 seconds** in bad conditions and **12 seconds** for scanning ahead are driving-school figures, not handbook ones. The handbook's only seconds figures are the three-second gap {HB 86}, moving your eyes about every 2 seconds and glancing at the mirrors every 5 to 10 seconds {HB 75}.
+- **Left front tyre blow-out.** The handbook says to grip the wheel and steer against the pull {HB 106}. The official practice set marks **hold the steering wheel firmly** and marks "steering to the right" wrong. Pick the firm grip: see [[L:l14]].
 :::
 
 # Rules that are changing: check your test date
 
 :::check Demerit points from 1 January 2027
-The handbooks in force now say: a **new driver** loses the licence at **13 or more** points in the probation year, and other drivers are suspended at **24 or more** points within 24 months. The Traffic Police announced on 31 July 2026 that from **1 January 2027** these become **12** and **18**, and the first suspension becomes 4 months instead of 12 weeks. These lessons teach the current handbook figures (13 and 24). If your test is in 2027, check the Traffic Police website for the edition your test uses.
+The handbooks in force now say: a **new driver** loses the licence at **13 or more** points in the probation year, and other drivers are suspended at **24 or more** points within 24 months. The Traffic Police announced on 31 July 2026 that from **1 January 2027** these become **12** and **18**, the first suspension becomes **4 months** instead of 12 weeks, later suspensions get longer, and the most points for one offence drops from 24 to 18. These lessons teach the current handbook figures (13 and 24); the full 2027 table is in [[L:l15]]. If your test is in 2027, check the Traffic Police website for the edition your test uses.
 :::
 
-:::note Fines moved in 2026; the points are what the test asks
-The Final Theory handbook still prints the older fine amounts for beating a red light and for speeding. Fines were raised from 1 January 2026. Questions here test the **demerit points** (for example 12 points for a red light) and not the dollar amounts. Details are in [[L:l15]].
+:::note The handbook's fines are out of date; the points are what the test asks
+The Final Theory handbook still prints older fine amounts. The red-light fine has been $400 (light vehicles) or $500 (heavy vehicles) since 1 April 2019, and the speeding points and fines went up on 1 January 2026. Questions here test the **demerit points** (for example 12 points for a red light) and not the dollar amounts. Details are in [[L:l15]].
 :::
 
 # Map of the lessons
@@ -162,3 +169,4 @@ The Final Theory handbook still prints the older fine amounts for beating a red 
 | 13 | Expressways | 101–103 |
 | 14 | Emergencies, breakdowns and accidents | 103–107 |
 | 15 | The test, licence, demerit points, maintenance, courtesy | 108–115 |
+| 16 | The official practice sets: what the Traffic Police mark as correct | all |

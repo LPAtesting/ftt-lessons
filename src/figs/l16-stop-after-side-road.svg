@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg">
+  <title>Stopping at the kerb just after a side road on your left: signal left only after you have passed the side road, or car B waiting there may pull out</title>
+  <defs>
+    <marker id="sa-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+    <marker id="sa-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="408" rx="14"/>
+  <!-- main road, traffic on your side heads up the picture; kerb on the left -->
+  <rect class="pave" x="20" y="16" width="134" height="388"/>
+  <rect class="kerb" x="154" y="16" width="6" height="388"/>
+  <rect class="road" x="160" y="16" width="140" height="388"/>
+  <rect class="kerb" x="300" y="16" width="6" height="388"/>
+  <rect class="pave" x="306" y="16" width="16" height="388"/>
+  <!-- side road on the driver's left -->
+  <rect class="road" x="20" y="180" width="140" height="90"/>
+  <rect class="kerb" x="20" y="174" width="134" height="6"/>
+  <rect class="kerb" x="20" y="270" width="134" height="6"/>
+  <path class="lane" d="M230 16 L230 404 M20 225 L146 225"/>
+  <path class="lane-solid" d="M157 183 L157 224"/>
+  <!-- where you stop -->
+  <rect class="lane-solid" x="164" y="30" width="34" height="64" rx="8" stroke-dasharray="7 5"/>
+  <text x="146" y="67" class="t-end">You stop here</text>
+  <!-- your path -->
+  <path class="ln-teal" d="M197 322 L197 180 C197 150 181 150 181 108" marker-end="url(#sa-t)"/>
+  <!-- B waiting in the side road -->
+  <g transform="translate(108,203) rotate(90)">
+    <rect class="car-b" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="108" y="208" class="t-inv t-mid">B</text>
+  <path class="ln-amber" d="M146 203 L178 203" stroke-dasharray="6 4" marker-end="url(#sa-a)"/>
+  <text x="30" y="300" class="t-s t-mut">Side road</text>
+  <!-- A: you -->
+  <g transform="translate(197,360)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="240" y="364" class="t-s t-inv">A: you</text>
+  <!-- the two points on the path -->
+  <circle class="f-red" cx="197" cy="298" r="11"/><text x="197" y="303" class="t-inv t-mid">1</text>
+  <circle class="f-green" cx="189" cy="148" r="11"/><text x="189" y="153" class="t-inv t-mid">2</text>
+  <!-- legend -->
+  <text x="340" y="44" class="t-l">Stopping just after a side road</text>
+  <circle class="f-red" cx="352" cy="92" r="12"/><text x="352" y="97" class="t-inv t-mid">1</text>
+  <text x="374" y="97" class="t-red">Do not signal left here:</text>
+  <text x="374" y="117" class="t-s">B may think you are turning in</text>
+  <text x="374" y="135" class="t-s">and pull out</text>
+  <circle class="f-green" cx="352" cy="178" r="12"/><text x="352" y="183" class="t-inv t-mid">2</text>
+  <text x="374" y="183" class="t-green">Signal left only after you have</text>
+  <text x="374" y="203" class="t-green">passed the side road</text>
+  <text x="340" y="392" class="t-s t-mut">A = you · B = waiting in the side road</text>
+</svg>

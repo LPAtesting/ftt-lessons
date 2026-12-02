@@ -1,0 +1,63 @@
+<svg viewBox="0 0 720 326" xmlns="http://www.w3.org/2000/svg">
+  <title>Four checks: handbrake on and gear lever in neutral before starting the engine, and every day test the brakes and look for punctured tyres</title>
+  <defs>
+    <marker id="bs1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+  </defs>
+  <text x="360" y="32" class="t-l t-mid">Before you start the engine, and every day</text>
+  <!-- 1 handbrake -->
+  <g transform="translate(6,46)">
+    <rect class="f-card" x="0" y="0" width="348" height="108" rx="14"/>
+    <circle class="f-teal" cx="26" cy="26" r="13"/>
+    <text x="26" y="31" class="t-inv t-mid">1</text>
+    <rect class="f-grey-s" x="52" y="78" width="72" height="12" rx="4"/>
+    <g transform="translate(64,80) rotate(-35)">
+      <rect class="car-g" x="0" y="-5" width="60" height="10" rx="5"/>
+      <rect class="f-ink" x="36" y="-7" width="26" height="14" rx="7"/>
+    </g>
+    <circle class="f-ink" cx="64" cy="80" r="5"/>
+    <path class="ln-teal" d="M56 64 L56 34" marker-end="url(#bs1)"/>
+    <text x="136" y="60">Handbrake on</text>
+  </g>
+  <!-- 2 gear lever in neutral -->
+  <g transform="translate(366,46)">
+    <rect class="f-card" x="0" y="0" width="348" height="108" rx="14"/>
+    <circle class="f-teal" cx="26" cy="26" r="13"/>
+    <text x="26" y="31" class="t-inv t-mid">2</text>
+    <rect class="f-mut" x="59" y="28" width="6" height="56" rx="3"/>
+    <rect class="f-mut" x="85" y="28" width="6" height="56" rx="3"/>
+    <rect class="f-mut" x="111" y="28" width="6" height="56" rx="3"/>
+    <rect class="f-mut" x="59" y="53" width="58" height="6" rx="3"/>
+    <circle class="f-teal" cx="88" cy="56" r="12"/>
+    <text x="88" y="61" class="t-s t-inv t-mid">N</text>
+    <text x="136" y="48" class="t-s t-mut">Manual car:</text>
+    <text x="136" y="70">gear lever in neutral</text>
+  </g>
+  <!-- 3 test the brakes -->
+  <g transform="translate(6,162)">
+    <rect class="f-card" x="0" y="0" width="348" height="108" rx="14"/>
+    <circle class="f-teal" cx="26" cy="26" r="13"/>
+    <text x="26" y="31" class="t-inv t-mid">3</text>
+    <rect class="f-mut" x="85" y="20" width="6" height="40" rx="3"/>
+    <rect class="car-g" x="64" y="56" width="48" height="30" rx="7"/>
+    <path class="ln" d="M72 65 L104 65 M72 71 L104 71 M72 77 L104 77"/>
+    <path class="ln-teal" d="M122 26 L109 46" marker-end="url(#bs1)"/>
+    <text x="136" y="48" class="t-s t-amber">Every day:</text>
+    <text x="136" y="70">test the brakes</text>
+  </g>
+  <!-- 4 look for punctured tyres -->
+  <g transform="translate(366,162)">
+    <rect class="f-card" x="0" y="0" width="348" height="108" rx="14"/>
+    <circle class="f-teal" cx="26" cy="26" r="13"/>
+    <text x="26" y="31" class="t-inv t-mid">4</text>
+    <path class="ln-mut" d="M44 85 L124 85"/>
+    <circle class="tyre" cx="84" cy="54" r="30"/>
+    <circle class="ln-mut" cx="84" cy="54" r="30"/>
+    <circle class="f-grey-s" cx="84" cy="54" r="15"/>
+    <circle class="f-mut" cx="84" cy="54" r="4"/>
+    <path class="ln-red" d="M123 64 L109 60 M124 58 L122 70"/>
+    <text x="136" y="48" class="t-s t-amber">Every day:</text>
+    <text x="136" y="70">look for punctured tyres</text>
+  </g>
+  <rect class="f-amber-s" x="6" y="280" width="708" height="40" rx="10"/>
+  <text x="360" y="305" class="t-mid">Unfamiliar car? Test the brakes before you drive off.</text>
+</svg>

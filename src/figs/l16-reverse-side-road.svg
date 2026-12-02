@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg">
+  <title>A T-junction where a side road joins a main road: reversing out of the side road into the main road is wrong, driving out forwards is right</title>
+  <defs>
+    <marker id="rs-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+    <marker id="rs-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+    <marker id="rs-w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="368" rx="14"/>
+  <rect class="road" x="14" y="48" width="692" height="120"/>
+  <rect class="road" x="200" y="168" width="120" height="198"/>
+  <path class="lane" d="M14 108 L706 108 M260 184 L260 366"/>
+  <text x="24" y="34" class="t-s t-mut">Main road</text>
+  <text x="188" y="352" class="t-s t-mut t-end">Side road</text>
+  <!-- right: A facing the main road, driving out forwards -->
+  <path class="ln-green" d="M230 228 L230 186 C230 152 206 138 170 138 L112 138" marker-end="url(#rs-g)"/>
+  <g transform="translate(230,268)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="230" y="273" class="t-inv t-mid">A</text>
+  <path class="ln-green" d="M18 210 L24 217 L34 203"/>
+  <text x="188" y="217" class="t-green t-end">Drive out forwards</text>
+  <!-- wrong: A facing away from the main road, reversing out into it -->
+  <path class="ln-red" d="M290 228 L290 186 C290 152 314 138 350 138 L408 138" stroke-dasharray="9 7" marker-end="url(#rs-r)"/>
+  <g transform="translate(290,268) rotate(180)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="290" y="273" class="t-inv t-mid">A</text>
+  <path class="ln-red" d="M279 190 L301 212 M301 190 L279 212"/>
+  <text x="340" y="204" class="t-red">Never reverse from a side road</text>
+  <text x="340" y="224" class="t-red">into a main road</text>
+  <!-- traffic on the main road -->
+  <g transform="translate(560,138) rotate(-90)">
+    <rect class="car-b" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="562" y="143" class="t-inv t-mid">B</text>
+  <path class="lane-solid" d="M520 138 L462 138" marker-end="url(#rs-w)"/>
+  <!-- note at the back of the reversing car -->
+  <path class="ln-mut" d="M334 264 L310 250"/>
+  <text x="340" y="270">View blocked when reversing?</text>
+  <text x="340" y="290" class="t-s">Get out and check, or ask</text>
+  <text x="340" y="308" class="t-s">someone to guide you</text>
+  <text x="340" y="352" class="t-s t-mut">A = you · B = traffic on the main road</text>
+</svg>

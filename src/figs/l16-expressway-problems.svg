@@ -1,0 +1,63 @@
+<svg viewBox="0 0 720 334" xmlns="http://www.w3.org/2000/svg">
+  <title>Two problems on an expressway seen from above: with a puncture, car A moves on to the road shoulder and stops; when the phone rings, car B carries on driving</title>
+  <defs>
+    <marker id="ep1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+    <marker id="ep2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <!-- left: puncture -->
+  <rect class="f-card" x="6" y="6" width="348" height="276" rx="14"/>
+  <rect class="kerb" x="18" y="18" width="5" height="252"/>
+  <rect class="road-l" x="23" y="18" width="42" height="252"/>
+  <rect class="road" x="65" y="18" width="100" height="252"/>
+  <path class="lane-solid" d="M65 18 L65 270"/>
+  <path class="lane" d="M115 22 L115 270"/>
+  <text x="48" y="206" class="t-s t-inv t-mid" transform="rotate(-90 48 206)">Road shoulder</text>
+  <!-- car A with a punctured front-left tyre -->
+  <rect class="tyre" x="67" y="186" width="7" height="18" rx="3"/>
+  <rect class="tyre" x="106" y="186" width="7" height="18" rx="3"/>
+  <rect class="tyre" x="67" y="220" width="7" height="18" rx="3"/>
+  <rect class="tyre" x="106" y="220" width="7" height="18" rx="3"/>
+  <rect class="car" x="72" y="178" width="36" height="68" rx="9"/>
+  <rect class="glass" x="77" y="190" width="26" height="11" rx="3"/>
+  <rect class="glass" x="77" y="230" width="26" height="8" rx="3"/>
+  <text x="90" y="221" class="t-inv t-mid">A</text>
+  <circle class="f-red" cx="70" cy="195" r="7"/>
+  <path class="ln-teal" d="M90 168 C90 132 44 140 44 100 L44 46" marker-end="url(#ep1)"/>
+  <text x="180" y="48" class="t-l t-red">Puncture:</text>
+  <text x="180" y="76">move on to the road</text>
+  <text x="180" y="98">shoulder and stop</text>
+  <text x="180" y="236" class="t-s t-mut">Red dot: the</text>
+  <text x="180" y="254" class="t-s t-mut">punctured tyre</text>
+  <!-- right: phone rings -->
+  <rect class="f-card" x="366" y="6" width="348" height="276" rx="14"/>
+  <rect class="kerb" x="378" y="18" width="5" height="252"/>
+  <rect class="road-l" x="383" y="18" width="42" height="252"/>
+  <rect class="road" x="425" y="18" width="100" height="252"/>
+  <path class="lane-solid" d="M425 18 L425 270"/>
+  <path class="lane" d="M475 22 L475 270"/>
+  <text x="408" y="144" class="t-s t-inv t-mid" transform="rotate(-90 408 144)">Road shoulder</text>
+  <!-- car B stays in its lane -->
+  <rect class="tyre" x="427" y="166" width="7" height="18" rx="3"/>
+  <rect class="tyre" x="466" y="166" width="7" height="18" rx="3"/>
+  <rect class="tyre" x="427" y="200" width="7" height="18" rx="3"/>
+  <rect class="tyre" x="466" y="200" width="7" height="18" rx="3"/>
+  <rect class="car-b" x="432" y="158" width="36" height="68" rx="9"/>
+  <rect class="glass" x="437" y="170" width="26" height="11" rx="3"/>
+  <rect class="glass" x="437" y="210" width="26" height="8" rx="3"/>
+  <text x="450" y="201" class="t-mid">B</text>
+  <path class="ln-amber" d="M450 148 L450 46" marker-end="url(#ep2)"/>
+  <!-- ringing phone -->
+  <path class="f-card" d="M483 184 L474 191 L483 198 Z"/>
+  <rect class="f-card" x="481" y="168" width="40" height="46" rx="8"/>
+  <rect class="f-ink" x="494" y="178" width="14" height="26" rx="3"/>
+  <rect class="glass" x="496" y="182" width="10" height="16" rx="1"/>
+  <path class="ln-amber" d="M489 181 Q485 191 489 201 M513 181 Q517 191 513 201"/>
+  <text x="540" y="48" class="t-l t-amber">Phone rings:</text>
+  <text x="540" y="76">carry on driving</text>
+  <text x="540" y="112" class="t-s">Answer only after</text>
+  <text x="540" y="130" class="t-s">leaving the expressway</text>
+  <text x="540" y="148" class="t-s">and stopping</text>
+  <text x="540" y="166" class="t-s">somewhere safe</text>
+  <rect class="f-amber-s" x="6" y="290" width="708" height="38" rx="10"/>
+  <text x="360" y="314" class="t-mid">The road shoulder is for breakdowns and accidents only.</text>
+</svg>

@@ -35,7 +35,7 @@
   <text x="360" y="216" class="t-s t-mid">Engine revs drop slightly</text>
   <text x="360" y="234" class="t-s t-mid">The car wants to move</text>
   <text x="360" y="262" class="t-s t-mid t-mut">Use it to move off</text>
-  <text x="360" y="280" class="t-s t-mid t-mut">and to creep very slowly</text>
+  <text x="360" y="280" class="t-s t-mid t-mut">(creeping uses on-and-off clutch)</text>
   <rect class="f-card" x="486" y="6" width="228" height="288" rx="14"/>
   <text x="600" y="34" class="t-l t-mid">Pedal fully UP</text>
   <text x="600" y="54" class="t-s t-mid t-mut">clutch engaged</text>

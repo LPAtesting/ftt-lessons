@@ -1,0 +1,37 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Who overrules whom, from the top down: a police officer's hand signals, then traffic light signals, then traffic signs and road markings</title>
+  <defs>
+    <marker id="q1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-ink"/></marker>
+  </defs>
+  <!-- step 1: police officer -->
+  <rect class="f-teal-s" x="6" y="6" width="560" height="96" rx="14"/>
+  <rect class="f-ink" x="54" y="19" width="20" height="6" rx="2"/>
+  <rect class="f-ink" x="64" y="23" width="14" height="3" rx="1"/>
+  <circle class="f-ink" cx="64" cy="33" r="8"/>
+  <rect class="f-ink" x="54" y="43" width="20" height="30" rx="4"/>
+  <rect class="f-ink" x="55" y="71" width="8" height="24" rx="2"/>
+  <rect class="f-ink" x="65" y="71" width="8" height="24" rx="2"/>
+  <rect class="f-ink" x="46" y="45" width="6" height="24" rx="3"/>
+  <path class="f-ink" d="M74.6 49.6 L90.6 23.6 L85.4 20.4 L69.4 46.4 z"/>
+  <circle class="f-ink" cx="89" cy="19" r="4.5"/>
+  <text x="120" y="60" class="t-l">Police officer's hand signals</text>
+  <!-- step 2: traffic light -->
+  <rect class="f-amber-s" x="6" y="112" width="560" height="96" rx="14"/>
+  <rect class="f-ink" x="52" y="121" width="24" height="64" rx="7"/>
+  <rect class="f-ink" x="62" y="185" width="4" height="15"/>
+  <circle class="f-red" cx="64" cy="134" r="7"/>
+  <circle class="f-amber" cx="64" cy="153" r="7"/>
+  <circle class="f-green" cx="64" cy="172" r="7"/>
+  <text x="120" y="166" class="t-l">Traffic light signals</text>
+  <!-- step 3: round sign -->
+  <rect class="f-grey-s" x="6" y="218" width="560" height="96" rx="14"/>
+  <rect class="f-ink" x="62" y="270" width="4" height="36"/>
+  <circle class="f-red" cx="64" cy="252" r="20"/>
+  <circle class="zebra" cx="64" cy="252" r="13"/>
+  <text x="120" y="272" class="t-l">Traffic signs and road markings</text>
+  <!-- side arrow -->
+  <path class="ln" d="M596 22 L596 298" marker-end="url(#q1)"/>
+  <text x="612" y="144">overrules</text>
+  <text x="612" y="164">both of</text>
+  <text x="612" y="184">these</text>
+</svg>

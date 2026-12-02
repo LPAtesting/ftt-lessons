@@ -1,0 +1,82 @@
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg">
+  <title>One car length for every 16 km/h: 2 car lengths at 32 km/h, 3 at 48 km/h, 4 at 64 km/h and 5 at 80 km/h between you (A) and vehicle B</title>
+  <rect class="f-card" x="6" y="6" width="708" height="318" rx="14"/>
+  <text x="360" y="38" class="t-l t-mid">Official practice sets: 1 car length for every 16 km/h</text>
+  <!-- 32 km/h -->
+  <rect class="f-grey-s" x="16" y="56" width="688" height="50" rx="10"/>
+  <text x="28" y="87" class="t-l">32 km/h</text>
+  <rect class="car" x="112" y="65" width="60" height="32" rx="8"/>
+  <rect class="glass" x="152" y="70" width="9" height="22" rx="3"/>
+  <rect class="glass" x="120" y="71" width="6" height="20" rx="3"/>
+  <text x="139" y="86" class="t-inv t-mid">A</text>
+  <rect class="ln-dash" x="178" y="65" width="60" height="32" rx="8"/>
+  <text x="208" y="86" class="t-s t-mut t-mid">1</text>
+  <rect class="ln-dash" x="244" y="65" width="60" height="32" rx="8"/>
+  <text x="274" y="86" class="t-s t-mut t-mid">2</text>
+  <rect class="car-b" x="310" y="65" width="60" height="32" rx="8"/>
+  <rect class="glass" x="350" y="70" width="9" height="22" rx="3"/>
+  <rect class="glass" x="318" y="71" width="6" height="20" rx="3"/>
+  <text x="337" y="86" class="t-inv t-mid">B</text>
+  <text x="692" y="86" class="t-teal t-end">2 car lengths</text>
+  <!-- 48 km/h -->
+  <rect class="f-grey-s" x="16" y="116" width="688" height="50" rx="10"/>
+  <text x="28" y="147" class="t-l">48 km/h</text>
+  <rect class="car" x="112" y="125" width="60" height="32" rx="8"/>
+  <rect class="glass" x="152" y="130" width="9" height="22" rx="3"/>
+  <rect class="glass" x="120" y="131" width="6" height="20" rx="3"/>
+  <text x="139" y="146" class="t-inv t-mid">A</text>
+  <rect class="ln-dash" x="178" y="125" width="60" height="32" rx="8"/>
+  <text x="208" y="146" class="t-s t-mut t-mid">1</text>
+  <rect class="ln-dash" x="244" y="125" width="60" height="32" rx="8"/>
+  <text x="274" y="146" class="t-s t-mut t-mid">2</text>
+  <rect class="ln-dash" x="310" y="125" width="60" height="32" rx="8"/>
+  <text x="340" y="146" class="t-s t-mut t-mid">3</text>
+  <rect class="car-b" x="376" y="125" width="60" height="32" rx="8"/>
+  <rect class="glass" x="416" y="130" width="9" height="22" rx="3"/>
+  <rect class="glass" x="384" y="131" width="6" height="20" rx="3"/>
+  <text x="403" y="146" class="t-inv t-mid">B</text>
+  <text x="692" y="146" class="t-teal t-end">3 car lengths</text>
+  <!-- 64 km/h -->
+  <rect class="f-grey-s" x="16" y="176" width="688" height="50" rx="10"/>
+  <text x="28" y="207" class="t-l">64 km/h</text>
+  <rect class="car" x="112" y="185" width="60" height="32" rx="8"/>
+  <rect class="glass" x="152" y="190" width="9" height="22" rx="3"/>
+  <rect class="glass" x="120" y="191" width="6" height="20" rx="3"/>
+  <text x="139" y="206" class="t-inv t-mid">A</text>
+  <rect class="ln-dash" x="178" y="185" width="60" height="32" rx="8"/>
+  <text x="208" y="206" class="t-s t-mut t-mid">1</text>
+  <rect class="ln-dash" x="244" y="185" width="60" height="32" rx="8"/>
+  <text x="274" y="206" class="t-s t-mut t-mid">2</text>
+  <rect class="ln-dash" x="310" y="185" width="60" height="32" rx="8"/>
+  <text x="340" y="206" class="t-s t-mut t-mid">3</text>
+  <rect class="ln-dash" x="376" y="185" width="60" height="32" rx="8"/>
+  <text x="406" y="206" class="t-s t-mut t-mid">4</text>
+  <rect class="car-b" x="442" y="185" width="60" height="32" rx="8"/>
+  <rect class="glass" x="482" y="190" width="9" height="22" rx="3"/>
+  <rect class="glass" x="450" y="191" width="6" height="20" rx="3"/>
+  <text x="469" y="206" class="t-inv t-mid">B</text>
+  <text x="692" y="206" class="t-teal t-end">4 car lengths</text>
+  <!-- 80 km/h -->
+  <rect class="f-grey-s" x="16" y="236" width="688" height="50" rx="10"/>
+  <text x="28" y="267" class="t-l">80 km/h</text>
+  <rect class="car" x="112" y="245" width="60" height="32" rx="8"/>
+  <rect class="glass" x="152" y="250" width="9" height="22" rx="3"/>
+  <rect class="glass" x="120" y="251" width="6" height="20" rx="3"/>
+  <text x="139" y="266" class="t-inv t-mid">A</text>
+  <rect class="ln-dash" x="178" y="245" width="60" height="32" rx="8"/>
+  <text x="208" y="266" class="t-s t-mut t-mid">1</text>
+  <rect class="ln-dash" x="244" y="245" width="60" height="32" rx="8"/>
+  <text x="274" y="266" class="t-s t-mut t-mid">2</text>
+  <rect class="ln-dash" x="310" y="245" width="60" height="32" rx="8"/>
+  <text x="340" y="266" class="t-s t-mut t-mid">3</text>
+  <rect class="ln-dash" x="376" y="245" width="60" height="32" rx="8"/>
+  <text x="406" y="266" class="t-s t-mut t-mid">4</text>
+  <rect class="ln-dash" x="442" y="245" width="60" height="32" rx="8"/>
+  <text x="472" y="266" class="t-s t-mut t-mid">5</text>
+  <rect class="car-b" x="508" y="245" width="60" height="32" rx="8"/>
+  <rect class="glass" x="548" y="250" width="9" height="22" rx="3"/>
+  <rect class="glass" x="516" y="251" width="6" height="20" rx="3"/>
+  <text x="535" y="266" class="t-inv t-mid">B</text>
+  <text x="692" y="266" class="t-teal t-end">5 car lengths</text>
+  <text x="360" y="312" class="t-s t-mut t-mid">A: you · B: vehicle in front · each dashed box: one empty car length</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>Top view of a car cabin with the driver on the right: a small child sits in an approved child restraint on the rear seat, not on an adult's lap and not in the front</title>
+  <defs>
+    <marker id="cs1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-mut"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="328" rx="14"/>
+  <!-- which end is the front -->
+  <path class="ln-mut" d="M54 37 L24 37" marker-end="url(#cs1)"/>
+  <text x="62" y="42" class="t-s t-mut">Front</text>
+  <!-- car seen from above, front at the left, driver's side at the top -->
+  <rect class="tyre" x="84" y="60" width="34" height="10" rx="3"/>
+  <rect class="tyre" x="84" y="250" width="34" height="10" rx="3"/>
+  <rect class="tyre" x="296" y="60" width="34" height="10" rx="3"/>
+  <rect class="tyre" x="296" y="250" width="34" height="10" rx="3"/>
+  <rect class="car" x="30" y="66" width="350" height="188" rx="40"/>
+  <path class="glass" d="M118 98 L138 86 L138 234 L118 222 Z"/>
+  <path class="glass" d="M334 86 L350 98 L350 222 L334 234 Z"/>
+  <rect class="f-card" x="144" y="82" width="184" height="156" rx="10"/>
+  <!-- steering wheel on the right side of the car -->
+  <circle class="ln" cx="160" cy="121" r="13"/>
+  <circle class="f-ink" cx="160" cy="121" r="3"/>
+  <!-- front seats -->
+  <rect class="f-grey-s" x="176" y="90" width="58" height="62" rx="10"/>
+  <rect class="f-mut" x="226" y="95" width="6" height="52" rx="3"/>
+  <rect class="f-grey-s" x="176" y="168" width="58" height="62" rx="10"/>
+  <rect class="f-mut" x="226" y="173" width="6" height="52" rx="3"/>
+  <!-- driver -->
+  <ellipse class="car" cx="204" cy="121" rx="11" ry="22"/>
+  <circle class="glass" cx="202" cy="121" r="9"/>
+  <!-- front passenger -->
+  <ellipse class="car-g" cx="204" cy="199" rx="11" ry="22"/>
+  <circle class="glass" cx="202" cy="199" r="9"/>
+  <path class="ln-red" d="M188 183 L220 215 M220 183 L188 215"/>
+  <!-- rear seat with the child seat -->
+  <rect class="f-grey-s" x="256" y="90" width="62" height="140" rx="10"/>
+  <rect class="f-mut" x="310" y="95" width="6" height="130" rx="3"/>
+  <rect class="f-teal-s" x="260" y="94" width="48" height="54" rx="12"/>
+  <rect class="f-teal" x="299" y="100" width="6" height="42" rx="3"/>
+  <ellipse class="car-b" cx="282" cy="121" rx="8" ry="15"/>
+  <circle class="glass" cx="280" cy="121" r="7"/>
+  <!-- leader to the child seat label -->
+  <circle class="f-ink" cx="312" cy="121" r="3"/>
+  <path class="ln" d="M312 121 L400 121"/>
+  <!-- right column -->
+  <text x="410" y="52" class="t-l">Where a child sits</text>
+  <text x="410" y="106" class="t-teal">Rear seat, in an approved</text>
+  <text x="410" y="132" class="t-teal">child restraint</text>
+  <rect class="f-amber-s" x="404" y="152" width="300" height="54" rx="10"/>
+  <text x="418" y="174" class="t-s t-mut">Practice sets:</text>
+  <text x="418" y="195">a child under 8 years old</text>
+  <rect class="f-green-s" x="404" y="214" width="300" height="54" rx="10"/>
+  <text x="418" y="236" class="t-s t-mut">Current law:</text>
+  <text x="418" y="257">anyone shorter than 1.35 m</text>
+  <!-- note for the front passenger seat -->
+  <path class="ln-red" d="M204 232 L204 284"/>
+  <path class="ln-red" d="M32 294 L46 308 M46 294 L32 308"/>
+  <text x="58" y="306" class="t-red">Not on an adult's lap, not in the front</text>
+</svg>

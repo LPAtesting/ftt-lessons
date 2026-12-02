@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 348" xmlns="http://www.w3.org/2000/svg">
+  <title>Two seconds or three: the gap behind vehicle B, counted from a fixed marker, is 2 seconds in the official practice sets and 3 seconds in the 2026 handbook</title>
+  <defs>
+    <marker id="p1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+  </defs>
+  <text x="10" y="26" class="t-l">Two seconds or three?</text>
+  <text x="540" y="26" class="t-s t-mid">Fixed marker, such as a lamp post</text>
+  <rect class="pave" x="10" y="40" width="700" height="34"/>
+  <rect class="kerb" x="10" y="74" width="700" height="6"/>
+  <rect class="road" x="10" y="80" width="700" height="100"/>
+  <circle class="f-ink" cx="540" cy="57" r="8"/>
+  <path class="ln-dash" d="M540 66 L540 254"/>
+  <!-- A: you, three seconds back -->
+  <rect class="car" x="60" y="110" width="84" height="44" rx="10"/>
+  <rect class="glass" x="114" y="116" width="14" height="32" rx="4"/>
+  <rect class="glass" x="72" y="117" width="10" height="30" rx="4"/>
+  <text x="102" y="101" class="t-s t-inv t-mid">A: you</text>
+  <!-- where A would be at two seconds back (outline only) -->
+  <rect class="lane" x="192" y="110" width="84" height="44" rx="10"/>
+  <!-- B: vehicle in front, level with the marker -->
+  <rect class="car-b" x="540" y="110" width="84" height="44" rx="10"/>
+  <rect class="glass" x="594" y="116" width="14" height="32" rx="4"/>
+  <rect class="glass" x="552" y="117" width="10" height="30" rx="4"/>
+  <text x="552" y="101" class="t-s t-inv">B: vehicle in front</text>
+  <path class="lane-solid" d="M638 132 L694 132" marker-end="url(#p1)"/>
+  <!-- the shorter gap -->
+  <path class="ln" d="M276 190 L276 206 M276 198 L538 198 M538 190 L538 206"/>
+  <text x="530" y="222" class="t-end">2 seconds: the official practice sets</text>
+  <!-- the longer gap -->
+  <path class="ln-teal" d="M144 238 L144 254 M144 246 L538 246 M538 238 L538 254"/>
+  <text x="530" y="270" class="t-teal t-end">3 seconds: the 2026 handbook</text>
+  <!-- what to do in the test -->
+  <rect class="f-teal-s" x="6" y="286" width="708" height="56" rx="12"/>
+  <text x="360" y="309" class="t-mid">Pick the one the question offers.</text>
+  <text x="360" y="331" class="t-mid">If both are offered, three is the current handbook answer.</text>
+</svg>

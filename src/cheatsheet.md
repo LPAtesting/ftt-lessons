@@ -12,6 +12,8 @@
 | Number | What |
 |---|---|
 | **3 seconds** | Following distance: the three-second rule, any vehicle, any speed {HB 86} |
+| **2 seconds** | The same rule as the official practice sets still mark it (the "two-second rule"). Pick the one the question offers |
+| **1 car length per 16 km/h** | Following distance in the official practice sets (your notes: per 10 km/h). Not in the handbook |
 | **3 seconds** | Signal at least this long before a manoeuvre (Basic Theory handbook) |
 | **about 2 seconds** | Keep your eyes moving this often {HB 75} |
 | **5 to 10 seconds** | Glance at the rear-view mirrors this often {HB 75} |
@@ -22,7 +24,7 @@
 | Number | What |
 |---|---|
 | **0.5 m** | Gap from fixed obstacles {HB 91} |
-| **about 1 m** | Gap from parked vehicles {HB 90}; pedestrians **facing** traffic {HB 96} |
+| **1 m** | **About** 1 m from parked vehicles {HB 90}; **at least** 1 m from pedestrians **facing** traffic {HB 96} |
 | **1.5 m** | Gap from moving vehicles {HB 91}; pedestrians **facing away** {HB 96}; cyclists {HB 97} |
 | **1 vehicle length** | Stop this far from an obstacle when giving way {HB 91} |
 | **3 × speed** | Look ahead this many metres (30 km/h: 90 m) {HB 25} |
@@ -48,6 +50,8 @@
 
 On a **wet** road the stopping distance is about **twice** the dry distance. {HB 76} Chart: {HB 70}
 
+The Basic Theory handbook's chart rounds differently (35 m at 50 km/h, 75 m at 80 km/h; only 30 km/h = 15 m is the same). In the FTT take **32** and **76**. If neither is offered, take the option nearest to them.
+
 # Gears and speeds
 
 | Gear | Speed range | Used for |
@@ -67,16 +71,18 @@ On a **wet** road the stopping distance is about **twice** the dry distance. {HB
 
 | Hours | What |
 |---|---|
-| **7.00 pm to 7.00 am** | Headlights on {HB 17} |
+| **7.00 pm to 7.00 am** | Headlights on {HB 17}. **Dipped** is the normal night setting; high beam only on a dark road with no traffic ahead |
 | **7.30–9.30 am and 5.00–8.00 pm**, Mon–Fri | Normal bus lane (Basic Theory handbook) |
 | 7.30 am–11.00 pm, Mon–Sat | Full-day bus lane |
-| 7.30–9.30 am, 12.30–2.00 pm, **4.00–7.00 pm** | Learner drivers barred from the restricted area (weekdays and Sundays) {HB 110} |
+| All times, every day | Bus-only lane (LTA; not in the handbooks) |
+| 7.30–9.30 am, 12.30–2.00 pm, **4.00–7.00 pm** | Learner drivers barred from the restricted area (weekdays; not Sundays or public holidays) {HB 110} |
 
 # Points and licence
 
 | Number | What |
 |---|---|
 | **13 or more** points in the probation year | New driver's licence revoked; retake all tests after **1 year** |
+| **13 or more** points before you have a licence | You cannot book or take the test {HB 108}, or apply for a PDL (Basic Theory handbook: you need 12 or fewer) |
 | **24 or more** points in 24 months | First suspension, 12 weeks |
 | **12** points | Beating a red light {HB 113} |
 | **1 year** | Probation period; also the wait after revocation |
@@ -84,7 +90,7 @@ On a **wet** road the stopping distance is about **twice** the dry distance. {HB
 | **80 mg per 100 ml of blood** | Alcohol limit {HB 75} (breath: 35 microgrammes per 100 ml) |
 | **995** | Fire brigade {HB 105} |
 
-From 1 January 2027 the 13 and 24 become 12 and 18: check your test date.
+From 1 January 2027 the probation 13 becomes 12, the 24 points in 24 months becomes 18, the first suspension becomes 4 months, and the most points for one offence drops from 24 to 18. The 13-point bar on a PDL or a test is not part of the change. Check your test date.
 
 # Left or right, in or out
 
@@ -99,14 +105,18 @@ From 1 January 2027 the 13 and 24 become 12 and 18: check your test date.
 | Turn too **late** | **Front** wheel obstructed {HB 73} |
 | Sharp **right-hand** bend | Keep close to the **left** for a wider view {HB 36} |
 | Sharp **left-hand** bend | Keep near the **centre line** {HB 36} |
+| Sharp left bend **at night** ("what should you do?") | **Flash your headlights** to warn others (practice sets; the handbook says high beam {HB 79}). "Keep more to the right" is marked wrong here |
 | Gradual bend | **Centre** of your lane {HB 35} |
 | Dazzled by oncoming headlights | Look to the **left** edge of the road {HB 78} |
+| Sharp bend at night, **vehicle facing you** | **Dip** your headlights; "switch on high beam" is wrong here {HB 78} |
 | Rear of the car skids | Off the accelerator, **no brake**, steer **in the direction of the skid** {HB 79} |
-| Tyre blow-out | Car pulls **towards** the blown tyre; steer **against** the pull {HB 106} |
+| Car skids **while braking** (wheels locked) | **Release** the brake, then brake **on and off** until it stops {HB 76} |
+| Tyre blow-out | Car pulls **towards** the blown tyre; grip firmly and steer **against** the pull, just enough to keep straight {HB 106}. Test answer for a left front blow-out: **hold the steering wheel firmly** ("steering to the right" is marked wrong) |
 | Large vehicle turning left | Swings **right** first; do not pass on the side it is turning into {HB 100} |
 | Uncontrolled crossroads | Give way to vehicles from the **right** {HB 50} |
 | Roundabout | Give way to traffic on your **right** {HB 52} |
 | Expressway right-most lane | **Overtaking and emergency vehicles** only {HB 102} |
+| Three-lane road, **nothing ahead** | **Left** lane (practice sets). The centre lane is "for faster vehicles" {HB 39}, meaning for getting past slower traffic in the left lane (Basic Theory handbook) |
 
 # The clutch, in six lines
 
@@ -131,7 +141,7 @@ From 1 January 2027 the 13 and 24 become 12 and 18: check your test date.
 | Situation | Do this |
 |---|---|
 | Any accident | **Stop**, hazard lights on {HB 107} |
-| **No injury** | Move vehicles to the side quickly; settle privately or tell insurers; no police report needed {HB 107} |
+| **No injury** | Move vehicles to the side quickly; settle privately or tell insurers; no police report needed {HB 107}. Real life: report every accident to your own insurer within 24 hours or by the next working day; a police report is still needed if a pedestrian, cyclist, foreign vehicle, government property or hit-and-run is involved |
 | **Injury** | Call police and ambulance; **do not move** the vehicles unless to take the injured to hospital, free a trapped person, prevent fire or reduce serious danger {HB 107} |
 | Footbrake fails | Hazard lights, to the side, **handbrake**, change down (2nd), engine brake, engine off {HB 106} |
 | Engine overheats | Hazard lights, stop at the side, wait until it has cooled; **never open the radiator cap on a hot engine** {HB 104} |
