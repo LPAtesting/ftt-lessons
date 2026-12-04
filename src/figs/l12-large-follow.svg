@@ -1,0 +1,70 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg">
+  <title>Following a large vehicle. Close behind, the lorry fills your view and hides the traffic lights and the oncoming car. Dropped further back, you can see past it on both sides.</title>
+  <!-- panel A: too close -->
+  <rect class="f-card" x="6" y="6" width="348" height="408" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid">Too close</text>
+  <rect class="pave" x="18" y="48" width="22" height="316"/>
+  <rect class="kerb" x="40" y="48" width="4" height="316"/>
+  <rect class="road" x="44" y="48" width="140" height="316"/>
+  <rect class="kerb" x="184" y="48" width="4" height="316"/>
+  <rect class="pave" x="188" y="48" width="18" height="316"/>
+  <path class="lane" d="M114 48 L114 364"/>
+  <rect class="f-red-s" x="14" y="49" width="30" height="50" rx="9"/>
+  <rect class="f-red-s" x="116" y="45" width="48" height="78" rx="12"/>
+  <rect class="f-ink" x="22" y="56" width="14" height="36" rx="3"/>
+  <circle class="f-red" cx="29" cy="65" r="4"/>
+  <circle class="f-mut" cx="29" cy="74" r="4"/>
+  <circle class="f-mut" cx="29" cy="83" r="4"/>
+  <rect class="car-c" x="122" y="52" width="36" height="64" rx="9"/>
+  <rect class="glass" x="127" y="60" width="26" height="8" rx="3"/>
+  <rect class="glass" x="127" y="94" width="26" height="12" rx="4"/>
+  <rect class="car-b" x="60" y="52" width="38" height="22" rx="5"/>
+  <rect class="glass" x="64" y="55" width="30" height="8" rx="3"/>
+  <rect class="car-b" x="59" y="76" width="40" height="80" rx="4"/>
+  <rect class="f-grey-s" x="65" y="84" width="13" height="13" rx="2"/>
+  <rect class="f-grey-s" x="81" y="92" width="12" height="12" rx="2"/>
+  <rect class="f-grey-s" x="67" y="114" width="14" height="12" rx="2"/>
+  <rect class="car" x="59" y="186" width="40" height="72" rx="10"/>
+  <rect class="glass" x="64" y="199" width="30" height="12" rx="4"/>
+  <rect class="glass" x="64" y="237" width="30" height="9" rx="3"/>
+  <path class="ln-teal ln-dash" d="M79 186 L71.3 156"/>
+  <path class="ln-teal ln-dash" d="M79 186 L89.0 156"/>
+  <text x="214" y="72" class="t-s t-red">hidden:</text>
+  <text x="214" y="90" class="t-s t-red">the lights and</text>
+  <text x="214" y="108" class="t-s t-red">the oncoming car</text>
+  <text x="214" y="222" class="t-s">you see only</text>
+  <text x="214" y="240" class="t-s">its back</text>
+  <text x="180" y="386" class="t-s t-mid">You may not see the lights change</text>
+  <text x="180" y="403" class="t-s t-red t-mid">and follow it through a red light</text>
+  <!-- panel B: dropped back -->
+  <rect class="f-card" x="366" y="6" width="348" height="408" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid">Dropped back</text>
+  <rect class="pave" x="378" y="48" width="22" height="316"/>
+  <rect class="kerb" x="400" y="48" width="4" height="316"/>
+  <rect class="road" x="404" y="48" width="140" height="316"/>
+  <rect class="kerb" x="544" y="48" width="4" height="316"/>
+  <rect class="pave" x="548" y="48" width="18" height="316"/>
+  <path class="lane" d="M474 48 L474 364"/>
+  <rect class="f-ink" x="382" y="56" width="14" height="36" rx="3"/>
+  <circle class="f-red" cx="389" cy="65" r="4"/>
+  <circle class="f-mut" cx="389" cy="74" r="4"/>
+  <circle class="f-mut" cx="389" cy="83" r="4"/>
+  <rect class="car-c" x="482" y="52" width="36" height="64" rx="9"/>
+  <rect class="glass" x="487" y="60" width="26" height="8" rx="3"/>
+  <rect class="glass" x="487" y="94" width="26" height="12" rx="4"/>
+  <rect class="car-b" x="420" y="52" width="38" height="22" rx="5"/>
+  <rect class="glass" x="424" y="55" width="30" height="8" rx="3"/>
+  <rect class="car-b" x="419" y="76" width="40" height="80" rx="4"/>
+  <rect class="f-grey-s" x="425" y="84" width="13" height="13" rx="2"/>
+  <rect class="f-grey-s" x="441" y="92" width="12" height="12" rx="2"/>
+  <rect class="f-grey-s" x="427" y="114" width="14" height="12" rx="2"/>
+  <rect class="car" x="419" y="288" width="40" height="72" rx="10"/>
+  <rect class="glass" x="424" y="301" width="30" height="12" rx="4"/>
+  <rect class="glass" x="424" y="339" width="30" height="9" rx="3"/>
+  <path class="ln-teal ln-dash" d="M439 288 L389.5 94"/>
+  <path class="ln-teal ln-dash" d="M439 288 L495.9 118"/>
+  <text x="574" y="200" class="t-s t-teal">you can see</text>
+  <text x="574" y="218" class="t-s t-teal">past it</text>
+  <text x="540" y="386" class="t-s t-mid">Keep a bigger gap than usual:</text>
+  <text x="540" y="403" class="t-s t-green t-mid">room to react if goods fall off</text>
+</svg>

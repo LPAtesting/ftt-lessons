@@ -2,7 +2,7 @@
 title: Start here: the Final Theory Test at a glance
 short: Start Here
 big: The FTT is 50 three-option questions in 50 minutes and you need 45. The questions come from one book, the official Final Theory handbook, and most of them are about one thing: what the safe driver does next. Learn the reasons, then the numbers, then drill.
-pages: 4
+pages: 4, 108
 ---
 
 # The test in one minute
@@ -58,9 +58,9 @@ When an option says "Both of the above", it is very often the answer in the real
 
 :::quiz The safe driver
 ? START · SAFE DRIVER | According to the handbook, a good driver is above all one who is
-+ safe || Correct. Skill matters, but safety, patience and consideration for others matter more.
++ safe || Correct. Skill is not enough. More importantly a good driver is safe, and also patient, considerate and courteous.
 - fast and confident || Speed and confidence are not what the handbook means by a good driver.
-- able to handle the car at high speed || Skill alone is "not merely" enough.
+- able to handle the car at high speed || Handling skill is not enough on its own. The handbook puts being safe first.
 ? START · CHAIN | Driving is described as a chain process involving
 + perception, judgement and reaction || Correct. See it, decide, act.
 - acceleration, braking and steering || Those are controls, not the chain the handbook describes.
@@ -126,11 +126,11 @@ The handbook's list of controls says the **accelerator pedal** is for regulating
 :::
 
 :::check "Aquaplaning makes steering feel heavy"
-It is the other way round. In aquaplaning the tyres glide on a film of water, so you lose steering control and braking efficiency. {HB 77} With no grip, the steering feels **light**, which is what your own notes say elsewhere. **Heavy** steering is the sign of **under-inflated tyres**. See [[L:l11]].
+It is the other way round. In aquaplaning the tyres glide on a film of water, so you lose steering control and braking efficiency. {HB 77} The handbook does not say how the wheel feels, but with no grip the steering goes **light**. That is the answer the official practice sets mark, and what your own notes say elsewhere. **Heavy** steering points to **under-inflated tyres**. See [[L:l11]].
 :::
 
 :::check "When reversing, look at the rear-view mirror"
-The handbook says **not** to sit facing forward and rely on the rear-view mirror. Turn your body to the left and look through the **rear windscreen**, with glances at the mirrors. {HB 63} See [[L:l09]].
+The handbook says **not** to sit facing forward and rely on the rear-view mirror. Turn your body to the left and look through the **rear windscreen**. {HB 63} When reversing into a parking lot you also use the side mirrors, to check the clearance from the kerb. {HB 64} See [[L:l09]].
 :::
 
 :::note Practice-bank answers that are not handbook rules
@@ -143,7 +143,7 @@ The handbook says **not** to sit facing forward and rely on the rear-view mirror
 # Rules that are changing: check your test date
 
 :::check Demerit points from 1 January 2027
-The handbooks in force now say: a **new driver** loses the licence at **13 or more** points in the probation year, and other drivers are suspended at **24 or more** points within 24 months. The Traffic Police announced on 31 July 2026 that from **1 January 2027** these become **12** and **18**, the first suspension becomes **4 months** instead of 12 weeks, later suspensions get longer, and the most points for one offence drops from 24 to 18. These lessons teach the current handbook figures (13 and 24); the full 2027 table is in [[L:l15]]. If your test is in 2027, check the Traffic Police website for the edition your test uses.
+The Basic Theory handbook in force now says: a **new driver** loses the licence at **13 or more** points in the probation year, and other drivers are suspended at **24 or more** points within 24 months. The Traffic Police announced on 31 July 2026 that from **1 January 2027** these become **12** and **18**, the first suspension becomes **4 months** instead of 12 weeks, later suspensions get longer, and the most points for one offence drops from 24 to 18. The Final Theory handbook's own 13-point rule is a different one, and the 2027 announcement says nothing about it: with **13 or more** points you cannot book or sit the driving test {HB 108}. These lessons teach the current handbook figures (13 and 24); the full 2027 table is in [[L:l15]]. If your test is in 2027, check the Traffic Police website for the edition your test uses.
 :::
 
 :::note The handbook's fines are out of date; the points are what the test asks

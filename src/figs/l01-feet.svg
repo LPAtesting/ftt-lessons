@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Feet on the pedals, seen from the side. For the accelerator the right heel rests on the floorboard. For the brake and the clutch the heel is lifted off the floor and the ball of the foot presses the pedal, and the clutch is worked with a knee movement. After using the clutch, the left foot goes straight back to rest flat on the floorboard.</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="168" height="288" rx="14"/>
+  <text x="90" y="32" class="t-mid">Accelerator</text>
+  <rect class="f-grey-s" x="16" y="212" width="148" height="8"/>
+  <path class="ln" d="M16 212 L164 212"/>
+  <rect class="f-ink" x="-2" y="-18" width="74.9" height="18" rx="8" transform="translate(112 211) rotate(-139.6) scale(1 -1)"/>
+  <path class="ln-mut" d="M28 46 Q30 113 63 183.7"/>
+  <rect class="f-mut" x="-17" y="-5" width="34" height="10" rx="3" transform="translate(66.3 179.9) rotate(-139.6)"/>
+  <path class="f-teal" d="M127.2 63.8 L101.2 190.3 L122.7 194.8 L148.8 68.2 Z"/>
+  <circle class="f-teal" cx="138" cy="66" r="11.0"/>
+  <circle class="f-green" cx="112" cy="212" r="6"/>
+  <text x="90" y="242" class="t-s t-mid t-green">heel ON the floor</text>
+  <text x="90" y="264" class="t-s t-mid">outer edge of the ball</text>
+  <text x="90" y="282" class="t-s t-mid">of the right foot</text>
+  <rect class="f-card" x="186" y="6" width="168" height="288" rx="14"/>
+  <text x="270" y="32" class="t-mid">Brake</text>
+  <rect class="f-grey-s" x="196" y="212" width="148" height="8"/>
+  <path class="ln" d="M196 212 L344 212"/>
+  <rect class="f-ink" x="-2" y="-18" width="74.9" height="18" rx="8" transform="translate(292 192) rotate(-139.6) scale(1 -1)"/>
+  <path class="ln-mut" d="M208 46 Q210 103.5 243 164.7"/>
+  <rect class="f-mut" x="-17" y="-5" width="34" height="10" rx="3" transform="translate(246.3 160.9) rotate(-139.6)"/>
+  <path class="f-teal" d="M307.3 63.4 L281.3 171 L302.6 176.2 L328.7 68.6 Z"/>
+  <circle class="f-teal" cx="318" cy="66" r="11.0"/>
+  <path class="ln-red" d="M286 195 L298 195 M292 195 L292 209 M286 209 L298 209"/>
+  <text x="270" y="242" class="t-s t-mid t-red">heel OFF</text>
+  <text x="270" y="264" class="t-s t-mid">ball of the right foot</text>
+  <rect class="f-card" x="366" y="6" width="168" height="288" rx="14"/>
+  <text x="450" y="32" class="t-mid">Clutch</text>
+  <rect class="f-grey-s" x="376" y="212" width="148" height="8"/>
+  <path class="ln" d="M376 212 L524 212"/>
+  <rect class="f-ink" x="-2" y="-18" width="74.9" height="18" rx="8" transform="translate(472 192) rotate(-139.6) scale(1 -1)"/>
+  <path class="ln-mut" d="M388 46 Q390 103.5 423 164.7"/>
+  <rect class="f-mut" x="-17" y="-5" width="34" height="10" rx="3" transform="translate(426.3 160.9) rotate(-139.6)"/>
+  <path class="f-teal" d="M487.3 63.4 L461.3 171 L482.6 176.2 L508.7 68.6 Z"/>
+  <circle class="f-teal" cx="498" cy="66" r="11.0"/>
+  <path class="ln-amber" d="M475 46.7 A30 30 0 0 0 475.7 86.1" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="450" y="242" class="t-s t-mid t-amber">move from the knee</text>
+  <text x="450" y="264" class="t-s t-mid">ball of the left foot</text>
+  <rect class="f-card" x="546" y="6" width="168" height="288" rx="14"/>
+  <text x="630" y="32" class="t-mid">After the clutch</text>
+  <rect class="f-grey-s" x="556" y="212" width="148" height="8"/>
+  <path class="ln" d="M556 212 L704 212"/>
+  <path class="ln-mut" d="M568 46 Q572 96 596 124"/>
+  <rect class="f-mut" x="-17" y="-5" width="34" height="10" rx="3" transform="translate(598 130) rotate(-60)"/>
+  <rect class="f-ink" x="606" y="193" width="72" height="18" rx="8"/>
+  <path class="f-teal" d="M671.1 64.7 L655.1 194.7 L676.9 197.3 L692.9 67.3 Z"/>
+  <circle class="f-teal" cx="682" cy="66" r="11.0"/>
+  <circle class="f-green" cx="670" cy="212" r="6"/>
+  <text x="630" y="242" class="t-s t-mid t-mut">pedal fully up</text>
+  <text x="630" y="264" class="t-s t-mid t-green">foot back on the floor</text>
+  <text x="630" y="282" class="t-s t-mid t-green">at once</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Do not out-drive your high beam: it lights about 100 m of road. From 80 km/h you need about 76 m to stop, inside the light, but from 100 km/h you need about 112 m, so the last 12 m are in the dark.</title>
+  <text x="590" y="30" class="t-s t-end">High beam reaches about 100 m</text>
+  <text x="655" y="30" class="t-s t-red t-mid">dark</text>
+  <rect class="road" x="20" y="44" width="680" height="76"/>
+  <rect class="f-red-s" x="600" y="44" width="100" height="76"/>
+  <polygon class="glass" points="100,76 100,88 600,116 600,48"/>
+  <rect class="car" x="34" y="60" width="66" height="44" rx="10"/>
+  <rect class="glass" x="76" y="66" width="12" height="32" rx="4"/>
+  <rect class="glass" x="44" y="67" width="9" height="30" rx="4"/>
+  <path class="ln-dash" d="M600 40 L600 246"/>
+  <text x="100" y="146" class="t-s t-mut">Stopping distance (handbook chart, drawn to scale)</text>
+  <text x="90" y="182" class="t-s t-end">80 km/h</text>
+  <rect class="f-green-s ln-green" x="100" y="164" width="380" height="28" rx="4"/>
+  <text x="290" y="183" class="t-s t-mid">76 m: stops in the light</text>
+  <text x="90" y="230" class="t-s t-end">100 km/h</text>
+  <rect class="f-red-s ln-red" x="100" y="212" width="560" height="28" rx="4"/>
+  <text x="350" y="231" class="t-s t-mid">112 m to stop</text>
+  <text x="630" y="264" class="t-s t-red t-mid">last 12 m in the dark</text>
+  <text x="360" y="290" class="t-s t-mut t-mid">At night keep to a speed that lets you stop inside the lit road.</text>
+</svg>

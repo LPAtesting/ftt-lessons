@@ -1,0 +1,46 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>Vertical parking between parked cars: the right corner of car A is the cue. Moving out: full lock left when your body is level with the next car's front bumper, no wide turn</title>
+  <defs><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker></defs>
+  <rect class="f-card" x="6" y="6" width="348" height="388" rx="14"/>
+  <text x="180" y="32" class="t-mid">Between parked cars: car A</text>
+  <rect class="pave" x="16" y="48" width="100" height="252"/>
+  <rect class="road" x="116" y="48" width="224" height="252"/>
+  <path class="lane" d="M228 48 L228 300"/>
+  <rect class="road-l" x="20" y="54" width="96" height="240"/>
+  <rect class="kerb" x="16" y="54" width="4" height="240"/>
+  <path class="lane-solid" d="M26 114 L114 114 M26 174 L114 174 M26 234 L114 234"/>
+  <g transform="translate(68,84) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car-g" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <g transform="translate(68,144) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car-b" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <circle class="tyre" cx="68" cy="144" r="11"/>
+  <text x="68" y="149" class="t-inv t-mid">A</text>
+  <text x="68" y="209" class="t-s t-inv t-mid">empty</text>
+  <g transform="translate(68,264) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car-g" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <g transform="translate(178,134)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="lane-solid" d="M156 160 L117 165" stroke-dasharray="5 4"/>
+  <circle class="f-green" cx="110" cy="166" r="5"/>
+  <path class="ln-teal" d="M172 184 Q170 206 130 206" marker-end="url(#t)"/>
+  <text x="180" y="326" class="t-s t-mid">Car A is the car just past the empty lot.</text>
+  <text x="180" y="344" class="t-s t-mid">When A's right corner shows in your</text>
+  <text x="180" y="362" class="t-s t-mid">left quarter-glass: full lock LEFT.</text>
+  <rect class="f-card" x="366" y="6" width="348" height="388" rx="14"/>
+  <text x="540" y="32" class="t-mid">Moving out: no wide turn</text>
+  <rect class="pave" x="376" y="48" width="100" height="252"/>
+  <rect class="road" x="476" y="48" width="224" height="252"/>
+  <path class="lane" d="M588 48 L588 300"/>
+  <rect class="road-l" x="380" y="54" width="96" height="240"/>
+  <rect class="kerb" x="376" y="54" width="4" height="240"/>
+  <path class="lane-solid" d="M386 114 L474 114 M386 174 L474 174 M386 234 L474 234"/>
+  <g transform="translate(428,84) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car-g" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <g transform="translate(428,144) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car-g" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <g transform="translate(428,264) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car-g" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <g transform="translate(462,204) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="lane-solid" d="M470 116 L470 236" stroke-dasharray="5 4"/>
+  <circle class="f-ink" cx="470" cy="215" r="4"/>
+  <path class="ln-green" d="M506 204 Q536 204 536 174 L536 72" marker-end="url(#g)"/>
+  <path class="ln-red" d="M506 204 Q646 204 646 130 L646 72" stroke-dasharray="7 5" marker-end="url(#r)"/>
+  <path class="ln-red" d="M603 178 L619 194 M619 178 L603 194"/>
+  <text x="624" y="232" class="t-s t-inv">too wide</text>
+  <text x="540" y="326" class="t-s t-mid">Creep forward until your body is level</text>
+  <text x="540" y="344" class="t-s t-mid">with the front bumper of the car on your</text>
+  <text x="540" y="362" class="t-s t-mid">left. Then full lock LEFT. No wide turn.</text>
+</svg>

@@ -1,56 +1,56 @@
-<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg">
-  <title>Overtaking in four stages on a two-way road: you (A) pass vehicle B and return to the left before oncoming car C arrives</title>
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>Overtaking in four stages on a two-way road: you (A) stay well back, pass vehicle B, signal left while still in the right lane, and return to the left only when well clear of B, before oncoming car C arrives</title>
   <defs>
     <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
     <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
   </defs>
-  <!-- road, kerb on the left -->
-  <rect class="pave" x="14" y="10" width="22" height="400"/>
-  <rect class="kerb" x="36" y="10" width="6" height="400"/>
-  <rect class="road" x="42" y="10" width="220" height="400"/>
-  <rect class="kerb" x="262" y="10" width="6" height="400"/>
-  <rect class="pave" x="268" y="10" width="22" height="400"/>
-  <path class="lane" d="M152 14 L152 406"/>
-  <!-- overtaking path -->
-  <path class="ln-teal" d="M97 304 C97 272 200 292 200 252 L200 182 C200 142 97 162 97 122 L97 42" marker-end="url(#t)"/>
-  <!-- oncoming car C (heading down) -->
-  <rect class="car-c" x="185" y="18" width="44" height="84" rx="10"/>
-  <rect class="glass" x="191" y="34" width="32" height="10" rx="3"/>
-  <rect class="glass" x="191" y="72" width="32" height="14" rx="3"/>
-  <text x="207" y="64" class="t-inv t-mid">C</text>
-  <path class="ln-red" d="M246 40 L246 92" marker-end="url(#r)"/>
-  <!-- vehicle B being overtaken -->
-  <rect class="car-b" x="75" y="170" width="44" height="84" rx="10"/>
-  <rect class="glass" x="81" y="186" width="32" height="14" rx="3"/>
-  <rect class="glass" x="81" y="228" width="32" height="10" rx="3"/>
-  <text x="97" y="221" class="t-mid">B</text>
+  <!-- road running left to right; you travel to the right, so your (left-hand) lane is the top one -->
+  <rect class="pave" x="10" y="10" width="700" height="14"/>
+  <rect class="kerb" x="10" y="24" width="700" height="6"/>
+  <rect class="road" x="10" y="30" width="700" height="140"/>
+  <rect class="kerb" x="10" y="170" width="700" height="6"/>
+  <rect class="pave" x="10" y="176" width="700" height="14"/>
+  <path class="lane" d="M14 100 L706 100"/>
+  <!-- overtaking path (A's nose) -->
+  <path class="ln-teal" d="M112 65 C140 65 150 135 182 135 L452 135 C488 135 500 65 536 65 L600 65" marker-end="url(#t)"/>
   <!-- you, A -->
-  <rect class="car" x="75" y="320" width="44" height="84" rx="10"/>
-  <rect class="glass" x="81" y="336" width="32" height="14" rx="3"/>
-  <rect class="glass" x="81" y="378" width="32" height="10" rx="3"/>
-  <text x="97" y="371" class="t-inv t-mid">A</text>
+  <rect class="car" x="20" y="43" width="84" height="44" rx="10"/>
+  <rect class="glass" x="74" y="49" width="14" height="32" rx="4"/>
+  <rect class="glass" x="32" y="50" width="10" height="30" rx="4"/>
+  <text x="58" y="70" class="t-inv t-mid">A</text>
+  <!-- vehicle B being overtaken -->
+  <rect class="car-b" x="194" y="43" width="84" height="44" rx="10"/>
+  <rect class="glass" x="248" y="49" width="14" height="32" rx="4"/>
+  <rect class="glass" x="206" y="50" width="10" height="30" rx="4"/>
+  <text x="232" y="70" class="t-mid">B</text>
+  <!-- oncoming car C (heading left) -->
+  <rect class="car-c" x="622" y="113" width="84" height="44" rx="10"/>
+  <rect class="glass" x="638" y="119" width="14" height="32" rx="4"/>
+  <rect class="glass" x="680" y="120" width="10" height="30" rx="4"/>
+  <text x="664" y="140" class="t-inv t-mid">C</text>
+  <path class="ln-red" d="M614 135 L578 135" marker-end="url(#r)"/>
   <!-- numbered points on the path -->
-  <circle class="f-teal" cx="97" cy="296" r="11"/><text x="97" y="301" class="t-inv t-mid">1</text>
-  <circle class="f-teal" cx="200" cy="216" r="11"/><text x="200" y="221" class="t-inv t-mid">2</text>
-  <circle class="f-teal" cx="149" cy="151" r="11"/><text x="149" y="156" class="t-inv t-mid">3</text>
-  <circle class="f-teal" cx="97" cy="84" r="11"/><text x="97" y="89" class="t-inv t-mid">4</text>
-  <!-- legend -->
-  <text x="310" y="38" class="t-l">Overtaking in four stages</text>
-  <circle class="f-teal" cx="322" cy="76" r="12"/><text x="322" y="81" class="t-inv t-mid">1</text>
-  <text x="344" y="81" class="t-teal">Stay back and check</text>
-  <text x="344" y="101" class="t-s">Any sign or line that forbids overtaking?</text>
-  <text x="344" y="119" class="t-s">What is B signalling? Is C far enough away?</text>
-  <text x="344" y="137" class="t-s">Mirrors: is anyone overtaking you?</text>
-  <circle class="f-teal" cx="322" cy="174" r="12"/><text x="322" y="179" class="t-inv t-mid">2</text>
-  <text x="344" y="179" class="t-teal">Signal, blind spot, move out</text>
-  <text x="344" y="199" class="t-s">Tap the horn as you are about to pass.</text>
-  <text x="344" y="217" class="t-s">Keep a safe gap from B while passing.</text>
-  <circle class="f-teal" cx="322" cy="254" r="12"/><text x="322" y="259" class="t-inv t-mid">3</text>
-  <text x="344" y="259" class="t-teal">Signal left</text>
-  <text x="344" y="279" class="t-s">Show that you intend to go back to the left.</text>
-  <circle class="f-teal" cx="322" cy="316" r="12"/><text x="322" y="321" class="t-inv t-mid">4</text>
-  <text x="344" y="321" class="t-teal">Return to the left lane</text>
-  <text x="344" y="341" class="t-s">Only when you can see B in your</text>
-  <text x="344" y="359" class="t-s">rear-view mirror.</text>
-  <text x="310" y="398" class="t-s t-mut">A = you · B = the vehicle you overtake · C = oncoming car</text>
+  <circle class="f-teal" cx="122" cy="65" r="11"/><text x="122" y="70" class="t-inv t-mid">1</text>
+  <circle class="f-teal" cx="236" cy="135" r="11"/><text x="236" y="140" class="t-inv t-mid">2</text>
+  <circle class="f-teal" cx="430" cy="135" r="11"/><text x="430" y="140" class="t-inv t-mid">3</text>
+  <circle class="f-teal" cx="560" cy="65" r="11"/><text x="560" y="70" class="t-inv t-mid">4</text>
+  <!-- legend, two columns -->
+  <circle class="f-teal" cx="30" cy="216" r="12"/><text x="30" y="221" class="t-inv t-mid">1</text>
+  <text x="52" y="221" class="t-teal">Stay back and check</text>
+  <text x="52" y="241" class="t-s">Any sign or line that forbids overtaking?</text>
+  <text x="52" y="259" class="t-s">What is B signalling? Is C far enough away?</text>
+  <text x="52" y="277" class="t-s">Mirrors: is anyone overtaking you?</text>
+  <circle class="f-teal" cx="30" cy="308" r="12"/><text x="30" y="313" class="t-inv t-mid">2</text>
+  <text x="52" y="313" class="t-teal">Signal, blind spot, move out</text>
+  <text x="52" y="333" class="t-s">Tap the horn as you are about to pass.</text>
+  <text x="52" y="351" class="t-s">Keep a safe gap from B while passing.</text>
+  <circle class="f-teal" cx="386" cy="216" r="12"/><text x="386" y="221" class="t-inv t-mid">3</text>
+  <text x="408" y="221" class="t-teal">Signal left</text>
+  <text x="408" y="241" class="t-s">Still in the right lane, well past B.</text>
+  <text x="408" y="259" class="t-s">Show that you intend to go back to the left.</text>
+  <circle class="f-teal" cx="386" cy="308" r="12"/><text x="386" y="313" class="t-inv t-mid">4</text>
+  <text x="408" y="313" class="t-teal">Return to the left lane</text>
+  <text x="408" y="333" class="t-s">Only when you can see B in your</text>
+  <text x="408" y="351" class="t-s">rear-view mirror.</text>
+  <text x="20" y="388" class="t-s t-mut">A = you · B = the vehicle you overtake · C = oncoming car · you keep left, so your lane is the top one</text>
 </svg>

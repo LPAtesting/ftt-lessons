@@ -1,0 +1,72 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+  <title>When you suddenly cannot see: a loose bonnet lifted by the wind blocks your view, so brake smoothly and stop at the side; stones fly back from loaded lorries, so keep well back</title>
+  <defs>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+  </defs>
+  <!-- panel A: loose bonnet, side view, car facing right -->
+  <rect class="f-card" x="6" y="6" width="348" height="308" rx="14"/>
+  <text x="180" y="36" class="t-l t-mid">Loose bonnet</text>
+  <rect class="f-grey-s" x="22" y="218" width="316" height="10" rx="4"/>
+  <path class="car" d="M84 150 L112 102 L214 102 L242 150 Z"/>
+  <path class="glass" d="M100 146 L119 110 L160 110 L160 146 Z"/>
+  <path class="glass" d="M168 110 L210 110 L229 146 L168 146 Z"/>
+  <rect class="car" x="40" y="148" width="260" height="52" rx="12"/>
+  <circle class="kerb" cx="90" cy="200" r="19.5"/>
+  <circle class="tyre" cx="90" cy="200" r="17"/>
+  <circle class="car-g" cx="90" cy="200" r="6"/>
+  <circle class="kerb" cx="250" cy="200" r="19.5"/>
+  <circle class="tyre" cx="250" cy="200" r="17"/>
+  <circle class="car-g" cx="250" cy="200" r="6"/>
+  <circle class="f-ink" cx="190" cy="126" r="9"/>
+  <path class="ln-teal ln-dash" d="M202 126 L238 126"/>
+  <path class="f-teal" d="M240 150 L254 150 L277 78 L263 74 Z"/>
+  <path class="ln-red" d="M249 110 L265 126 M265 110 L249 126"/>
+  <text x="262" y="60" class="t-s t-red t-mid">Bonnet up, view blocked</text>
+  <path class="ln-mut" d="M338 100 L294 100 M338 120 L288 120 M338 140 L310 140"/>
+  <text x="180" y="252" class="t-s t-mut t-mid">Not fastened + high speed: the wind lifts it</text>
+  <text x="180" y="278" class="t-s t-green t-mid">Stay calm, brake smoothly,</text>
+  <text x="180" y="296" class="t-s t-green t-mid">stop at the side, close it</text>
+  <!-- panel B: keep back from lorries -->
+  <rect class="f-card" x="366" y="6" width="348" height="308" rx="14"/>
+  <text x="540" y="36" class="t-l t-mid">Windscreen: keep back</text>
+  <rect class="pave" x="380" y="56" width="14" height="248"/>
+  <rect class="kerb" x="394" y="56" width="5" height="248"/>
+  <rect class="road" x="399" y="56" width="120" height="248"/>
+  <!-- lorry, open bed with gravel -->
+  <rect class="tyre" x="432" y="68" width="8" height="16" rx="3"/>
+  <rect class="tyre" x="480" y="68" width="8" height="16" rx="3"/>
+  <rect class="tyre" x="432" y="128" width="8" height="18" rx="3"/>
+  <rect class="tyre" x="480" y="128" width="8" height="18" rx="3"/>
+  <rect class="car-b" x="440" y="60" width="40" height="26" rx="6"/>
+  <rect class="glass" x="446" y="64" width="28" height="8" rx="2"/>
+  <rect class="car-b" x="436" y="90" width="48" height="60" rx="4"/>
+  <circle class="f-mut" cx="448" cy="102" r="4"/>
+  <circle class="f-mut" cx="462" cy="110" r="4"/>
+  <circle class="f-mut" cx="474" cy="100" r="4"/>
+  <circle class="f-mut" cx="452" cy="122" r="4"/>
+  <circle class="f-mut" cx="470" cy="128" r="4"/>
+  <circle class="f-mut" cx="458" cy="138" r="4"/>
+  <!-- stones thrown back -->
+  <circle class="kerb" cx="450" cy="164" r="3.5"/>
+  <circle class="kerb" cx="468" cy="172" r="3.5"/>
+  <circle class="kerb" cx="444" cy="184" r="3.5"/>
+  <circle class="kerb" cx="474" cy="192" r="3.5"/>
+  <circle class="kerb" cx="458" cy="194" r="3.5"/>
+  <!-- the gap -->
+  <path class="lane-solid" d="M504 158 L512 158 L512 228 L504 228"/>
+  <text x="495" y="222" class="t-s t-inv t-end">well back</text>
+  <!-- you -->
+  <rect class="tyre" x="433" y="242" width="8" height="18" rx="3"/>
+  <rect class="tyre" x="477" y="242" width="8" height="18" rx="3"/>
+  <rect class="tyre" x="433" y="274" width="8" height="18" rx="3"/>
+  <rect class="tyre" x="477" y="274" width="8" height="18" rx="3"/>
+  <rect class="car" x="439" y="232" width="40" height="68" rx="9"/>
+  <rect class="glass" x="444" y="246" width="30" height="11" rx="3"/>
+  <text x="459" y="286" class="t-s t-inv t-mid">You</text>
+  <text x="532" y="88" class="t-s">Wheels and loose</text>
+  <text x="532" y="106" class="t-s">loads throw stones</text>
+  <text x="532" y="150" class="t-s t-green">Keep well back from</text>
+  <text x="532" y="168" class="t-s t-green">lorries with gravel</text>
+  <text x="532" y="212" class="t-s t-mut">Stony road: stay back</text>
+  <text x="532" y="230" class="t-s t-mut">from every vehicle</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg">
+  <title>High beam lights about 100 m of road: drive at a speed that lets you stop inside the lit stretch. Driver A can stop inside the light. Driver B is too fast, and the stop runs into the dark, the danger area.</title>
+  <!-- bracket: how far the high beam reaches -->
+  <text x="263" y="53" class="t-s t-mid">high beam lights about 100 m</text>
+  <path class="ln-mut" d="M96 64 L96 76 M96 70 L430 70 M430 64 L430 76"/>
+  <!-- road, one lane -->
+  <rect class="road" x="10" y="84" width="700" height="52"/>
+  <!-- beam -->
+  <path class="zebra" d="M96 103 L96 117 L430 132 L430 88 Z"/>
+  <text x="570" y="115" class="t-s t-inv t-mid">dark</text>
+  <!-- you -->
+  <rect class="car" x="36" y="96" width="60" height="28" rx="7"/>
+  <rect class="glass" x="80" y="100" width="9" height="20" rx="3"/>
+  <!-- end of the light -->
+  <path class="ln-dash" d="M430 44 L430 262"/>
+  <!-- stopping distances -->
+  <text x="96" y="158" class="t-s t-mut">Stopping distance:</text>
+  <path class="ln-green" d="M96 170 L96 182 M96 176 L380 176 M380 170 L380 182"/>
+  <text x="96" y="202" class="t-s t-green">Driver A: right speed, stops inside the light</text>
+  <text x="515" y="210" class="t-s t-red t-mid">danger area</text>
+  <rect class="f-red-s" x="430" y="222" width="170" height="16"/>
+  <path class="ln-teal" d="M96 224 L96 236 M96 230 L430 230"/>
+  <path class="ln-red" d="M430 230 L600 230 M600 222 L600 238"/>
+  <text x="96" y="258" class="t-s t-red">Driver B: too fast, the stop runs into the dark</text>
+</svg>

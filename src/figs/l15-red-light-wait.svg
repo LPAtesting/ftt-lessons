@@ -1,0 +1,59 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg">
+  <title>Waiting at a red light: close up behind the queue and keep the crossing clear; do not hang back in the shade far from the junction</title>
+  <!-- panel A: courteous -->
+  <rect class="f-card" x="6" y="6" width="348" height="408" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid t-green">Courteous</text>
+  <rect class="road" x="20" y="46" width="320" height="46"/>
+  <path class="lane" d="M20 69 L96 69 M340 69 L264 69"/>
+  <rect class="road" x="120" y="92" width="120" height="270"/>
+  <path class="lane" d="M120 100 L240 100 M120 118 L240 118"/>
+  <path class="lane-solid" d="M120 126 L180 126"/>
+  <path class="lane" d="M180 132 L180 362"/>
+  <text x="112" y="113" class="t-s t-end">crossing</text>
+  <text x="112" y="134" class="t-s t-end">stop line</text>
+  <rect class="f-ink" x="98" y="146" width="14" height="40" rx="4"/>
+  <circle class="f-red" cx="105" cy="156" r="4"/>
+  <circle class="f-mut" cx="105" cy="166" r="4"/>
+  <circle class="f-mut" cx="105" cy="176" r="4"/>
+  <ellipse class="tyre" opacity="0.3" cx="136" cy="330" rx="50" ry="32"/>
+  <circle class="grass" cx="74" cy="328" r="26"/>
+  <circle class="ln-green" cx="74" cy="328" r="26"/>
+  <text x="64" y="290" class="t-s t-mid">shady tree</text>
+  <rect class="car-g" x="129" y="132" width="42" height="76" rx="10"/>
+  <rect class="glass" x="135" y="146" width="30" height="12" rx="3"/>
+  <rect class="glass" x="135" y="188" width="30" height="8" rx="3"/>
+  <rect class="car" x="129" y="214" width="42" height="76" rx="10"/>
+  <rect class="glass" x="135" y="228" width="30" height="12" rx="3"/>
+  <rect class="glass" x="135" y="270" width="30" height="8" rx="3"/>
+  <text x="150" y="260" class="t-inv t-mid">You</text>
+  <text x="180" y="384" class="t-green t-mid">Close up behind the queue</text>
+  <text x="180" y="404" class="t-s t-mid">Stop behind the line: crossing kept clear</text>
+  <!-- panel B: discourteous -->
+  <rect class="f-card" x="366" y="6" width="348" height="408" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid t-red">Discourteous</text>
+  <rect class="road" x="380" y="46" width="320" height="46"/>
+  <path class="lane" d="M380 69 L456 69 M700 69 L624 69"/>
+  <rect class="road" x="480" y="92" width="120" height="270"/>
+  <path class="lane" d="M480 100 L600 100 M480 118 L600 118"/>
+  <path class="lane-solid" d="M480 126 L540 126"/>
+  <path class="lane" d="M540 132 L540 362"/>
+  <text x="472" y="113" class="t-s t-end">crossing</text>
+  <text x="472" y="134" class="t-s t-end">stop line</text>
+  <rect class="f-ink" x="458" y="146" width="14" height="40" rx="4"/>
+  <circle class="f-red" cx="465" cy="156" r="4"/>
+  <circle class="f-mut" cx="465" cy="166" r="4"/>
+  <circle class="f-mut" cx="465" cy="176" r="4"/>
+  <ellipse class="tyre" opacity="0.3" cx="496" cy="330" rx="50" ry="32"/>
+  <circle class="grass" cx="434" cy="328" r="26"/>
+  <circle class="ln-green" cx="434" cy="328" r="26"/>
+  <text x="424" y="290" class="t-s t-mid">shady tree</text>
+  <rect class="car-c" x="489" y="284" width="42" height="76" rx="10"/>
+  <rect class="glass" x="495" y="298" width="30" height="12" rx="3"/>
+  <rect class="glass" x="495" y="340" width="30" height="8" rx="3"/>
+  <path class="ln-dash ln-red" d="M510 132 L510 278"/>
+  <path class="ln-red" d="M498 132 L522 132 M498 278 L522 278"/>
+  <text x="472" y="228" class="t-s t-red t-end">wasted</text>
+  <text x="472" y="244" class="t-s t-red t-end">gap</text>
+  <text x="540" y="384" class="t-red t-mid">Waiting in the shade, far back</text>
+  <text x="540" y="404" class="t-s t-mid">Selfish: it slows traffic at the junction</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>At an uncontrolled cross road, vehicle A is turning right and gives way to vehicles B, C and D, which are all going straight: B from A's left, C from A's right and D from ahead</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+    <marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+    <marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="328" rx="14"/>
+  <rect class="road" x="150" y="14" width="100" height="312"/>
+  <rect class="road" x="14" y="120" width="376" height="100"/>
+  <path class="lane" d="M200 14 L200 116 M200 226 L200 326 M14 170 L146 170 M254 170 L390 170"/>
+  <!-- A: you, heading up, turning right (dashed = waits) -->
+  <g transform="translate(175,274)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="175" y="280" class="t-inv t-mid">A</text>
+  <path class="ln-teal" d="M175 238 L175 184 Q175 145 215 145 L330 145" stroke-dasharray="8 6" marker-end="url(#mt)"/>
+  <!-- B: from A's left, going straight (heading right) -->
+  <g transform="translate(56,145) rotate(90)">
+    <rect class="car-b" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="54" y="150" class="t-inv t-mid">B</text>
+  <path class="ln-amber" d="M94 145 L160 145" marker-end="url(#ma)"/>
+  <!-- C: from A's right, going straight (heading left) -->
+  <g transform="translate(330,195) rotate(-90)">
+    <rect class="car-c" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="332" y="200" class="t-inv t-mid">C</text>
+  <path class="ln-red" d="M292 195 L222 195" marker-end="url(#mr)"/>
+  <!-- D: oncoming from ahead, going straight (heading down) -->
+  <g transform="translate(225,54) rotate(180)">
+    <rect class="car-g" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="225" y="59" class="t-inv t-mid">D</text>
+  <path class="f-mut" d="M223.5 92 L226.5 92 L226.5 116 L234 116 L225 132 L216 116 L223.5 116 Z"/>
+  <!-- text panel -->
+  <text x="410" y="46" class="t-l">You are turning right</text>
+  <text x="410" y="72" class="t-s t-mut">No lights, no STOP or GIVE WAY sign.</text>
+  <text x="410" y="108">Rule: a turning vehicle gives</text>
+  <text x="410" y="128">way to vehicles going straight</text>
+  <text x="410" y="172" class="t-amber">B, C and D go first</text>
+  <text x="410" y="192" class="t-s">B comes from your left, C from your</text>
+  <text x="410" y="210" class="t-s">right and D from ahead. All go straight.</text>
+  <text x="410" y="250" class="t-teal">A (you) waits for all three</text>
+  <text x="410" y="270" class="t-s">Even B: being on its right does not</text>
+  <text x="410" y="288" class="t-s">let you turn across it.</text>
+</svg>

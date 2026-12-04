@@ -1,13 +1,13 @@
-<svg viewBox="0 0 720 310" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
   <title>After overtaking, return to the left only when the overtaken vehicle B can be seen in your rear-view mirror</title>
   <defs>
     <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
   </defs>
   <!-- panel 1: too early -->
-  <rect class="f-card" x="6" y="6" width="348" height="298" rx="14"/>
+  <rect class="f-card" x="6" y="6" width="348" height="388" rx="14"/>
   <text x="180" y="32" class="t-l t-mid t-red">Too early</text>
-  <rect class="road" x="24" y="46" width="120" height="246"/>
-  <path class="lane" d="M84 50 L84 290"/>
+  <rect class="road" x="24" y="46" width="120" height="336"/>
+  <path class="lane" d="M84 50 L84 378"/>
   <rect class="car-b" x="32" y="150" width="44" height="84" rx="10"/>
   <rect class="glass" x="38" y="166" width="32" height="14" rx="3"/>
   <rect class="glass" x="38" y="208" width="32" height="10" rx="3"/>
@@ -25,15 +25,15 @@
   <text x="165" y="196" class="t-s">Moving left now cuts in.</text>
   <text x="250" y="250" class="t-xl t-mid t-red">WAIT</text>
   <!-- panel 2: safe -->
-  <rect class="f-card" x="366" y="6" width="348" height="298" rx="14"/>
+  <rect class="f-card" x="366" y="6" width="348" height="388" rx="14"/>
   <text x="540" y="32" class="t-l t-mid t-green">Safe to return</text>
-  <rect class="road" x="384" y="46" width="120" height="246"/>
-  <path class="lane" d="M444 50 L444 290"/>
+  <rect class="road" x="384" y="46" width="120" height="336"/>
+  <path class="lane" d="M444 50 L444 378"/>
   <path class="ln-teal" d="M474 100 C474 78 414 88 414 60" marker-end="url(#t)"/>
-  <rect class="car-b" x="392" y="200" width="44" height="84" rx="10"/>
-  <rect class="glass" x="398" y="216" width="32" height="14" rx="3"/>
-  <rect class="glass" x="398" y="258" width="32" height="10" rx="3"/>
-  <text x="414" y="251" class="t-mid">B</text>
+  <rect class="car-b" x="392" y="290" width="44" height="84" rx="10"/>
+  <rect class="glass" x="398" y="306" width="32" height="14" rx="3"/>
+  <rect class="glass" x="398" y="348" width="32" height="10" rx="3"/>
+  <text x="414" y="341" class="t-mid">B</text>
   <rect class="car" x="452" y="104" width="44" height="84" rx="10"/>
   <rect class="glass" x="458" y="120" width="32" height="14" rx="3"/>
   <rect class="glass" x="458" y="162" width="32" height="10" rx="3"/>
@@ -41,9 +41,10 @@
   <text x="610" y="62" class="t-s t-mid t-mut">Your rear-view mirror</text>
   <rect class="f-grey-s" x="525" y="70" width="170" height="60" rx="12"/>
   <rect class="road-l" x="533" y="77" width="154" height="46" rx="7"/>
-  <rect class="car-b" x="588" y="86" width="44" height="30" rx="7"/>
-  <rect class="glass" x="594" y="90" width="32" height="10" rx="3"/>
-  <text x="652" y="106" class="t-inv">B</text>
+  <path class="lane" d="M600 81 L600 121"/>
+  <rect class="car-b" x="546" y="86" width="44" height="30" rx="7"/>
+  <rect class="glass" x="552" y="90" width="32" height="10" rx="3"/>
+  <text x="568" y="113" class="t-s t-mid">B</text>
   <text x="525" y="160" class="t-s">B is in your rear-view</text>
   <text x="525" y="178" class="t-s">mirror: there is room.</text>
   <text x="525" y="196" class="t-s">Signal left, then return.</text>

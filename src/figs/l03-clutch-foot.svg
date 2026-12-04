@@ -1,0 +1,67 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>How the left foot works the clutch pedal: ball of the foot, heel off the floorboard, press and release from the knee, then the foot back on the floorboard</title>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <text x="360" y="28" class="t-l t-mid">Your left foot on the clutch</text>
+  <!-- panel 1 -->
+  <rect class="f-card" x="12" y="44" width="162" height="220" rx="12"/>
+  <rect class="f-grey-s" x="20" y="190" width="146" height="6" rx="2"/>
+  <path class="ln-mut" d="M20 190 L166 190"/>
+  <path class="ln" d="M123.2 140.9 C139.2 132.9 162 106 160 56"/>
+  <circle class="f-mut" cx="160" cy="56" r="4"/>
+  <path class="f-mut" d="M107.9 143.1 L127.7 129.2 L131.7 135 L111.9 148.8 Z"/>
+  <path class="f-teal-s" d="M14 62.7 L47.1 62.7 A10.5 10.5 0 0 1 56.5 68.4 L86.4 127.2 A10.5 10.5 0 0 1 67.7 136.7 L40.7 83.7 L14 83.7 Z"/>
+  <path class="ln-teal" d="M14 62.7 L47.1 62.7 A10.5 10.5 0 0 1 56.5 68.4 L86.4 127.2 A10.5 10.5 0 0 1 67.7 136.7 L40.7 83.7 L14 83.7"/>
+  <path class="f-teal" d="M82 160 L127.1 128.4 L130.3 121 L124.9 116.3 L117.3 117.4 L99.3 124.8 L85.4 122.9 L68.5 131.7 L65.4 142.2 L76.7 158.5 Z"/>
+  <circle class="f-amber" cx="117.5" cy="135.7" r="5"/>
+  <text x="93" y="216" class="t-mid">Ball of the foot</text>
+  <text x="93" y="236" class="t-s t-mid">press with the ball</text>
+  <text x="93" y="252" class="t-s t-mid">of your left foot</text>
+  <!-- panel 2 -->
+  <rect class="f-card" x="190" y="44" width="162" height="220" rx="12"/>
+  <rect class="f-grey-s" x="198" y="190" width="146" height="6" rx="2"/>
+  <path class="ln-mut" d="M198 190 L344 190"/>
+  <path class="ln" d="M301.2 140.9 C317.2 132.9 340 106 338 56"/>
+  <circle class="f-mut" cx="338" cy="56" r="4"/>
+  <path class="f-mut" d="M285.9 143.1 L305.7 129.2 L309.7 135 L289.9 148.8 Z"/>
+  <path class="f-teal-s" d="M192 62.7 L225.1 62.7 A10.5 10.5 0 0 1 234.5 68.4 L264.4 127.2 A10.5 10.5 0 0 1 245.7 136.7 L218.7 83.7 L192 83.7 Z"/>
+  <path class="ln-teal" d="M192 62.7 L225.1 62.7 A10.5 10.5 0 0 1 234.5 68.4 L264.4 127.2 A10.5 10.5 0 0 1 245.7 136.7 L218.7 83.7 L192 83.7"/>
+  <path class="f-teal" d="M260 160 L305.1 128.4 L308.3 121 L302.9 116.3 L295.3 117.4 L277.3 124.8 L263.4 122.9 L246.5 131.7 L243.4 142.2 L254.7 158.5 Z"/>
+  <path class="ln-red" d="M259 163 L259 187" marker-start="url(#r)" marker-end="url(#r)"/>
+  <text x="271" y="216" class="t-mid">Heel up</text>
+  <text x="271" y="236" class="t-s t-mid">heel clear of the</text>
+  <text x="271" y="252" class="t-s t-mid">floorboard</text>
+  <!-- panel 3 -->
+  <rect class="f-card" x="368" y="44" width="162" height="220" rx="12"/>
+  <rect class="f-grey-s" x="376" y="190" width="146" height="6" rx="2"/>
+  <path class="ln-mut" d="M376 190 L522 190"/>
+  <path class="ln" d="M479.2 140.9 C495.2 132.9 518 106 516 56"/>
+  <circle class="f-mut" cx="516" cy="56" r="4"/>
+  <path class="f-mut" d="M463.9 143.1 L483.7 129.2 L487.7 135 L467.9 148.8 Z"/>
+  <path class="f-teal-s" d="M370 62.7 L403.1 62.7 A10.5 10.5 0 0 1 412.5 68.4 L442.4 127.2 A10.5 10.5 0 0 1 423.7 136.7 L396.7 83.7 L370 83.7 Z"/>
+  <path class="ln-teal" d="M370 62.7 L403.1 62.7 A10.5 10.5 0 0 1 412.5 68.4 L442.4 127.2 A10.5 10.5 0 0 1 423.7 136.7 L396.7 83.7 L370 83.7"/>
+  <path class="f-teal" d="M438 160 L483.1 128.4 L486.3 121 L480.9 116.3 L473.3 117.4 L455.3 124.8 L441.4 122.9 L424.5 131.7 L421.4 142.2 L432.7 158.5 Z"/>
+  <circle class="ln-dash" cx="403.1" cy="73.2" r="19"/>
+  <path class="ln-amber" d="M474.8 152.6 L488 171.4" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="449" y="216" class="t-mid">Use your knee</text>
+  <text x="449" y="236" class="t-s t-mid">the knee moves to</text>
+  <text x="449" y="252" class="t-s t-mid">press and release</text>
+  <!-- panel 4 -->
+  <rect class="f-card" x="546" y="44" width="162" height="220" rx="12"/>
+  <rect class="f-grey-s" x="554" y="190" width="146" height="6" rx="2"/>
+  <path class="ln-mut" d="M554 190 L700 190"/>
+  <path class="ln" d="M657.2 140.9 C673.2 132.9 696 106 694 56"/>
+  <circle class="f-mut" cx="694" cy="56" r="4"/>
+  <path class="f-mut" d="M641.9 143.1 L661.7 129.2 L665.7 135 L645.9 148.8 Z"/>
+  <path class="f-teal-s" d="M548 87.7 L580.6 87.7 A10.5 10.5 0 0 1 590.9 96.4 L602.4 161.4 A10.5 10.5 0 0 1 581.7 165 L571.8 108.7 L548 108.7 Z"/>
+  <path class="ln-teal" d="M548 87.7 L580.6 87.7 A10.5 10.5 0 0 1 590.9 96.4 L602.4 161.4 A10.5 10.5 0 0 1 581.7 165 L571.8 108.7 L548 108.7"/>
+  <path class="f-teal" d="M580 189 L635 189 L641.9 184.7 L640.2 177.8 L633.3 174.4 L614.4 170.1 L604.1 160.6 L585.2 158 L576.6 164.9 L576.6 184.7 Z"/>
+  <circle class="f-green" cx="624" cy="152" r="10"/>
+  <path class="lane-solid" d="M619.5 152.2 L623 155.8 L628.8 148.6"/>
+  <text x="627" y="216" class="t-mid">Foot down after</text>
+  <text x="627" y="236" class="t-s t-mid">then rest it on</text>
+  <text x="627" y="252" class="t-s t-mid">the floorboard</text>
+  <text x="360" y="288" class="t-s t-mut t-mid">Accelerator is different: right foot, heel resting on the floorboard.</text>
+</svg>

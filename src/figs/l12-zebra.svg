@@ -1,5 +1,5 @@
 <svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
-  <title>A zebra crossing with zig-zag lines before it: inside the zig-zag area do not stop, park, overtake or accelerate</title>
+  <title>A zebra crossing with zig-zag lines on both sides of it: inside the zig-zag area do not stop, park, overtake or accelerate</title>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
   </defs>
@@ -21,11 +21,13 @@
   <!-- stop lines -->
   <path class="lane-solid" d="M82 142 L158 142"/>
   <path class="lane-solid" d="M162 84 L238 84"/>
-  <!-- zig-zag lines: your approach (below) and the opposite approach (above) -->
+  <!-- zig-zag lines on both sides of the crossing -->
   <path class="lane-solid" d="M86 154 L96 168 L86 182 L96 196 L86 210 L96 224 L86 238 L96 252 L86 266 L96 280 L86 294 L96 308 L86 322 L96 336"/>
   <path class="lane-solid" d="M155 154 L165 168 L155 182 L165 196 L155 210 L165 224 L155 238 L165 252 L155 266 L165 280 L155 294 L165 308 L155 322 L165 336"/>
   <path class="lane-solid" d="M234 22 L224 36 L234 50 L224 64 L234 76"/>
   <path class="lane-solid" d="M165 22 L155 36 L165 50 L155 64 L165 76"/>
+  <path class="lane-solid" d="M86 22 L96 36 L86 50 L96 64 L86 76"/>
+  <path class="lane-solid" d="M234 154 L224 168 L234 182 L224 196 L234 210 L224 224 L234 238 L224 252 L234 266 L224 280 L234 294 L224 308 L234 322 L224 336"/>
   <!-- pedestrian on the crossing -->
   <ellipse class="car-b" cx="200" cy="112" rx="6" ry="10"/>
   <circle class="glass" cx="200" cy="112" r="4.5"/>

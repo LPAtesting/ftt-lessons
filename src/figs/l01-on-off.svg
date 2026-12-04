@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 276" xmlns="http://www.w3.org/2000/svg">
+  <title>ON/OFF braking, shown as one car at four moments as it slows towards a stop line: press the brake pedal, release it, press again, then press enough to stop. The brake lights flash on and off, which warns the driver behind. The method stops the wheels locking and dries wet brakes, but it is not for an emergency stop.</title>
+  <rect class="grass" x="0" y="8" width="720" height="18"/>
+  <rect class="kerb" x="0" y="26" width="720" height="6"/>
+  <rect class="road" x="0" y="32" width="720" height="108"/>
+  <path class="lane" d="M0 120 L720 120"/>
+  <path class="lane-solid" d="M660 34 L660 118"/>
+  <rect class="car-b" x="-50" y="52" width="84" height="40" rx="10"/>
+  <rect class="glass" x="14" y="58" width="12" height="28" rx="4"/>
+  <!-- position 1 -->
+  <rect class="car" x="100" y="52" width="84" height="40" rx="10"/>
+  <rect class="glass" x="156" y="58" width="14" height="28" rx="4"/>
+  <rect class="glass" x="112" y="59" width="10" height="26" rx="4"/>
+  <rect class="f-red" x="97" y="56" width="7" height="9" rx="2"/>
+  <rect class="f-red" x="97" y="79" width="7" height="9" rx="2"/>
+  <text x="142" y="162" class="t-s t-mid">1. Press</text>
+  <text x="142" y="180" class="t-s t-mid t-mut">brake lights on</text>
+  <!-- position 2 -->
+  <rect class="car" x="240" y="52" width="84" height="40" rx="10"/>
+  <rect class="glass" x="296" y="58" width="14" height="28" rx="4"/>
+  <rect class="glass" x="252" y="59" width="10" height="26" rx="4"/>
+  <text x="282" y="162" class="t-s t-mid">2. Release</text>
+  <text x="282" y="180" class="t-s t-mid t-mut">brake lights off</text>
+  <!-- position 3 -->
+  <rect class="car" x="380" y="52" width="84" height="40" rx="10"/>
+  <rect class="glass" x="436" y="58" width="14" height="28" rx="4"/>
+  <rect class="glass" x="392" y="59" width="10" height="26" rx="4"/>
+  <rect class="f-red" x="377" y="56" width="7" height="9" rx="2"/>
+  <rect class="f-red" x="377" y="79" width="7" height="9" rx="2"/>
+  <text x="422" y="162" class="t-s t-mid">3. Press again</text>
+  <text x="422" y="180" class="t-s t-mid t-mut">brake lights on</text>
+  <!-- position 4 -->
+  <rect class="car" x="520" y="52" width="84" height="40" rx="10"/>
+  <rect class="glass" x="576" y="58" width="14" height="28" rx="4"/>
+  <rect class="glass" x="532" y="59" width="10" height="26" rx="4"/>
+  <rect class="f-red" x="517" y="56" width="7" height="9" rx="2"/>
+  <rect class="f-red" x="517" y="79" width="7" height="9" rx="2"/>
+  <text x="562" y="162" class="t-s t-mid">4. Press to stop</text>
+  <text x="562" y="180" class="t-s t-mid t-mut">brake lights on</text>
+  <rect class="f-green-s" x="112" y="196" width="168" height="28" rx="14"/>
+  <text x="196" y="215" class="t-s t-mid">warns drivers behind</text>
+  <rect class="f-green-s" x="292" y="196" width="168" height="28" rx="14"/>
+  <text x="376" y="215" class="t-s t-mid">stops wheels locking</text>
+  <rect class="f-green-s" x="472" y="196" width="136" height="28" rx="14"/>
+  <text x="540" y="215" class="t-s t-mid">dries wet brakes</text>
+  <rect class="f-red-s" x="250" y="236" width="220" height="28" rx="14"/>
+  <text x="360" y="255" class="t-s t-mid t-red">NOT for an emergency stop</text>
+</svg>

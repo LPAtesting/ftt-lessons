@@ -1,0 +1,62 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>Lane discipline: straddling, weaving and cutting in are all wrong; keep left and stay inside one lane</title>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+  </defs>
+  <!-- panel 1: straddling -->
+  <rect class="f-card" x="6" y="6" width="228" height="340" rx="14"/>
+  <text x="120" y="34" class="t-l t-mid t-red">Straddling</text>
+  <rect class="road" x="60" y="48" width="120" height="246"/>
+  <path class="lane" d="M120 48 L120 294"/>
+  <rect class="car-c" x="100" y="80" width="40" height="58" rx="9"/>
+  <rect class="glass" x="106" y="91" width="28" height="10" rx="3"/>
+  <rect class="glass" x="106" y="123" width="28" height="7" rx="3"/>
+  <rect class="car-g" x="70" y="176" width="40" height="58" rx="9"/>
+  <rect class="glass" x="76" y="187" width="28" height="10" rx="3"/>
+  <rect class="glass" x="76" y="219" width="28" height="7" rx="3"/>
+  <rect class="car-g" x="130" y="176" width="40" height="58" rx="9"/>
+  <rect class="glass" x="136" y="187" width="28" height="10" rx="3"/>
+  <rect class="glass" x="136" y="219" width="28" height="7" rx="3"/>
+  <text x="120" y="318" class="t-s t-mid">Across the lane line:</text>
+  <text x="120" y="336" class="t-s t-mid">it holds up both lanes</text>
+  <!-- panel 2: weaving -->
+  <rect class="f-card" x="246" y="6" width="228" height="340" rx="14"/>
+  <text x="360" y="34" class="t-l t-mid t-red">Weaving</text>
+  <rect class="road" x="300" y="48" width="120" height="246"/>
+  <path class="lane" d="M360 48 L360 294"/>
+  <path class="ln-red ln-dash" d="M390 225 C390 205, 330 205, 330 185 L330 161 C330 141, 390 141, 390 121 L390 96 C390 76, 330 76, 330 60" marker-end="url(#r)"/>
+  <rect class="car-g" x="310" y="80" width="40" height="58" rx="9"/>
+  <rect class="glass" x="316" y="91" width="28" height="10" rx="3"/>
+  <rect class="glass" x="316" y="123" width="28" height="7" rx="3"/>
+  <rect class="car-g" x="370" y="144" width="40" height="58" rx="9"/>
+  <rect class="glass" x="376" y="155" width="28" height="10" rx="3"/>
+  <rect class="glass" x="376" y="187" width="28" height="7" rx="3"/>
+  <rect class="car-g" x="310" y="208" width="40" height="58" rx="9"/>
+  <rect class="glass" x="316" y="219" width="28" height="10" rx="3"/>
+  <rect class="glass" x="316" y="251" width="28" height="7" rx="3"/>
+  <rect class="car-c" x="370" y="229" width="40" height="58" rx="9"/>
+  <rect class="glass" x="376" y="240" width="28" height="10" rx="3"/>
+  <rect class="glass" x="376" y="272" width="28" height="7" rx="3"/>
+  <text x="360" y="318" class="t-s t-mid">In and out of lanes:</text>
+  <text x="360" y="336" class="t-s t-mid">confusing and dangerous</text>
+  <!-- panel 3: cutting in -->
+  <rect class="f-card" x="486" y="6" width="228" height="340" rx="14"/>
+  <text x="600" y="34" class="t-l t-mid t-red">Cutting in</text>
+  <rect class="road" x="540" y="48" width="120" height="246"/>
+  <path class="lane" d="M600 48 L600 294"/>
+  <path class="ln-red" d="M632 290 L632 230 C632 200, 616 190, 610 172 L586 120 C580 104, 570 96, 570 78" marker-end="url(#r)"/>
+  <rect class="car" x="550" y="196" width="40" height="58" rx="9"/>
+  <rect class="glass" x="556" y="207" width="28" height="10" rx="3"/>
+  <rect class="glass" x="556" y="239" width="28" height="7" rx="3"/>
+  <text x="570" y="234" class="t-inv t-mid">You</text>
+  <g transform="rotate(-25 598 146)">
+    <rect class="car-c" x="578" y="117" width="40" height="58" rx="9"/>
+    <rect class="glass" x="584" y="128" width="28" height="10" rx="3"/>
+    <rect class="glass" x="584" y="160" width="28" height="7" rx="3"/>
+  </g>
+  <text x="562" y="188" class="t-xl t-mid t-red">!</text>
+  <text x="600" y="318" class="t-s t-mid">Cutting into your path:</text>
+  <text x="600" y="336" class="t-s t-mid">it can cause an accident</text>
+  <rect class="f-green-s" x="6" y="354" width="708" height="38" rx="10"/>
+  <text x="360" y="379" class="t-green t-mid">Keep left, and stay inside one lane.</text>
+</svg>

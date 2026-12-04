@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg">
+  <title>A side view of a hill with your car near the top and another car coming up the far side, hidden below the farthest point you can see. Underneath, the same road seen from above shows you keeping to the left half while the other car uses its own half.</title>
+  <path class="f-grey-s" d="M30 156 C 190 156, 230 70, 370 70 C 510 70, 550 156, 710 156 L710 182 L30 182 Z"/>
+  <path class="ln-dash" d="M210 77 L706 55"/>
+  <text x="706" y="43" class="t-s t-mut t-end">the farthest you can see</text>
+  <g transform="translate(220,103) rotate(-24.2) scale(0.75,0.75)">
+    <rect class="car" x="-40" y="-26" width="80" height="20" rx="6"/>
+    <path class="car" d="M-24 -26 L-16 -44 L8 -44 L30 -26 Z"/>
+    <circle class="tyre" cx="-22" cy="-4" r="9"/><circle class="tyre" cx="22" cy="-4" r="9"/>
+  </g>
+  <g transform="translate(548,116) rotate(23.8) scale(-0.75,0.75)">
+    <rect class="car-b" x="-40" y="-26" width="80" height="20" rx="6"/>
+    <path class="car-b" d="M-24 -26 L-16 -44 L8 -44 L30 -26 Z"/>
+    <circle class="tyre" cx="-22" cy="-4" r="9"/><circle class="tyre" cx="22" cy="-4" r="9"/>
+  </g>
+  <text x="214" y="147" class="t-teal t-mid">You</text>
+  <text x="556" y="167" class="t-amber t-mid">Hidden by the crest</text>
+  <text x="370" y="146" class="t-s t-mid">Keep to the LEFT and go carefully</text>
+  <!-- top-down view of the same road -->
+  <text x="30" y="212" class="t-s t-mut">Seen from above:</text>
+  <rect class="road" x="30" y="220" width="680" height="64"/>
+  <path class="lane" d="M34 252 L706 252"/>
+  <path class="ln-dash" d="M370 220 L370 284"/>
+  <text x="370" y="212" class="t-s t-mut t-mid">crest</text>
+  <rect class="car" x="160" y="226" width="62" height="21" rx="7"/>
+  <rect class="glass" x="202" y="229" width="11" height="15" rx="3"/>
+  <rect class="glass" x="168" y="230" width="6" height="13" rx="3"/>
+  <text x="232" y="242" class="t-s t-inv">you keep LEFT</text>
+  <rect class="car-b" x="540" y="257" width="62" height="21" rx="7"/>
+  <rect class="glass" x="549" y="260" width="11" height="15" rx="3"/>
+  <rect class="glass" x="588" y="261" width="6" height="13" rx="3"/>
+  <text x="530" y="273" class="t-s t-inv t-end">it is using its own half</text>
+</svg>

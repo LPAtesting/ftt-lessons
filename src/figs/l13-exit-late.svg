@@ -1,0 +1,55 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
+  <title>The teal car is still in the centre lane of an expressway as its exit arrives. The green arrow carries straight on to the next exit; the red arrow, a last-second swerve across the left lane and the painted area at the exit, is wrong, and you must never stop or reverse.</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="348" rx="14"/>
+  <rect class="road" x="220" y="16" width="180" height="328"/>
+  <rect class="kerb" x="400" y="16" width="8" height="328"/>
+  <path class="lane" d="M280 16 L280 344"/>
+  <path class="lane" d="M340 16 L340 344"/>
+  <!-- deceleration lane and exit road -->
+  <path class="road" d="M222 344 L222 170 L130 16 L68 16 L160 170 L160 300 Z"/>
+  <path class="lane" d="M220 176 L220 340"/>
+  <!-- painted chevrons where the exit splits off -->
+  <path class="road" d="M221 170 L130 16 L220 16 Z"/>
+  <path class="lane-solid" d="M221 170 L130 16"/>
+  <path class="lane-solid" d="M220 16 L220 170"/>
+  <path class="lane-solid" d="M142 30 L179 60 L216 30 M164 66 L190 87 L216 66 M184 100 L200 113 L216 100"/>
+  <!-- grey car in the left lane -->
+  <rect class="car-g" x="228" y="236" width="44" height="84" rx="10"/>
+  <rect class="glass" x="234" y="252" width="32" height="14" rx="4"/>
+  <rect class="glass" x="234" y="296" width="32" height="10" rx="4"/>
+  <!-- you, still in the centre lane as the exit arrives -->
+  <rect class="car" x="288" y="168" width="44" height="84" rx="10"/>
+  <rect class="glass" x="294" y="184" width="32" height="14" rx="4"/>
+  <rect class="glass" x="294" y="228" width="32" height="10" rx="4"/>
+  <!-- right: carry on -->
+  <path class="ln-green" d="M318 160 L318 40" marker-end="url(#g)"/>
+  <!-- wrong: last-second swerve across the chevrons -->
+  <path class="ln-red" d="M300 160 C290 122, 226 112, 118 40" marker-end="url(#r)"/>
+  <path class="ln-red" d="M180 74 L200 94 M200 74 L180 94"/>
+  <!-- badges on the drawing -->
+  <circle class="f-green" cx="370" cy="60" r="12"/>
+  <text x="370" y="65" class="t-inv t-mid">1</text>
+  <circle class="f-red" cx="84" cy="120" r="12"/>
+  <text x="84" y="125" class="t-inv t-mid">2</text>
+  <!-- right column -->
+  <text x="430" y="46" class="t-l">Too late for your exit?</text>
+  <circle class="f-green" cx="444" cy="84" r="12"/>
+  <text x="444" y="89" class="t-inv t-mid">1</text>
+  <text x="466" y="89">Carry on to the next exit</text>
+  <text x="466" y="109" class="t-s t-mut">Stay in your lane.</text>
+  <text x="466" y="127" class="t-s t-mut">Plan early for the next one.</text>
+  <circle class="f-red" cx="444" cy="170" r="12"/>
+  <text x="444" y="175" class="t-inv t-mid">2</text>
+  <text x="466" y="175">Do not swerve across</text>
+  <text x="466" y="195" class="t-s t-mut">You would cut across the left lane</text>
+  <text x="466" y="213" class="t-s t-mut">and the painted area at the exit.</text>
+  <circle class="f-red" cx="444" cy="256" r="12"/>
+  <text x="444" y="261" class="t-inv t-mid">3</text>
+  <text x="466" y="261">Never stop or reverse</text>
+  <text x="466" y="281" class="t-s t-mut">Not in a lane, not on the shoulder.</text>
+  <text x="430" y="326" class="t-s t-mut">You are the teal car.</text>
+</svg>

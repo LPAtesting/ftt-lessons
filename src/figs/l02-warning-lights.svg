@@ -29,7 +29,10 @@
   <!-- oil -->
   <rect class="f-card" x="438" y="6" width="132" height="214" rx="14"/>
   <circle class="f-grey-s" cx="504" cy="58" r="34"/>
-  <path class="f-red" d="M504 38 C486 62 492 78 504 78 C516 78 522 62 504 38 Z"/>
+  <path class="f-red" d="M482 54 L512 54 L530 46 L533 50 L516 70 L482 70 Z"/>
+  <rect class="f-red" x="493" y="48" width="8" height="6"/>
+  <path class="ln-red" d="M482 57 L474 52 L474 64 L482 66"/>
+  <circle class="f-red" cx="531" cy="60" r="2.5"/>
   <text x="504" y="118" class="t-mid">Oil pressure</text>
   <text x="504" y="142" class="t-s t-mid">STAYS ON after</text>
   <text x="504" y="160" class="t-s t-mid">engine starts:</text>

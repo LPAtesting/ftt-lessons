@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>The stopping drill in eight numbered steps, from looking ahead to handbrake and neutral</title>
+  <text x="360" y="28" class="t-l t-mid">Stopping: eight things, in this order</text>
+  <rect class="f-card" x="12" y="44" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="93" cy="70" r="15"/>
+  <text x="93" y="75" class="t-mid t-inv">1</text>
+  <text x="93" y="108" class="t-mid">Look ahead</text>
+  <text x="93" y="132" class="t-s t-mid">road users</text>
+  <text x="93" y="150" class="t-s t-mid">in front of you</text>
+  <rect class="f-card" x="186" y="44" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="267" cy="70" r="15"/>
+  <text x="267" y="75" class="t-mid t-inv">2</text>
+  <text x="267" y="108" class="t-mid">Mirror</text>
+  <text x="267" y="132" class="t-s t-mid">traffic behind,</text>
+  <text x="267" y="150" class="t-s t-mid">rear-view mirror</text>
+  <rect class="f-card" x="360" y="44" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="441" cy="70" r="15"/>
+  <text x="441" y="75" class="t-mid t-inv">3</text>
+  <text x="441" y="108" class="t-mid">Signal</text>
+  <text x="441" y="132" class="t-s t-mid">show your</text>
+  <text x="441" y="150" class="t-s t-mid">intention</text>
+  <rect class="f-card" x="534" y="44" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="615" cy="70" r="15"/>
+  <text x="615" y="75" class="t-mid t-inv">4</text>
+  <text x="615" y="108" class="t-mid">Left blind spot</text>
+  <text x="615" y="132" class="t-s t-mid">glance over your</text>
+  <text x="615" y="150" class="t-s t-mid">left shoulder</text>
+  <rect class="f-card" x="12" y="180" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="93" cy="206" r="15"/>
+  <text x="93" y="211" class="t-mid t-inv">5</text>
+  <text x="93" y="244" class="t-mid">Accelerator off</text>
+  <text x="93" y="268" class="t-s t-mid">then move to the</text>
+  <text x="93" y="286" class="t-s t-mid">left edge</text>
+  <rect class="f-card" x="186" y="180" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="267" cy="206" r="15"/>
+  <text x="267" y="211" class="t-mid t-inv">6</text>
+  <text x="267" y="244" class="t-mid t-teal">Brake gently</text>
+  <text x="267" y="268" class="t-s t-mid">the brake does</text>
+  <text x="267" y="286" class="t-s t-mid">the slowing</text>
+  <rect class="f-card" x="360" y="180" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="441" cy="206" r="15"/>
+  <text x="441" y="211" class="t-mid t-inv">7</text>
+  <text x="441" y="244" class="t-mid t-amber">Clutch fully down</text>
+  <text x="441" y="268" class="t-s t-mid">only as the car is</text>
+  <text x="441" y="286" class="t-s t-mid">about to stop</text>
+  <rect class="f-card" x="534" y="180" width="162" height="124" rx="12"/>
+  <circle class="f-teal" cx="615" cy="206" r="15"/>
+  <text x="615" y="211" class="t-mid t-inv">8</text>
+  <text x="615" y="244" class="t-mid">Handbrake up</text>
+  <text x="615" y="268" class="t-s t-mid">pedals still down,</text>
+  <text x="615" y="286" class="t-s t-mid">then gear to neutral</text>
+  <text x="360" y="328" class="t-teal t-mid">Brake first, clutch last (BC).</text>
+</svg>

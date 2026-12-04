@@ -1,0 +1,90 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>Keep left, and leave your lane only when you must. Left: road works block your lane, so you check that the way is safe and clear, pass on the right of them and move back to the left. Right: two moves to avoid, a reckless lane change that cuts in front of another car, which is an offence, and drifting over the centre line into oncoming traffic, which is dangerous; cars that keep to their lanes give a smooth flow.</title>
+  <defs>
+    <marker id="tm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+    <marker id="rm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+  </defs>
+  <!-- left panel: DO -->
+  <rect class="f-card" x="6" y="6" width="348" height="388" rx="14"/>
+  <rect class="kerb" x="22" y="14" width="8" height="372"/>
+  <rect class="road" x="30" y="14" width="140" height="372"/>
+  <rect class="kerb" x="170" y="14" width="8" height="372"/>
+  <path class="lane" d="M100 14 L100 386"/>
+  <!-- road works in your lane -->
+  <rect class="f-grey-s" x="40" y="170" width="50" height="60" rx="4"/>
+  <path class="ln-amber" d="M43 187 L60 173 M43 207 L80 173 M43 227 L87 190 M60 227 L87 210"/>
+  <path class="f-amber" d="M41 247 L48 233 L55 247 Z"/>
+  <path class="f-amber" d="M58 247 L65 233 L72 247 Z"/>
+  <path class="f-amber" d="M75 247 L82 233 L89 247 Z"/>
+  <!-- you -->
+  <g transform="translate(65,340)">
+    <rect class="car" x="-15" y="-28" width="30" height="56" rx="7"/>
+    <rect class="glass" x="-11" y="-20" width="22" height="9" rx="3"/>
+    <rect class="glass" x="-11" y="15" width="22" height="6" rx="3"/>
+  </g>
+  <path class="ln-teal" stroke-dasharray="8 6" d="M65 304 C65 272 135 274 135 244 L135 166 C135 136 65 140 65 114" marker-end="url(#tm)"/>
+  <text x="188" y="40" class="t-l t-green">DO</text>
+  <text x="188" y="60" class="t-s">Blocked? Check,</text>
+  <text x="188" y="78" class="t-s">then pass</text>
+  <text x="188" y="114" class="t-s">Then move back</text>
+  <text x="188" y="132" class="t-s">to the left</text>
+  <text x="188" y="184" class="t-s">Your lane is blocked</text>
+  <text x="188" y="202" class="t-s">by road works or</text>
+  <text x="188" y="220" class="t-s">a parked car</text>
+  <text x="188" y="262" class="t-s">Check first: cross</text>
+  <text x="188" y="280" class="t-s">only when the way</text>
+  <text x="188" y="298" class="t-s">is safe and clear</text>
+  <text x="188" y="346" class="t-s t-teal">Keep well to the LEFT</text>
+  <!-- right panel: DON'T -->
+  <rect class="f-card" x="366" y="6" width="348" height="388" rx="14"/>
+  <rect class="kerb" x="372" y="14" width="8" height="372"/>
+  <rect class="road" x="380" y="14" width="168" height="372"/>
+  <rect class="kerb" x="548" y="14" width="8" height="372"/>
+  <path class="lane" d="M422 14 L422 386"/>
+  <path class="lane" d="M506 14 L506 386"/>
+  <path class="lane-solid" d="M462 14 L462 386"/>
+  <path class="lane-solid" d="M466 14 L466 386"/>
+  <!-- oncoming car -->
+  <g transform="translate(485,60) rotate(180)">
+    <rect class="car-b" x="-15" y="-28" width="30" height="56" rx="7"/>
+    <rect class="glass" x="-11" y="-20" width="22" height="9" rx="3"/>
+    <rect class="glass" x="-11" y="15" width="22" height="6" rx="3"/>
+  </g>
+  <!-- drifting car -->
+  <g transform="translate(443,170)">
+    <rect class="car-c" x="-15" y="-28" width="30" height="56" rx="7"/>
+    <rect class="glass" x="-11" y="-20" width="22" height="9" rx="3"/>
+    <rect class="glass" x="-11" y="15" width="22" height="6" rx="3"/>
+  </g>
+  <path class="ln-red" d="M443 138 C443 120 483 126 483 106" marker-end="url(#rm)"/>
+  <path class="ln-red" d="M456 115 L470 129 M470 115 L456 129"/>
+  <!-- reckless lane change -->
+  <g transform="translate(401,280)">
+    <rect class="car-c" x="-15" y="-28" width="30" height="56" rx="7"/>
+    <rect class="glass" x="-11" y="-20" width="22" height="9" rx="3"/>
+    <rect class="glass" x="-11" y="15" width="22" height="6" rx="3"/>
+  </g>
+  <path class="ln-red" d="M401 248 C401 228 443 238 443 216" marker-end="url(#rm)"/>
+  <path class="ln-red" d="M415 225 L429 239 M429 225 L415 239"/>
+  <!-- cars keeping to their lanes -->
+  <g transform="translate(443,300)">
+    <rect class="car-g" x="-15" y="-28" width="30" height="56" rx="7"/>
+    <rect class="glass" x="-11" y="-20" width="22" height="9" rx="3"/>
+    <rect class="glass" x="-11" y="15" width="22" height="6" rx="3"/>
+  </g>
+  <g transform="translate(401,352)">
+    <rect class="car-g" x="-15" y="-28" width="30" height="56" rx="7"/>
+    <rect class="glass" x="-11" y="-20" width="22" height="9" rx="3"/>
+    <rect class="glass" x="-11" y="15" width="22" height="6" rx="3"/>
+  </g>
+  <text x="566" y="40" class="t-l t-red">DON'T</text>
+  <text x="566" y="60" class="t-s">No needless lane</text>
+  <text x="566" y="78" class="t-s">changes</text>
+  <text x="566" y="128" class="t-s t-red">Drifting into</text>
+  <text x="566" y="146" class="t-s t-red">oncoming traffic:</text>
+  <text x="566" y="164" class="t-s t-red">dangerous</text>
+  <text x="566" y="232" class="t-s t-red">Reckless lane</text>
+  <text x="566" y="250" class="t-s t-red">change: an offence</text>
+  <text x="566" y="332" class="t-s t-green">Keep to your lane:</text>
+  <text x="566" y="350" class="t-s t-green">smooth flow</text>
+</svg>

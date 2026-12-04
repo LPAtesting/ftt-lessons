@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>A side view of a flat road that rises into a steep hill, with your car on the lower slope and another car higher up. You build up speed on the flat, change to 2nd or 1st at the foot of the hill, and stay well back because the car ahead may stall or roll back.</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-mut"/></marker>
+  </defs>
+  <path class="f-grey-s" d="M20 240 L200 240 L700 80 L700 296 L20 296 Z"/>
+  <!-- 1: speed on the flat -->
+  <path class="ln-green" d="M40 222 L182 222" marker-end="url(#g)"/>
+  <text x="34" y="200" class="t-green">1 Build up speed on the flat</text>
+  <!-- 2: low gear at the foot -->
+  <circle class="f-teal" cx="200" cy="240" r="6"/>
+  <text x="40" y="268" class="t-teal">2 Steep hill? Change to 2nd or 1st</text>
+  <text x="62" y="287" class="t-s">here, before you start to climb</text>
+  <g transform="translate(330,193) rotate(-17.7)">
+    <rect class="car" x="-40" y="-26" width="80" height="20" rx="6"/>
+    <path class="car" d="M-24 -26 L-16 -44 L8 -44 L30 -26 Z"/>
+    <circle class="tyre" cx="-22" cy="-4" r="9"/><circle class="tyre" cx="22" cy="-4" r="9"/>
+  </g>
+  <text x="252" y="132" class="t-s t-teal">You, in 2nd or 1st</text>
+  <g transform="translate(590,110) rotate(-17.7)">
+    <rect class="car-b" x="-40" y="-26" width="80" height="20" rx="6"/>
+    <path class="car-b" d="M-24 -26 L-16 -44 L8 -44 L30 -26 Z"/>
+    <circle class="tyre" cx="-22" cy="-4" r="9"/><circle class="tyre" cx="22" cy="-4" r="9"/>
+  </g>
+  <!-- 3: the car ahead may roll back -->
+  <path class="ln-dash ln-red" d="M530 103 L460 125" marker-end="url(#r)"/>
+  <text x="520" y="62" class="t-red t-end">3 It may stall or roll back</text>
+  <!-- keep well back -->
+  <path class="ln-mut" d="M383 207 L542 156" marker-start="url(#m)" marker-end="url(#m)"/>
+  <text x="469" y="200" class="t-mid" transform="rotate(-17.7 469 200)">Keep well back</text>
+  <text x="690" y="252" class="t-s t-end">Losing speed on the way up?</text>
+  <text x="690" y="271" class="t-s t-end">Change down quickly and accelerate.</text>
+</svg>

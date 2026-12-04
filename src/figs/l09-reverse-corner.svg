@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>Reversing round a corner: a wide starting gap to the kerb ends narrow, a narrow starting gap ends wide</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker><marker id="w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker></defs>
+  <rect class="f-card" x="6" y="6" width="348" height="296" rx="14"/>
+  <text x="180" y="32" class="t-mid">Start WIDE, finish NARROW</text>
+  <rect class="road" x="20" y="48" width="320" height="222"/>
+  <path class="pave" d="M144 48 L340 48 L340 150 L174 150 A30 30 0 0 1 144 120 Z"/>
+  <rect class="kerb" x="174" y="146" width="166" height="4"/>
+  <rect class="kerb" x="144" y="48" width="4" height="72"/>
+  <path class="kerb" d="M148 120 A26 26 0 0 0 174 146 L174 150 A30 30 0 0 1 144 120 Z"/>
+  <g transform="translate(278,236) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <g opacity="0.55"><g transform="translate(88,98) rotate(180)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g></g>
+  <path class="lane-solid" d="M234 236 L186 236 Q88 236 88 150" stroke-dasharray="7 6" marker-end="url(#w)"/>
+  <path class="ln-amber" d="M278 154 L278 210" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="268" y="186" class="t-s t-inv t-end">start: wide</text>
+  <path class="ln-amber" d="M113 98 L141 98" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="158" y="102" class="t-s">end: narrow</text>
+  <rect class="f-card" x="366" y="6" width="348" height="296" rx="14"/>
+  <text x="540" y="32" class="t-mid">Start NARROW, finish WIDE</text>
+  <rect class="road" x="380" y="48" width="320" height="222"/>
+  <path class="pave" d="M504 48 L700 48 L700 150 L534 150 A30 30 0 0 1 504 120 Z"/>
+  <rect class="kerb" x="534" y="146" width="166" height="4"/>
+  <rect class="kerb" x="504" y="48" width="4" height="72"/>
+  <path class="kerb" d="M508 120 A26 26 0 0 0 534 146 L534 150 A30 30 0 0 1 504 120 Z"/>
+  <g transform="translate(638,206) rotate(90)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <g opacity="0.55"><g transform="translate(408,98) rotate(180)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g></g>
+  <path class="lane-solid" d="M594 206 L566 206 Q408 206 408 150" stroke-dasharray="7 6" marker-end="url(#w)"/>
+  <path class="ln-amber" d="M638 153 L638 181" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="628" y="169" class="t-s t-inv t-end">start: narrow</text>
+  <path class="ln-amber" d="M433 98 L501 98" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="518" y="102" class="t-s">end: wide</text>
+  <text x="360" y="326" class="t-mid">Reversing round a corner, the gap to the kerb flips.</text>
+</svg>

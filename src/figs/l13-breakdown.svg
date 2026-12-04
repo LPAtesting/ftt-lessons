@@ -12,12 +12,12 @@
   <path class="lane-solid" d="M156 16 L156 344"/>
   <path class="lane" d="M226 16 L226 344"/>
   <!-- people behind the guardrail -->
-  <ellipse class="car-b" cx="50" cy="66" rx="11" ry="6"/>
-  <circle class="glass" cx="50" cy="66" r="4.5"/>
-  <ellipse class="car-b" cx="68" cy="92" rx="11" ry="6"/>
-  <circle class="glass" cx="68" cy="92" r="4.5"/>
-  <ellipse class="car-b" cx="48" cy="118" rx="11" ry="6"/>
-  <circle class="glass" cx="48" cy="118" r="4.5"/>
+  <circle class="tyre" cx="44" cy="56" r="6"/>
+  <rect class="tyre" x="37" y="64" width="14" height="26" rx="6"/>
+  <circle class="tyre" cx="70" cy="76" r="6"/>
+  <rect class="tyre" x="63" y="84" width="14" height="26" rx="6"/>
+  <circle class="tyre" cx="46" cy="106" r="6"/>
+  <rect class="tyre" x="39" y="114" width="14" height="26" rx="6"/>
   <!-- broken-down car on the shoulder, hazard lights on -->
   <rect class="car" x="104" y="52" width="44" height="84" rx="10"/>
   <rect class="glass" x="110" y="68" width="32" height="14" rx="4"/>
@@ -35,6 +35,9 @@
   <rect class="car-b" x="169" y="180" width="44" height="84" rx="10"/>
   <rect class="glass" x="175" y="196" width="32" height="14" rx="4"/>
   <rect class="glass" x="175" y="240" width="32" height="10" rx="4"/>
+  <!-- direction of traffic -->
+  <path class="lane-solid" d="M261 150 L261 70" marker-end="url(#w)"/>
+  <text x="261" y="176" class="t-s t-inv t-mid">traffic</text>
   <!-- right column -->
   <text x="320" y="46" class="t-l">Breakdown on the expressway</text>
   <circle class="f-teal" cx="334" cy="80" r="12"/>

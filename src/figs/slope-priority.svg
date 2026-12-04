@@ -2,23 +2,25 @@
   <title>On a hill the vehicle going up has the right of way; the one coming down gives way</title>
   <defs>
     <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
   </defs>
   <path class="f-grey-s" d="M20 220 L700 220 L700 70 Z"/>
-  <!-- car going up (left, lower) -->
+  <!-- car going up (left, lower), facing uphill -->
   <g transform="translate(250,160) rotate(-12.4)">
     <rect class="car" x="-40" y="-26" width="80" height="20" rx="6"/>
-    <path class="car" d="M-22 -26 L-12 -44 L18 -44 L28 -26 Z"/>
+    <path class="car" d="M-24 -26 L-16 -44 L8 -44 L30 -26 Z"/>
     <circle class="tyre" cx="-22" cy="-4" r="9"/><circle class="tyre" cx="22" cy="-4" r="9"/>
   </g>
   <path class="ln-green" d="M310 146 L390 128" marker-end="url(#g)"/>
   <text x="150" y="74" class="t-green t-l">Going UP</text>
   <text x="150" y="94" class="t-s">has the right of way</text>
-  <!-- car coming down (right, higher) -->
-  <g transform="translate(560,92) rotate(-12.4)">
+  <!-- car coming down (right, higher), mirrored so it faces downhill -->
+  <g transform="translate(560,92) rotate(-12.4) scale(-1,1)">
     <rect class="car-b" x="-40" y="-26" width="80" height="20" rx="6"/>
-    <path class="car-b" d="M-28 -26 L-18 -44 L12 -44 L22 -26 Z"/>
+    <path class="car-b" d="M-24 -26 L-16 -44 L8 -44 L30 -26 Z"/>
     <circle class="tyre" cx="-22" cy="-4" r="9"/><circle class="tyre" cx="22" cy="-4" r="9"/>
   </g>
+  <path class="ln-amber" d="M505 103 L435 118" marker-end="url(#a)"/>
   <text x="470" y="160" class="t-amber t-l">Coming DOWN</text>
   <text x="470" y="180" class="t-s">gives way: it is easier to</text>
   <text x="470" y="198" class="t-s">control and to restart downhill</text>

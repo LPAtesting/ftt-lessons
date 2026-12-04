@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg">
+  <title>An oncoming car signals to come round a broken-down car through your lane. Do not accelerate: slow down and leave it a gap, even though the blockage is on its side of the road.</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="368" rx="14"/>
+  <!-- road: your lane on the left going up, the oncoming lane on the right going down -->
+  <rect class="pave" x="30" y="16" width="74" height="348"/>
+  <rect class="kerb" x="104" y="16" width="6" height="348"/>
+  <rect class="road" x="110" y="16" width="140" height="348"/>
+  <rect class="kerb" x="250" y="16" width="6" height="348"/>
+  <path class="lane" d="M180 16 L180 364"/>
+  <!-- broken-down car in the oncoming lane, hazard lights on -->
+  <rect class="car-g" x="196" y="118" width="44" height="84" rx="10"/>
+  <rect class="glass" x="202" y="132" width="32" height="10" rx="4"/>
+  <rect class="glass" x="202" y="172" width="32" height="14" rx="4"/>
+  <circle class="f-amber" cx="201" cy="123" r="4"/>
+  <circle class="f-amber" cx="235" cy="123" r="4"/>
+  <circle class="f-amber" cx="201" cy="197" r="4"/>
+  <circle class="f-amber" cx="235" cy="197" r="4"/>
+  <!-- oncoming car, signalling to come out round it -->
+  <rect class="car-b" x="196" y="20" width="44" height="84" rx="10"/>
+  <rect class="glass" x="202" y="34" width="32" height="10" rx="4"/>
+  <rect class="glass" x="202" y="74" width="32" height="14" rx="4"/>
+  <path class="ln-amber" d="M191 92 L184 88 M190 99 L182 99 M191 106 L184 110"/>
+  <path class="ln-amber" d="M210 108 C190 122,145 126,145 160 L145 200 C145 222,186 224,204 238" marker-end="url(#a)"/>
+  <!-- you, well back with a gap -->
+  <rect class="car" x="123" y="272" width="44" height="84" rx="10"/>
+  <rect class="glass" x="129" y="288" width="32" height="14" rx="4"/>
+  <rect class="glass" x="129" y="332" width="32" height="10" rx="4"/>
+  <text x="266" y="320" class="t-teal">YOU</text>
+  <!-- the gap you leave -->
+  <path class="ln-green" d="M88 232 L96 232 L96 268 L88 268"/>
+  <text x="82" y="246" class="t-s t-green t-end">your</text>
+  <text x="82" y="262" class="t-s t-green t-end">gap</text>
+  <!-- right column -->
+  <text x="380" y="52" class="t-l">Oncoming car needs your lane</text>
+  <text x="380" y="78" class="t-s t-mut">It signals to come round a broken-down car.</text>
+  <rect class="car-g" x="382" y="106" width="24" height="18" rx="4"/>
+  <text x="420" y="120">Broken down, hazard lights on</text>
+  <rect class="car-b" x="382" y="134" width="24" height="18" rx="4"/>
+  <text x="420" y="148">Oncoming car, signalling</text>
+  <text x="380" y="204" class="t-red">Do not accelerate.</text>
+  <text x="380" y="232" class="t-green">Slow down and leave it a gap.</text>
+  <text x="380" y="264" class="t-s">The blockage is on its side, but</text>
+  <text x="380" y="282" class="t-s">do not race it for the space.</text>
+</svg>

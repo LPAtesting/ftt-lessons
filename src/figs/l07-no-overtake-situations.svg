@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>Three times to hold back: do not overtake two vehicles in one go, drop back if the vehicle you are passing speeds up, and do not overtake when a large vehicle hides the road ahead</title>
+  <defs>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <!-- panel 1: one at a time -->
+  <rect class="f-card" x="6" y="6" width="228" height="328" rx="14"/>
+  <text x="120" y="32" class="t-l t-mid t-red">One at a time</text>
+  <rect class="road" x="60" y="46" width="120" height="236"/>
+  <path class="lane" d="M120 50 L120 280"/>
+  <rect class="car-g" x="75" y="74" width="30" height="56" rx="7"/>
+  <rect class="car-b" x="75" y="138" width="30" height="56" rx="7"/>
+  <text x="90" y="172" class="t-s t-mid">B</text>
+  <rect class="car" x="75" y="218" width="30" height="56" rx="7"/>
+  <text x="90" y="252" class="t-s t-inv t-mid">A</text>
+  <path class="ln-teal" d="M90 212 C90 196 150 204 150 188 L150 60" stroke-dasharray="8 6" marker-end="url(#t)"/>
+  <path class="ln-red" d="M138 92 L162 116 M162 92 L138 116"/>
+  <text x="120" y="304" class="t-s t-mid">Never pass two vehicles</text>
+  <text x="120" y="322" class="t-s t-mid">in one go.</text>
+  <!-- panel 2: it speeds up -->
+  <rect class="f-card" x="246" y="6" width="228" height="328" rx="14"/>
+  <text x="360" y="32" class="t-l t-mid t-red">It speeds up</text>
+  <rect class="road" x="300" y="46" width="120" height="236"/>
+  <path class="lane" d="M360 50 L360 280"/>
+  <rect class="car-b" x="315" y="116" width="30" height="56" rx="7"/>
+  <text x="330" y="150" class="t-s t-mid">B</text>
+  <path class="ln-amber" d="M330 110 L330 66" marker-end="url(#a)"/>
+  <rect class="car" x="375" y="126" width="30" height="56" rx="7"/>
+  <text x="390" y="160" class="t-s t-inv t-mid">A</text>
+  <path class="ln-teal" d="M390 188 L390 212 C390 236 330 228 330 256" marker-end="url(#t)"/>
+  <text x="360" y="304" class="t-s t-mid">B speeds up: do not persist.</text>
+  <text x="360" y="322" class="t-s t-mid">Drop back behind it.</text>
+  <!-- panel 3: cannot see ahead -->
+  <rect class="f-card" x="486" y="6" width="228" height="328" rx="14"/>
+  <text x="600" y="32" class="t-l t-mid t-red">Cannot see ahead</text>
+  <rect class="road" x="540" y="46" width="120" height="236"/>
+  <path class="lane" d="M600 50 L600 280"/>
+  <path class="f-red-s" d="M592 200 L660 84 L660 46 L592 46 Z"/>
+  <rect class="car-c" x="615" y="54" width="30" height="56" rx="7"/>
+  <text x="630" y="88" class="t-s t-inv t-mid">C</text>
+  <rect class="car-g" x="548" y="90" width="44" height="110" rx="6"/>
+  <text x="570" y="150" class="t-s t-mid">lorry</text>
+  <rect class="car" x="555" y="216" width="30" height="56" rx="7"/>
+  <text x="570" y="250" class="t-s t-inv t-mid">A</text>
+  <text x="600" y="304" class="t-s t-mid">The lorry hides C from A.</text>
+  <text x="600" y="322" class="t-s t-mid">Stay back. Do not overtake.</text>
+</svg>

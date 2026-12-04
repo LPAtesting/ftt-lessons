@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg">
+  <title>Three switches to recognise: the red-triangle hazard switch, the rear demister switch, and the wiper lever with its speeds and washer</title>
+  <defs>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+  </defs>
+  <!-- hazard warning switch -->
+  <rect class="f-card" x="6" y="6" width="228" height="208" rx="14"/>
+  <circle class="f-grey-s" cx="120" cy="62" r="34"/>
+  <path class="ln-red" d="M120 39 L140 73.5 L100 73.5 Z"/>
+  <path class="ln-red" d="M120 51.6 L129 67.2 L111 67.2 Z"/>
+  <text x="120" y="128" class="t-mid">Hazard warning</text>
+  <text x="120" y="152" class="t-s t-mid">all four indicators flash</text>
+  <text x="120" y="172" class="t-s t-mid">breakdown or a brief stop</text>
+  <!-- rear demister switch -->
+  <rect class="f-card" x="246" y="6" width="228" height="208" rx="14"/>
+  <circle class="f-grey-s" cx="360" cy="62" r="34"/>
+  <text x="360" y="48" class="t-s t-mid">REAR</text>
+  <rect class="ln" x="345" y="57" width="30" height="16" rx="3"/>
+  <path class="ln" d="M352 89 q-4 -4 0 -8 q4 -4 0 -8 q-4 -4 0 -8 q4 -4 0 -8 M360 89 q-4 -4 0 -8 q4 -4 0 -8 q-4 -4 0 -8 q4 -4 0 -8 M368 89 q-4 -4 0 -8 q4 -4 0 -8 q-4 -4 0 -8 q4 -4 0 -8"/>
+  <text x="360" y="128" class="t-mid">Rear demister</text>
+  <text x="360" y="152" class="t-s t-mid">heats the rear windscreen</text>
+  <text x="360" y="172" class="t-s t-mid">clears and prevents mist</text>
+  <!-- wiper lever -->
+  <rect class="f-card" x="486" y="6" width="228" height="208" rx="14"/>
+  <rect class="f-mut" x="522" y="26" width="62" height="12" rx="6"/>
+  <path class="ln-mut" d="M594 26 L594 98"/>
+  <path class="ln" d="M589 32 L599 32 M589 52 L599 52 M589 72 L599 72 M589 92 L599 92"/>
+  <text x="606" y="37" class="t-s t-mut">OFF</text>
+  <text x="606" y="57" class="t-s">INT</text>
+  <text x="606" y="77" class="t-s">LO</text>
+  <text x="606" y="97" class="t-s">HI</text>
+  <path class="ln-teal" d="M652 34 L652 92" marker-end="url(#t)"/>
+  <text x="600" y="128" class="t-mid">Wiper and washer</text>
+  <text x="600" y="152" class="t-s t-mid">lever down: INT, LO, HI</text>
+  <text x="600" y="172" class="t-s t-mid">pull, or press the end: wash</text>
+</svg>

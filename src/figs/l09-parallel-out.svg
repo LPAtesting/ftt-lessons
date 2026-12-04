@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+  <title>Moving out of a parallel lot in three moves: forward with the wheel right, reverse with full lock left, forward with the wheel right and out, 1 m from the kerb</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker></defs>
+  <rect class="f-card" x="6" y="6" width="228" height="388" rx="14"/>
+  <text x="120" y="34" class="t-mid">1. Forward, wheel right</text>
+  <rect class="pave" x="18" y="50" width="56" height="250"/>
+  <rect class="road" x="74" y="50" width="152" height="250"/>
+  <path class="lane" d="M156 50 L156 300"/>
+  <rect class="road-l" x="24" y="130" width="50" height="140"/>
+  <rect class="kerb" x="20" y="130" width="4" height="140"/>
+  <rect class="kerb" x="70" y="50" width="4" height="80"/><rect class="kerb" x="70" y="270" width="4" height="30"/>
+  <g transform="translate(57,182) rotate(12)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="ln-green" d="M78 126 L86 96" marker-end="url(#g)"/>
+  <text x="120" y="324" class="t-s t-mid">Check it is safe. Forward,</text>
+  <text x="120" y="342" class="t-s t-mid">wheel right. Just before the</text>
+  <text x="120" y="360" class="t-s t-mid">front kerb, quick turn left.</text>
+  <rect class="f-card" x="246" y="6" width="228" height="388" rx="14"/>
+  <text x="360" y="34" class="t-mid">2. Reverse, full left</text>
+  <rect class="pave" x="258" y="50" width="56" height="250"/>
+  <rect class="road" x="314" y="50" width="152" height="250"/>
+  <path class="lane" d="M396 50 L396 300"/>
+  <rect class="road-l" x="264" y="130" width="50" height="140"/>
+  <rect class="kerb" x="260" y="130" width="4" height="140"/>
+  <rect class="kerb" x="310" y="50" width="4" height="80"/><rect class="kerb" x="310" y="270" width="4" height="30"/>
+  <g transform="translate(304,218) rotate(24)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="ln-green" d="M337 138 L329 158" marker-end="url(#g)"/>
+  <text x="360" y="324" class="t-s t-mid">Reverse, full lock left.</text>
+  <text x="360" y="342" class="t-s t-mid">Just before the rear kerb,</text>
+  <text x="360" y="360" class="t-s t-mid">quick turn to the right.</text>
+  <rect class="f-card" x="486" y="6" width="228" height="388" rx="14"/>
+  <text x="600" y="34" class="t-mid">3. Forward and out</text>
+  <rect class="pave" x="498" y="50" width="56" height="250"/>
+  <rect class="road" x="554" y="50" width="152" height="250"/>
+  <path class="lane" d="M636 50 L636 300"/>
+  <rect class="road-l" x="504" y="130" width="50" height="140"/>
+  <rect class="kerb" x="500" y="130" width="4" height="140"/>
+  <rect class="kerb" x="550" y="50" width="4" height="80"/><rect class="kerb" x="550" y="270" width="4" height="30"/>
+  <g transform="translate(608,110)"><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="ln-amber" d="M556 110 L584 110" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="526" y="115" class="t-s t-mid">1 m</text>
+  <path class="ln-red" d="M556 236 Q676 236 676 150 L676 72" stroke-dasharray="7 5" marker-end="url(#r)"/>
+  <path class="ln-red" d="M638 206 L654 222 M654 206 L638 222"/>
+  <text x="596" y="262" class="t-s t-inv t-mid">too wide</text>
+  <text x="600" y="324" class="t-s t-mid">Confirm it is safe. Forward,</text>
+  <text x="600" y="342" class="t-s t-mid">wheel right. Straighten as</text>
+  <text x="600" y="360" class="t-s t-mid">the front clears the kerb.</text>
+</svg>

@@ -18,9 +18,10 @@ Open `index.html` in a browser. There is no build step for reading: the HTML fil
 | Your FTE notes (6 pages) | Every point is worked into the matching lesson in a "From your FTE notes" box. Where a note disagrees with the handbook, a red "check this one" box says so. |
 | Your earlier practice tests and saved wrong answers | Used only to see which topics and which wrong turns matter. Questions on those points are flagged ⚑. All questions here are newly written. |
 | Online research | Test format and recent rule changes, checked against official pages. |
-| The 23 official FTT practice sets (Traffic Police, on FormSG) | Read on 2 Dec 2026 and compared with every lesson. Lesson 16 links to each set and covers the answers that differ from the 2026 handbook (two-second rule, one car length per 16 km/h, child under 8). Nothing is copied from the sets. |
+| The 23 official FTT practice sets (Traffic Police, on FormSG) | Read on 2 Dec 2026 and compared with every lesson. Lesson 16 links to each set and covers the answers that differ from the 2026 handbook or the law (two-second rule and one car length per 16 km/h against the handbook; child under 8 against the law, which goes by height). Nothing is copied from the sets. |
 
 The diagrams are original drawings (SVG) made for this site.
+
 
 ## Folder layout
 
@@ -138,6 +139,7 @@ Inside `:::quiz Title` (a quick check after a section) or `:::test` (the end-of-
 ## Check log
 
 - **4 Dec 2026.** The whole site (lessons, questions, diagrams, cheat sheet) was checked again against the current handbook file, `ft-eng-2126-revised.pdf` (published 2 Jan 2026; the file the Traffic Police Online Learning Portal links to), and the 2026–27 rule changes were checked against Traffic Police, MHA and LTA pages. Fixed: road users cause *most* accidents, not "nearly all" (p.107); the learner prohibited area now lists all 16 boundary roads (p.110); the 2027 demerit table gives a new threshold for the first suspension only, as the Traffic Police table does; the 13-point bar on a PDL or test is described as not mentioned in the 2027 announcement, not as unchanged; the zone penalty now shows the $500 cap.
+- **4 Dec 2026, page-by-page audit.** Every lesson, every question and the cheat sheet were checked page by page against the handbook: two auditors per lesson (site to handbook, and handbook to site), an adversarial check of each finding, then an editor and an independent reviewer. 114 findings were confirmed and fixed (wrong or unclear wording, a few answer explanations, page chips, missing points, pictures that disagreed with the handbook), 38 new diagrams were drawn and 16 existing ones corrected. The copy from before the audit is in `TEST/_backup/2026-12-04 before handbook audit/`.
 
 ## Publishing
 

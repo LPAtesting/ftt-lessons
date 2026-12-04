@@ -1,0 +1,70 @@
+<svg viewBox="0 0 720 410" xmlns="http://www.w3.org/2000/svg">
+  <title>The directional change in four stages: reverse into a side opening on the right on full lock right, then drive out on full lock left</title>
+  <defs><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker></defs>
+  <rect class="f-card" x="6" y="6" width="168" height="398" rx="14"/>
+  <text x="90" y="32" class="t-mid">1. Centre of lane</text>
+  <rect class="pave" x="14" y="46" width="152" height="244"/>
+  <rect class="road" x="22" y="46" width="70" height="244"/>
+  <rect class="road-l" x="92" y="170" width="66" height="80"/>
+  <rect class="kerb" x="18" y="46" width="4" height="244"/>
+  <rect class="kerb" x="92" y="46" width="4" height="124"/><rect class="kerb" x="92" y="250" width="4" height="40"/>
+  <rect class="kerb" x="158" y="170" width="4" height="80"/>
+  <path class="ln-dash" d="M57 142 L57 286"/>
+  <g transform="translate(57,100) scale(0.8)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <circle class="f-green" cx="94" cy="170" r="5"/>
+  <text x="90" y="314" class="t-s t-mid">Centre of the lane,</text>
+  <text x="90" y="332" class="t-s t-mid">as far forward as</text>
+  <text x="90" y="350" class="t-s t-mid">possible. Reverse with</text>
+  <text x="90" y="368" class="t-s t-mid">the on-and-off clutch.</text>
+  <rect class="f-card" x="186" y="6" width="168" height="398" rx="14"/>
+  <text x="270" y="32" class="t-mid">2. Full lock RIGHT</text>
+  <rect class="pave" x="194" y="46" width="152" height="244"/>
+  <rect class="road" x="202" y="46" width="70" height="244"/>
+  <rect class="road-l" x="272" y="170" width="66" height="80"/>
+  <rect class="kerb" x="198" y="46" width="4" height="244"/>
+  <rect class="kerb" x="272" y="46" width="4" height="124"/><rect class="kerb" x="272" y="250" width="4" height="40"/>
+  <rect class="kerb" x="338" y="170" width="4" height="80"/>
+  <g transform="translate(236,148) rotate(-15) scale(0.8)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="lane-solid" d="M244 143 L270 167" stroke-dasharray="5 4"/>
+  <path class="ln-teal" d="M246 186 Q250 207 286 208" marker-end="url(#t)"/>
+  <circle class="ln-amber" cx="210" cy="120" r="9"/>
+  <text x="237" y="94" class="t-s t-inv t-mid">front left</text>
+  <circle class="f-green" cx="274" cy="170" r="5"/>
+  <text x="310" y="146" class="t-s t-green t-mid">kerb</text>
+  <text x="310" y="161" class="t-s t-green t-mid">corner</text>
+  <text x="270" y="314" class="t-s t-mid">Kerb corner in right</text>
+  <text x="270" y="332" class="t-s t-mid">rear window: full lock</text>
+  <text x="270" y="350" class="t-s t-mid">RIGHT. Check the front</text>
+  <text x="270" y="368" class="t-s t-mid">left has room.</text>
+  <rect class="f-card" x="366" y="6" width="168" height="398" rx="14"/>
+  <text x="450" y="32" class="t-mid">3. Straighten</text>
+  <rect class="pave" x="374" y="46" width="152" height="244"/>
+  <rect class="road" x="382" y="46" width="70" height="244"/>
+  <rect class="road-l" x="452" y="170" width="66" height="80"/>
+  <rect class="kerb" x="378" y="46" width="4" height="244"/>
+  <rect class="kerb" x="452" y="46" width="4" height="124"/><rect class="kerb" x="452" y="250" width="4" height="40"/>
+  <rect class="kerb" x="518" y="170" width="4" height="80"/>
+  <g transform="translate(480,210) rotate(-90) scale(0.8)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <circle class="f-green" cx="454" cy="170" r="5"/>
+  <text x="450" y="314" class="t-s t-mid">Almost parallel:</text>
+  <text x="450" y="332" class="t-s t-mid">straighten, reverse</text>
+  <text x="450" y="350" class="t-s t-mid">straight, stop before</text>
+  <text x="450" y="368" class="t-s t-mid">the rear kerb.</text>
+  <rect class="f-card" x="546" y="6" width="168" height="398" rx="14"/>
+  <text x="630" y="32" class="t-mid">4. Full lock LEFT</text>
+  <rect class="pave" x="554" y="46" width="152" height="244"/>
+  <rect class="road" x="562" y="46" width="70" height="244"/>
+  <rect class="road-l" x="632" y="170" width="66" height="80"/>
+  <rect class="kerb" x="558" y="46" width="4" height="244"/>
+  <rect class="kerb" x="632" y="46" width="4" height="124"/><rect class="kerb" x="632" y="250" width="4" height="40"/>
+  <rect class="kerb" x="698" y="170" width="4" height="80"/>
+  <g transform="translate(641,210) rotate(-90) scale(0.8)"><rect class="tyre" x="-26" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="-34" width="7" height="18" rx="2"/><rect class="tyre" x="-26" y="16" width="7" height="18" rx="2"/><rect class="tyre" x="19" y="16" width="7" height="18" rx="2"/><rect class="car" x="-22" y="-42" width="44" height="84" rx="10"/><rect class="glass" x="-16" y="-26" width="32" height="14" rx="3"/><rect class="glass" x="-16" y="16" width="32" height="10" rx="3"/></g>
+  <path class="ln-dash" d="M634 156 L634 264"/>
+  <circle class="f-ink" cx="634" cy="203" r="4"/>
+  <path class="ln-teal" d="M604 210 Q580 212 580 252" marker-end="url(#t)"/>
+  <circle class="f-green" cx="634" cy="170" r="5"/>
+  <text x="630" y="314" class="t-s t-mid">Forward until the</text>
+  <text x="630" y="332" class="t-s t-mid">steering wheel is in</text>
+  <text x="630" y="350" class="t-s t-mid">line with the kerb:</text>
+  <text x="630" y="368" class="t-s t-mid">full lock LEFT, out.</text>
+</svg>

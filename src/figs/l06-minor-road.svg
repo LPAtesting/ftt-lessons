@@ -1,0 +1,62 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
+  <title>Turning into a minor road. Left: keep left and turn in tightly, never swing out wide, even at a sharp angle. Right: move beside the centre line early, give way to oncoming traffic, and do not turn from the kerb side</title>
+  <defs>
+    <marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+    <marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+  </defs>
+  <!-- LEFT PANEL: turning left into a minor road at a sharp angle -->
+  <rect class="f-card" x="6" y="6" width="350" height="348" rx="14"/>
+  <text x="24" y="40" class="t-l">Turning LEFT into a minor road</text>
+  <path class="road" d="M130 92 L130 162 L14 250 L14 180 Z"/>
+  <rect class="road" x="130" y="56" width="120" height="290"/>
+  <path class="lane" d="M190 56 L190 346"/>
+  <text x="20" y="96" class="t-s t-mut">Minor road</text>
+  <text x="262" y="80" class="t-s t-mut">Main road</text>
+  <!-- you, heading up -->
+  <g transform="translate(158,304)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <!-- correct: keep left, tight turn -->
+  <path class="ln-green" d="M158 266 L158 150 C158 116 132 143 100 167 L56 200" marker-end="url(#mg)"/>
+  <!-- wrong: swings out to the centre line first -->
+  <path class="ln-red" d="M158 266 C158 242 180 236 180 210 L180 132 C180 96 153 92 124 114 L88 141" stroke-dasharray="8 6" marker-end="url(#mr)"/>
+  <path class="ln-red" d="M173 163 L187 177 M187 163 L173 177"/>
+  <text x="262" y="164" class="t-s t-red">Never</text>
+  <text x="262" y="182" class="t-s t-red">swing wide</text>
+  <text x="20" y="276" class="t-s t-green">Keep left</text>
+  <text x="20" y="304" class="t-s t-mut">Sharp angle?</text>
+  <text x="20" y="322" class="t-s t-mut">Slow down more</text>
+  <!-- RIGHT PANEL: turning right into a minor road -->
+  <rect class="f-card" x="364" y="6" width="350" height="348" rx="14"/>
+  <text x="382" y="40" class="t-l">Turning RIGHT into a minor road</text>
+  <rect class="road" x="480" y="56" width="120" height="290"/>
+  <rect class="road" x="600" y="150" width="106" height="60"/>
+  <path class="lane" d="M540 56 L540 346 M604 180 L706 180"/>
+  <text x="612" y="236" class="t-s t-mut">Minor road</text>
+  <!-- oncoming vehicle, heading down -->
+  <g transform="translate(570,96) rotate(180)">
+    <rect class="car-b" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <text x="612" y="78" class="t-s t-amber">Give way to</text>
+  <text x="612" y="96" class="t-s t-amber">oncoming</text>
+  <text x="612" y="114" class="t-s t-amber">traffic</text>
+  <!-- you, heading up near the kerb -->
+  <g transform="translate(500,312)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <!-- correct: move beside the centre line early, then turn -->
+  <path class="ln-green" d="M506 274 C506 252 526 252 526 232 L526 190 C526 174 540 165 562 165 L690 165" marker-end="url(#mg)"/>
+  <!-- wrong: stays at the kerb, late sharp turn -->
+  <path class="ln-red" d="M494 274 L494 214 Q494 196 512 196 L650 196" stroke-dasharray="8 6" marker-end="url(#mr)"/>
+  <path class="ln-red" d="M488 220 L502 234 M502 220 L488 234"/>
+  <text x="376" y="196" class="t-s t-red">Not from</text>
+  <text x="376" y="214" class="t-s t-red">the kerb</text>
+  <text x="376" y="258" class="t-s t-green">Move over</text>
+  <text x="376" y="276" class="t-s t-green">early</text>
+</svg>

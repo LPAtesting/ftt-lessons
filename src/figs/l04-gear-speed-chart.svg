@@ -1,5 +1,5 @@
 <svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
-  <title>Approximate speed range of each gear, with the change-up speeds 15 to 20, 30 to 35, 40 to 45 and 50 to 65 km/h</title>
+  <title>Approximate speed range of each gear, with the change-up speeds 15 to 20, 30 to 35, 40 to 45 and 50 to 65 km/h. 4th and 5th both carry on upwards.</title>
   <defs>
     <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
   </defs>
@@ -29,6 +29,8 @@
   <text x="100" y="205" class="t-end">4th gear</text>
   <rect class="f-teal" x="430" y="186" width="80" height="26"/>
   <rect class="f-amber" x="510" y="186" width="120" height="26"/>
+  <rect class="f-teal-s" x="630" y="186" width="50" height="26"/>
+  <path class="ln-teal" d="M680 199 L704 199" marker-end="url(#t)"/>
   <text x="100" y="243" class="t-end">5th gear</text>
   <rect class="f-teal" x="510" y="224" width="170" height="26"/>
   <path class="ln-teal" d="M680 237 L704 237" marker-end="url(#t)"/>

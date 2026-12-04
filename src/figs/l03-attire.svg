@@ -1,0 +1,67 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
+  <title>Proper attire for driving: arms, body and legs free to move, long hair tied back, soft-soled shoes and never slippers</title>
+  <text x="360" y="28" class="t-l t-mid">Dressed to drive</text>
+  <!-- legs and shoes -->
+  <rect class="f-teal-s" x="337" y="196" width="21" height="104" rx="9"/>
+  <rect class="ln-teal" x="337" y="196" width="21" height="104" rx="9"/>
+  <rect class="f-teal-s" x="362" y="196" width="21" height="104" rx="9"/>
+  <rect class="ln-teal" x="362" y="196" width="21" height="104" rx="9"/>
+  <rect class="f-teal" x="329" y="296" width="31" height="12" rx="6"/>
+  <rect class="f-teal" x="360" y="296" width="31" height="12" rx="6"/>
+  <!-- arms and hands -->
+  <rect class="f-teal-s" x="311" y="112" width="16" height="90" rx="8"/>
+  <rect class="ln-teal" x="311" y="112" width="16" height="90" rx="8"/>
+  <rect class="f-teal-s" x="393" y="112" width="16" height="90" rx="8"/>
+  <rect class="ln-teal" x="393" y="112" width="16" height="90" rx="8"/>
+  <circle class="f-teal-s" cx="319" cy="208" r="8"/>
+  <circle class="f-teal-s" cx="401" cy="208" r="8"/>
+  <!-- body -->
+  <rect class="f-teal-s" x="330" y="104" width="60" height="102" rx="14"/>
+  <rect class="ln-teal" x="330" y="104" width="60" height="102" rx="14"/>
+  <!-- neck, ponytail, head, hair, head-band -->
+  <rect class="f-teal-s" x="353" y="96" width="14" height="12" rx="3"/>
+  <ellipse class="f-mut" cx="387" cy="96" rx="8" ry="15"/>
+  <circle class="f-teal-s" cx="360" cy="78" r="22"/>
+  <circle class="ln-teal" cx="360" cy="78" r="22"/>
+  <path class="f-mut" d="M339 70 A22 22 0 0 1 381 70 Z"/>
+  <rect class="f-teal" x="338" y="66" width="44" height="8" rx="4"/>
+  <circle class="f-ink" cx="352" cy="83" r="2.5"/>
+  <circle class="f-ink" cx="368" cy="83" r="2.5"/>
+  <!-- 1 hair -->
+  <circle class="f-mut" cx="384" cy="70" r="3"/>
+  <path class="ln-mut" d="M384 70 L428 70"/>
+  <text x="436" y="66" class="t-s">Long hair tied back (head-band)</text>
+  <text x="436" y="84" class="t-s">so nothing falls across your eyes</text>
+  <!-- 2 arms -->
+  <circle class="f-mut" cx="313" cy="148" r="3"/>
+  <path class="ln-mut" d="M313 148 L262 148"/>
+  <text x="254" y="144" class="t-s t-end">Sleeves that leave your arms</text>
+  <text x="254" y="162" class="t-s t-end">and hands free to move</text>
+  <!-- 3 body -->
+  <circle class="f-mut" cx="376" cy="160" r="3"/>
+  <path class="ln-mut" d="M376 160 L428 160"/>
+  <text x="436" y="156" class="t-s">Clothes that let your body</text>
+  <text x="436" y="174" class="t-s">move and turn freely</text>
+  <!-- 4 legs -->
+  <circle class="f-mut" cx="341" cy="250" r="3"/>
+  <path class="ln-mut" d="M341 250 L262 250"/>
+  <text x="254" y="246" class="t-s t-end">No dress or trousers</text>
+  <text x="254" y="264" class="t-s t-end">that hold your legs back</text>
+  <!-- feet inset -->
+  <path class="ln-mut" d="M391 302 L428 302"/>
+  <rect class="f-card" x="428" y="246" width="284" height="106" rx="12"/>
+  <path class="ln-mut" d="M562 256 L562 342"/>
+  <!-- slipper: flat sole and one strap -->
+  <rect class="f-mut" x="444" y="290" width="74" height="9" rx="4.5"/>
+  <path class="ln" d="M466 290 Q478 268 494 290"/>
+  <circle class="f-red" cx="540" cy="282" r="11"/>
+  <path class="lane-solid" d="M535.8 277.8 L544.2 286.2 M544.2 277.8 L535.8 286.2"/>
+  <text x="495" y="324" class="t-s t-red t-mid">Slippers: no</text>
+  <!-- low shoe with a thin soft sole -->
+  <path class="f-teal" d="M580 296 L580 280 Q582 272 592 272 L608 272 Q614 282 630 284 L644 287 Q654 290 654 296 Z"/>
+  <rect class="f-mut" x="578" y="296" width="78" height="5" rx="2.5"/>
+  <circle class="f-green" cx="682" cy="280" r="11"/>
+  <path class="lane-solid" d="M677 280.2 L680.9 284.2 L687.3 276.3"/>
+  <text x="637" y="324" class="t-s t-green t-mid">Soft soles: yes</text>
+  <text x="637" y="340" class="t-s t-mid">you feel the pedals</text>
+</svg>

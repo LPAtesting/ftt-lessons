@@ -1,0 +1,66 @@
+<svg viewBox="0 0 720 302" xmlns="http://www.w3.org/2000/svg">
+  <title>Pick-ups and panel vans: the law requires a speed warning device, and railings on both sides of a pick-up, and passengers must be seated. Standing passengers, and speeding when the vehicle is empty, cause accidents</title>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-red"/></marker>
+  </defs>
+  <!-- panel A: what is required -->
+  <rect class="f-card" x="6" y="6" width="348" height="290" rx="14"/>
+  <text x="180" y="34" class="t-l t-mid t-green">What is required</text>
+  <g transform="translate(0 -28)">
+    <path class="ln-mut" d="M24 228 L336 228"/>
+    <rect class="car-g" x="40" y="170" width="160" height="40" rx="3"/>
+    <path class="car-g" d="M200 210 V126 Q200 120 206 120 H252 L274 152 H300 Q306 152 306 158 V210 Z"/>
+    <path class="glass" d="M210 128 H250 L266 150 H210 Z"/>
+    <circle class="tyre" cx="80" cy="212" r="16"/>
+    <circle class="f-mut" cx="80" cy="212" r="5"/>
+    <circle class="tyre" cx="266" cy="212" r="16"/>
+    <circle class="f-mut" cx="266" cy="212" r="5"/>
+    <rect class="f-amber-s" x="56" y="148" width="30" height="22" rx="2"/>
+    <rect class="f-amber-s" x="92" y="152" width="26" height="18" rx="2"/>
+    <circle class="f-ink" cx="167.5" cy="152" r="6"/>
+    <rect class="f-ink" x="160.5" y="158" width="14" height="12" rx="4"/>
+    <circle class="f-ink" cx="186.5" cy="152" r="6"/>
+    <rect class="f-ink" x="179.5" y="158" width="14" height="12" rx="4"/>
+    <path class="ln-teal" d="M44 140 L196 140 M44 140 L44 170 M63 140 L63 170 M82 140 L82 170 M101 140 L101 170 M120 140 L120 170 M139 140 L139 170 M158 140 L158 170 M177 140 L177 170 M196 140 L196 170"/>
+    <path class="f-amber" d="M220 136 h4 l6 -5 v18 l-6 -5 h-4 z"/>
+    <path class="ln-amber" d="M235 135 q5 5 0 10 M240 131 q9 9 0 18"/>
+    <path class="ln-mut" d="M120 124 L120 138 M186 122 L186 144 M232 112 L232 130"/>
+    <text x="120" y="120" class="t-s t-mid">1</text>
+    <text x="186" y="118" class="t-s t-mid">2</text>
+    <text x="232" y="108" class="t-s t-mid">3</text>
+    <text x="24" y="250" class="t-s">1 Railings on both sides: secure the goods</text>
+    <text x="24" y="271" class="t-s">2 Passengers properly seated</text>
+    <text x="24" y="292" class="t-s">3 Speed warning device: sounds when speeding</text>
+  </g>
+  <!-- panel B: how the accidents happen -->
+  <rect class="f-card" x="366" y="6" width="348" height="290" rx="14"/>
+  <text x="540" y="34" class="t-l t-mid t-red">How the accidents happen</text>
+  <g transform="translate(0 -28)">
+    <path class="ln-mut" d="M384 228 L696 228"/>
+    <rect class="car-g" x="400" y="170" width="160" height="40" rx="3"/>
+    <path class="car-g" d="M560 210 V126 Q560 120 566 120 H612 L634 152 H660 Q666 152 666 158 V210 Z"/>
+    <path class="glass" d="M570 128 H610 L626 150 H570 Z"/>
+    <circle class="tyre" cx="440" cy="212" r="16"/>
+    <circle class="f-mut" cx="440" cy="212" r="5"/>
+    <circle class="tyre" cx="626" cy="212" r="16"/>
+    <circle class="f-mut" cx="626" cy="212" r="5"/>
+    <g transform="rotate(15 490 170)">
+      <circle class="f-ink" cx="490" cy="117" r="7"/>
+      <rect class="f-ink" x="483" y="126" width="14" height="44" rx="5"/>
+    </g>
+    <g transform="rotate(15 520 170)">
+      <circle class="f-ink" cx="520" cy="117" r="7"/>
+      <rect class="f-ink" x="513" y="126" width="14" height="44" rx="5"/>
+    </g>
+    <path class="ln-mut" d="M404 140 L556 140 M404 140 L404 170 M423 140 L423 170 M442 140 L442 170 M461 140 L461 170 M480 140 L480 170 M499 140 L499 170 M518 140 L518 170 M537 140 L537 170 M556 140 L556 170"/>
+    <path class="ln-red" d="M538 104 Q566 84 584 108" marker-end="url(#r)"/>
+    <path class="ln-mut" d="M374 182 L394 182 M370 194 L394 194 M374 206 L394 206"/>
+    <path class="ln-mut" d="M470 104 L482 112"/>
+    <text x="466" y="102" class="t-s t-end">1</text>
+    <text x="384" y="170" class="t-s t-mid">2</text>
+    <text x="384" y="250" class="t-s">1 Standing passengers: unstable on bends,</text>
+    <text x="396" y="268" class="t-s">thrown off in a sudden stop</text>
+    <text x="384" y="290" class="t-s">2 Empty and fast: steering and brakes</text>
+    <text x="396" y="308" class="t-s">respond differently, so it can skid</text>
+  </g>
+</svg>

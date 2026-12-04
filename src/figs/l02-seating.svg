@@ -14,7 +14,7 @@
   <text x="258" y="82" class="t-s">level with ear and eye</text>
   <!-- body -->
   <path class="ln-teal" d="M146 96 L170 214"/>
-  <path class="ln-teal" d="M150 116 L206 156 L250 132"/>
+  <path class="ln-teal" d="M150 116 L202 136 L250 132"/>
   <path class="ln-teal" d="M170 214 L258 204 L338 238"/>
   <!-- steering wheel, column, dashboard -->
   <path class="f-mut" d="M241 110 L249 106 L269 154 L261 158 Z"/>

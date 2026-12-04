@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+  <title>One lever on the right of the steering column: up for a left signal, down for a right signal, twist the end clockwise for the lights, push forward for high beam, pull back for low beam</title>
+  <defs>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <!-- panel 1: signal -->
+  <rect class="f-card" x="6" y="6" width="228" height="288" rx="14"/>
+  <text x="20" y="36" class="t-l">Signal</text>
+  <circle class="ln" cx="80" cy="150" r="44"/>
+  <path class="ln-mut" d="M36 150 L69 150 M91 150 L124 150 M80 161 L80 194"/>
+  <circle class="f-grey-s" cx="80" cy="150" r="11"/>
+  <rect class="f-mut" x="124" y="144" width="54" height="12" rx="6"/>
+  <path class="ln-teal" d="M168 136 L168 100" marker-end="url(#t)"/>
+  <text x="168" y="84" class="t-s t-teal t-mid">Left turn: up</text>
+  <path class="ln-amber" d="M168 164 L168 200" marker-end="url(#a)"/>
+  <text x="160" y="226" class="t-s t-amber t-mid">Right turn: down</text>
+  <text x="20" y="258" class="t-s t-mut">Moves the way the wheel turns.</text>
+  <text x="20" y="278" class="t-s t-mut">Springs back after the turn.</text>
+  <!-- panel 2: light switch at the end of the lever -->
+  <rect class="f-card" x="246" y="6" width="228" height="288" rx="14"/>
+  <text x="260" y="36" class="t-l">Lights: twist the end</text>
+  <path class="ln-teal" d="M306.3 86.3 A76 76 0 0 1 413.7 86.3" marker-end="url(#t)"/>
+  <circle class="f-grey-s" cx="360" cy="140" r="36"/>
+  <path class="ln" d="M360 140 L334 125"/>
+  <circle class="f-mut" cx="360" cy="140" r="5"/>
+  <path class="ln" d="M325.4 120 L318.4 116 M360 100 L360 92 M394.6 120 L401.6 116"/>
+  <text x="310" y="116" class="t-s t-end">OFF</text>
+  <text x="360" y="84" class="t-s t-mid">1</text>
+  <text x="410" y="116" class="t-s">2</text>
+  <text x="260" y="204" class="t-s">1: parking, tail, number plate</text>
+  <text x="260" y="222" class="t-s">and panel lights</text>
+  <text x="260" y="244" class="t-s">2: headlights as well</text>
+  <text x="260" y="276" class="t-s t-amber">Headlights on 7 pm to 7 am</text>
+  <!-- panel 3: beam, side view -->
+  <rect class="f-card" x="486" y="6" width="228" height="288" rx="14"/>
+  <text x="500" y="36" class="t-l">Beam: push or pull</text>
+  <text x="500" y="66" class="t-s t-amber">Push forward: HIGH beam</text>
+  <text x="500" y="84" class="t-s t-mut">dark road, nobody ahead</text>
+  <path class="ln-amber" d="M590 106 L662 106" marker-end="url(#a)"/>
+  <rect class="f-grey-s" x="676" y="124" width="24" height="52" rx="6"/>
+  <rect class="f-mut" x="578" y="144" width="106" height="12" rx="6"/>
+  <circle class="f-teal" cx="514" cy="150" r="8"/>
+  <text x="514" y="130" class="t-s t-teal t-mid">you</text>
+  <path class="ln-teal" d="M662 194 L590 194" marker-end="url(#t)"/>
+  <text x="500" y="222" class="t-s t-teal">Pull back: LOW beam</text>
+  <text x="500" y="240" class="t-s t-mut">built-up areas, oncoming</text>
+  <text x="500" y="258" class="t-s t-mut">traffic, normal at night</text>
+</svg>

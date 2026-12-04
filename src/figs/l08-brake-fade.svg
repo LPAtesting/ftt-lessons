@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg">
+  <title>Two panels show a car going down a long hill. On the left the driver uses only the footbrake, so the brake disc overheats and the brakes fade; on the right the car is in 2nd gear, the engine brake holds it and the brake disc stays cool.</title>
+  <rect class="f-card" x="8" y="8" width="344" height="264" rx="14"/>
+  <text x="180" y="36" class="t-mid">Footbrake only, all the way down</text>
+  <path class="f-grey-s" d="M28 96 L332 176 L332 252 L28 252 Z"/>
+  <g transform="translate(113,113) rotate(14.7)">
+    <rect class="car" x="-40" y="-26" width="80" height="20" rx="6"/>
+    <path class="car" d="M-24 -26 L-16 -44 L8 -44 L30 -26 Z"/>
+    <circle class="tyre" cx="-22" cy="-4" r="9"/><circle class="tyre" cx="22" cy="-4" r="9"/>
+  </g>
+  <circle class="f-red-s" cx="268" cy="100" r="22"/>
+  <circle class="f-red" cx="268" cy="100" r="7"/>
+  <path class="ln-red" d="M256 74 q5 -5 0 -10 q-5 -5 0 -10"/>
+  <path class="ln-red" d="M268 74 q5 -5 0 -10 q-5 -5 0 -10"/>
+  <path class="ln-red" d="M280 74 q5 -5 0 -10 q-5 -5 0 -10"/>
+  <text x="268" y="140" class="t-s t-mut t-mid">brake disc</text>
+  <text x="42" y="212" class="t-red">The linings overheat</text>
+  <text x="42" y="240" class="t-red t-l">and the brakes FADE</text>
+  <rect class="f-card" x="368" y="8" width="344" height="264" rx="14"/>
+  <text x="540" y="36" class="t-mid">Low gear, footbrake when needed</text>
+  <path class="f-grey-s" d="M388 96 L692 176 L692 252 L388 252 Z"/>
+  <g transform="translate(473,113) rotate(14.7)">
+    <rect class="car" x="-40" y="-26" width="80" height="20" rx="6"/>
+    <path class="car" d="M-24 -26 L-16 -44 L8 -44 L30 -26 Z"/>
+    <circle class="tyre" cx="-22" cy="-4" r="9"/><circle class="tyre" cx="22" cy="-4" r="9"/>
+    <text x="0" y="-11" class="t-s t-inv t-mid">2nd</text>
+  </g>
+  <circle class="f-green-s" cx="628" cy="100" r="22"/>
+  <circle class="f-green" cx="628" cy="100" r="7"/>
+  <text x="628" y="140" class="t-s t-mut t-mid">brake disc</text>
+  <text x="402" y="212" class="t-green">The engine brake holds the car</text>
+  <text x="402" y="240" class="t-green t-l">Brakes stay cool and ready</text>
+</svg>

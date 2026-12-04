@@ -7,17 +7,12 @@
   <rect class="road" x="178" y="14" width="144" height="392"/>
   <rect class="road" x="14" y="90" width="446" height="120"/>
   <!-- lane markings -->
-  <path class="lane-solid" d="M250 216 L250 406 M250 14 L250 84 M14 150 L172 150 M328 150 L460 150"/>
+  <path class="lane-solid" d="M250 216 L250 406 M250 14 L250 84 M14 150 L172 150 M356 150 L460 150"/>
   <path class="lane" d="M214 222 L214 406 M286 216 L286 406 M214 14 L214 84 M286 14 L286 84"/>
   <path class="lane" d="M14 120 L172 120 M14 180 L172 180 M356 120 L460 120 M356 180 L460 180"/>
   <path class="lane-solid" d="M178 216 L250 216"/>
-  <!-- pedestrian crossing on the road you turn into -->
-  <rect class="zebra" x="330" y="96" width="18" height="10"/>
-  <rect class="zebra" x="330" y="116" width="18" height="10"/>
-  <rect class="zebra" x="330" y="136" width="18" height="10"/>
-  <rect class="zebra" x="330" y="156" width="18" height="10"/>
-  <rect class="zebra" x="330" y="176" width="18" height="10"/>
-  <rect class="zebra" x="330" y="196" width="18" height="10"/>
+  <!-- light-controlled pedestrian crossing (two dotted lines) on the road you turn into -->
+  <path class="lane-solid" d="M330 92 L330 208 M350 92 L350 208" stroke-dasharray="4 6"/>
   <!-- oncoming vehicle -->
   <g transform="translate(268,50) rotate(180)">
     <rect class="car-b" x="-13" y="-26" width="26" height="52" rx="6"/>

@@ -1,5 +1,5 @@
 <svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
-  <title>One direction of a three-lane dual carriageway: the left lane is for normal driving, the right-most lane is for overtaking or turning right ahead, and slow car B in the centre lane holds up the traffic behind it</title>
+  <title>One direction of a three-lane dual carriageway: the left lane is for slower vehicles, the centre lane for faster vehicles, the right-most lane for overtaking or turning right ahead, and slow car B in the centre lane holds up the traffic behind it</title>
   <defs>
     <marker id="tl-w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
   </defs>
@@ -34,9 +34,9 @@
   <rect class="glass" x="139" y="346" width="32" height="10" rx="4"/>
   <!-- callouts -->
   <rect class="f-teal-s" x="336" y="16" width="370" height="48" rx="10"/>
-  <text x="352" y="46">Left lane: normal driving</text>
+  <text x="352" y="46">Left lane: slower vehicles</text>
   <rect class="f-grey-s" x="336" y="72" width="370" height="48" rx="10"/>
-  <text x="352" y="102">Centre lane</text>
+  <text x="352" y="102">Centre lane: faster vehicles</text>
   <rect class="f-amber-s" x="336" y="128" width="370" height="68" rx="10"/>
   <text x="352" y="156">Right-most lane: overtaking, or</text>
   <text x="352" y="178">when you will turn right ahead</text>

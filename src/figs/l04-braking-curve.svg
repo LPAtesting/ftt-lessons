@@ -4,8 +4,8 @@
   <text x="180" y="36" class="t-l t-mid t-green">Correct braking</text>
   <path class="ln" d="M50 92 L50 238 L332 238"/>
   <text x="32" y="165" class="t-s t-mid t-mut" transform="rotate(-90 32 165)">pedal pressure</text>
-  <text x="50" y="258" class="t-s t-mut">start braking</text>
-  <text x="332" y="258" class="t-s t-end t-mut">car stops</text>
+  <text x="50" y="258" class="t-s t-mut">well before the stop</text>
+  <text x="332" y="258" class="t-s t-end t-mut">the stop</text>
   <path class="ln-green" d="M56 234 C 70 150, 90 112, 124 108 C 190 102, 250 200, 326 230"/>
   <text x="60" y="84" class="t-s ">(a) press early</text>
   <text x="150" y="100" class="t-s ">(b) press hard</text>
@@ -15,10 +15,10 @@
   <text x="540" y="36" class="t-l t-mid t-red">Incorrect braking</text>
   <path class="ln" d="M410 92 L410 238 L692 238"/>
   <text x="392" y="165" class="t-s t-mid t-mut" transform="rotate(-90 392 165)">pedal pressure</text>
-  <text x="410" y="258" class="t-s t-mut">start braking</text>
-  <text x="692" y="258" class="t-s t-end t-mut">car stops</text>
+  <text x="410" y="258" class="t-s t-mut">well before the stop</text>
+  <text x="692" y="258" class="t-s t-end t-mut">the stop</text>
   <path class="ln-red" d="M416 234 L560 234 C 610 234, 640 190, 660 142 L 682 100"/>
-  <text x="430" y="224" class="t-s ">(a) press late</text>
+  <text x="556" y="224" class="t-s t-end">(a) press late</text>
   <text x="596" y="196" class="t-s t-end">(b) press hard</text>
   <text x="648" y="124" class="t-s t-end">(c) press even harder</text>
   <text x="540" y="294" class="t-mid t-red">Late · Hard · Harder still</text>

@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg">
+  <title>Stuck accelerator: hook the toe of your shoe under the pedal and lift it, keeping your eyes on the road. If it will not come free, switch on the hazard lights, move to the side, stop and switch off the ignition.</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-mut"/></marker>
+  </defs>
+  <!-- left panel: the footwell, side view -->
+  <rect class="f-card" x="6" y="6" width="420" height="248" rx="14"/>
+  <text x="24" y="36" class="t-l">Lift it with your toe</text>
+  <!-- floor and sloping toe-board -->
+  <path class="f-grey-s" d="M20 214 L352 214 L398 124 L412 124 L412 228 L20 228 Z"/>
+  <!-- lower leg, then the shoe on the floor -->
+  <path class="f-teal-s" d="M128 176 L162 168 L112 60 L80 70 Z"/>
+  <path class="f-teal" d="M124 214 L196 214 Q236 212 258 204 Q268 200 264 194 Q260 189 248 190 L214 190 Q190 188 176 176 L162 164 L132 166 Q122 168 122 182 Z"/>
+  <!-- the jammed pedal, hinged at the foot of the toe-board -->
+  <path class="f-mut" d="M353.4 202.2 L237.4 174.2 L234.6 185.8 L350.6 213.8 Z"/>
+  <circle class="f-ink" cx="352" cy="208" r="5"/>
+  <text x="312" y="160" class="t-s t-red t-mid">Pedal stuck down</text>
+  <!-- lift arrow -->
+  <path class="ln-green" d="M240 166 Q234 138 246 112" marker-end="url(#g)"/>
+  <text x="250" y="96" class="t-s t-green t-mid">Hook your toe under it and lift</text>
+  <!-- right panel: where your eyes go -->
+  <rect class="f-card" x="438" y="6" width="276" height="248" rx="14"/>
+  <text x="458" y="40" class="t-teal">Eyes stay on the road</text>
+  <path class="ln" d="M460 90 Q482 72 504 90 Q482 108 460 90 Z"/>
+  <circle class="f-ink" cx="482" cy="90" r="7"/>
+  <path class="ln-teal ln-dash" d="M514 90 L694 90" marker-end="url(#t)"/>
+  <text x="604" y="76" class="t-s t-teal t-mid">road ahead</text>
+  <path class="ln-mut" d="M486 108 L522 168" marker-end="url(#m)"/>
+  <path class="ln-red" d="M494 128 L514 148 M514 128 L494 148"/>
+  <text x="534" y="152" class="t-s t-red">Not down at the pedal</text>
+  <text x="458" y="214" class="t-s t-mut">If still stuck: hazard lights,</text>
+  <text x="458" y="234" class="t-s t-mut">move over, stop, ignition off</text>
+</svg>

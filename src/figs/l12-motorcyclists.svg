@@ -1,0 +1,77 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
+  <title>Three moments to watch for motorcyclists. Before you pull out of a parking bay, let the rider pass first. When you slow down with a rider close behind, signal early. At a bend, a rider coming the other way may drift into your lane, so keep further left.</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+  </defs>
+  <!-- panel 1: pulling out of a parking bay -->
+  <rect class="f-card" x="6" y="6" width="228" height="348" rx="14"/>
+  <text x="120" y="34" class="t-l t-mid">Pulling out</text>
+  <rect class="kerb" x="16" y="48" width="4" height="222"/>
+  <rect class="road-l" x="20" y="48" width="48" height="222"/>
+  <rect class="road" x="68" y="48" width="148" height="222"/>
+  <rect class="kerb" x="216" y="48" width="4" height="222"/>
+  <path class="lane" d="M150 48 L150 270"/>
+  <path class="lane-solid" d="M20 56 L68 56 M20 132 L68 132 M20 208 L68 208"/>
+  <rect class="car-g" x="26" y="138" width="36" height="64" rx="9"/>
+  <rect class="glass" x="31" y="149" width="26" height="11" rx="4"/>
+  <rect class="glass" x="31" y="183" width="26" height="8" rx="3"/>
+  <g transform="rotate(15 50 94)">
+    <rect class="car" x="30" y="58" width="40" height="72" rx="10"/>
+    <rect class="glass" x="35" y="71" width="30" height="12" rx="4"/>
+    <rect class="glass" x="35" y="109" width="30" height="9" rx="3"/>
+    <path class="ln-amber" d="M74 56 L80 51 M75 62 L82 62 M74 68 L80 72"/>
+  </g>
+  <g>
+    <rect class="tyre" x="97" y="202" width="6" height="40" rx="3"/>
+    <rect class="car-b" x="92" y="209" width="16" height="26" rx="6"/>
+    <circle class="glass" cx="100" cy="218" r="5"/>
+  </g>
+  <path class="ln-amber" d="M100 196 L100 162" marker-end="url(#a)"/>
+  <text x="120" y="292" class="t-s t-amber t-mid">he may not know</text>
+  <text x="120" y="310" class="t-s t-amber t-mid">you are pulling out</text>
+  <text x="120" y="336" class="t-teal t-mid">Let him pass first</text>
+  <!-- panel 2: slowing down with a rider close behind -->
+  <rect class="f-card" x="246" y="6" width="228" height="348" rx="14"/>
+  <text x="360" y="34" class="t-l t-mid">Slowing down</text>
+  <rect class="kerb" x="262" y="48" width="4" height="222"/>
+  <rect class="road" x="266" y="48" width="188" height="222"/>
+  <rect class="kerb" x="454" y="48" width="4" height="222"/>
+  <path class="lane" d="M360 48 L360 270"/>
+  <rect class="car" x="293" y="104" width="40" height="72" rx="10"/>
+  <rect class="glass" x="298" y="117" width="30" height="12" rx="4"/>
+  <rect class="glass" x="298" y="152" width="30" height="9" rx="3"/>
+  <rect class="f-red" x="299" y="167" width="9" height="5" rx="1"/>
+  <rect class="f-red" x="318" y="167" width="9" height="5" rx="1"/>
+  <g>
+    <rect class="tyre" x="310" y="186" width="6" height="40" rx="3"/>
+    <rect class="car-b" x="305" y="193" width="16" height="26" rx="6"/>
+    <circle class="glass" cx="313" cy="202" r="5"/>
+  </g>
+  <text x="372" y="190" class="t-s t-inv">rider close</text>
+  <text x="372" y="208" class="t-s t-inv">behind you</text>
+  <text x="360" y="292" class="t-s t-amber t-mid">he may be too close</text>
+  <text x="360" y="310" class="t-s t-amber t-mid">to stop in time</text>
+  <text x="360" y="336" class="t-teal t-mid">Signal early</text>
+  <!-- panel 3: a right-hand bend; you are on the outer lane -->
+  <rect class="f-card" x="486" y="6" width="228" height="348" rx="14"/>
+  <text x="600" y="34" class="t-l t-mid">At a bend</text>
+  <path class="road" d="M505 270 A195 195 0 0 1 700 75 L700 185 A85 85 0 0 0 615 270 Z"/>
+  <path class="grass" d="M615 270 A85 85 0 0 1 700 185 L700 270 Z"/>
+  <path class="lane" d="M560 270 A140 140 0 0 1 700 130"/>
+  <g transform="rotate(14 537.5 229.5)">
+    <rect class="car" x="522.5" y="201.5" width="30" height="56" rx="8"/>
+    <rect class="glass" x="526.5" y="211.5" width="22" height="10" rx="3"/>
+    <rect class="glass" x="526.5" y="243.5" width="22" height="7" rx="3"/>
+  </g>
+  <path class="ln-teal" d="M538.2 191.1 A180 180 0 0 1 589.2 128.2" marker-end="url(#t)"/>
+  <g transform="rotate(-118 647.2 170.7)">
+    <rect class="tyre" x="644.2" y="150.7" width="6" height="40" rx="3"/>
+    <rect class="car-b" x="639.2" y="157.7" width="16" height="26" rx="6"/>
+    <circle class="glass" cx="647.2" cy="166.7" r="5"/>
+  </g>
+  <path class="ln-amber" d="M622.3 186.6 Q596.1 180.6 566.0 186.3" marker-end="url(#a)"/>
+  <text x="600" y="292" class="t-s t-amber t-mid">he may drift</text>
+  <text x="600" y="310" class="t-s t-amber t-mid">into your path</text>
+  <text x="600" y="336" class="t-teal t-mid">Keep further left</text>
+</svg>

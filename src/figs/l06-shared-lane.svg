@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg">
+  <title>Lane arrows at a junction: left lane for turning left, middle lane for straight on, right lane shared by straight on and turning right. You signal right early in the shared lane so the car behind, going straight, can move to the middle lane</title>
+  <defs>
+    <marker id="w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="zebra"/></marker>
+    <marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-amber"/></marker>
+  </defs>
+  <rect class="f-card" x="6" y="6" width="708" height="348" rx="14"/>
+  <!-- cross road ahead and the approach road -->
+  <rect class="road" x="14" y="14" width="396" height="86"/>
+  <rect class="road" x="60" y="100" width="300" height="246"/>
+  <path class="lane" d="M14 57 L56 57 M364 57 L410 57"/>
+  <!-- three approach lanes, centre line, oncoming half -->
+  <path class="lane" d="M120 130 L120 346 M180 130 L180 346 M300 106 L300 346"/>
+  <path class="lane-solid" d="M240 106 L240 346 M60 124 L240 124"/>
+  <!-- painted lane arrows -->
+  <path class="lane-solid" d="M96 182 L96 156 Q96 146 86 146 L74 146" marker-end="url(#w)"/>
+  <path class="lane-solid" d="M150 182 L150 140" marker-end="url(#w)"/>
+  <path class="lane-solid" d="M200 182 L200 140" marker-end="url(#w)"/>
+  <path class="lane-solid" d="M200 168 Q200 156 212 156 L224 156" marker-end="url(#w)"/>
+  <!-- you: right lane, signalling right -->
+  <g transform="translate(210,226)">
+    <rect class="car" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <circle class="f-amber" cx="224" cy="198" r="4"/>
+  <circle class="f-amber" cx="224" cy="254" r="4"/>
+  <!-- car behind, going straight: moves to the middle lane -->
+  <g transform="translate(210,312)">
+    <rect class="car-b" x="-17" y="-32" width="34" height="64" rx="8"/>
+    <rect class="glass" x="-12" y="-23" width="24" height="10" rx="3"/>
+    <rect class="glass" x="-12" y="17" width="24" height="7" rx="3"/>
+  </g>
+  <path class="ln-amber" d="M202 276 C196 262 152 266 150 246 L150 202" stroke-dasharray="8 6" marker-end="url(#ma)"/>
+  <!-- text panel -->
+  <text x="430" y="46" class="t-l">The shared lane</text>
+  <text x="430" y="76" class="t-s">Obey the lane arrows. Get into</text>
+  <text x="430" y="94" class="t-s">the correct lane early.</text>
+  <text x="430" y="132" class="t-s t-teal">You, turning right: signal early,</text>
+  <text x="430" y="150" class="t-s t-teal">so the car behind can move over.</text>
+  <text x="430" y="186" class="t-s t-amber">Car behind, going straight:</text>
+  <text x="430" y="204" class="t-s t-amber">moves to the middle lane.</text>
+  <text x="430" y="242" class="t-s t-mut">Going straight yourself? Keep out</text>
+  <text x="430" y="260" class="t-s t-mut">of the shared lane. On a red for</text>
+  <text x="430" y="278" class="t-s t-mut">straight traffic you would block</text>
+  <text x="430" y="296" class="t-s t-mut">the right-turners.</text>
+</svg>

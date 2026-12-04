@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <title>Steering in reverse works the same way as steering forward. With the wheel turned to the left, the car goes to the left whether it drives forward or reverses; with the wheel turned to the right, it goes to the right both ways.</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-green"/></marker>
+    <marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-teal"/></marker>
+  </defs>
+  <!-- panel: wheel turned LEFT -->
+  <rect class="f-card" x="6" y="6" width="348" height="300" rx="14"/>
+  <text x="180" y="36" class="t-l t-mid">Wheel turned LEFT</text>
+  <circle class="f-mut" cx="90" cy="176" r="44"/>
+  <circle class="f-card" cx="90" cy="176" r="34"/>
+  <rect class="f-mut" x="56" y="171" width="68" height="10"/>
+  <rect class="f-mut" x="85" y="176" width="10" height="34"/>
+  <circle class="f-mut" cx="90" cy="176" r="12"/>
+  <path class="ln-teal" d="M137.5 142.7 A58 58 0 0 0 42.5 142.7" marker-end="url(#t)"/>
+  <rect class="f-ink" x="195" y="134" width="12" height="26" rx="3" transform="rotate(-20 201 147)"/>
+  <rect class="f-ink" x="265" y="134" width="12" height="26" rx="3" transform="rotate(-20 271 147)"/>
+  <rect class="f-ink" x="195" y="204" width="12" height="26" rx="3"/>
+  <rect class="f-ink" x="265" y="204" width="12" height="26" rx="3"/>
+  <rect class="car" x="209" y="116" width="54" height="120" rx="12"/>
+  <rect class="glass" x="216" y="138" width="40" height="16" rx="4"/>
+  <rect class="glass" x="216" y="206" width="40" height="12" rx="4"/>
+  <path class="ln-green" d="M236 110 C236 80 224 66 192 60" marker-end="url(#g)"/>
+  <path class="ln-green" d="M236 242 C236 272 224 286 192 292" marker-end="url(#g)"/>
+  <text x="176" y="65" class="t-green t-end">Forward: goes LEFT</text>
+  <text x="176" y="297" class="t-green t-end">Reverse: goes LEFT</text>
+  <!-- panel: wheel turned RIGHT -->
+  <rect class="f-card" x="366" y="6" width="348" height="300" rx="14"/>
+  <text x="540" y="36" class="t-l t-mid">Wheel turned RIGHT</text>
+  <circle class="f-mut" cx="630" cy="176" r="44"/>
+  <circle class="f-card" cx="630" cy="176" r="34"/>
+  <rect class="f-mut" x="596" y="171" width="68" height="10"/>
+  <rect class="f-mut" x="625" y="176" width="10" height="34"/>
+  <circle class="f-mut" cx="630" cy="176" r="12"/>
+  <path class="ln-teal" d="M582.5 142.7 A58 58 0 0 1 677.5 142.7" marker-end="url(#t)"/>
+  <rect class="f-ink" x="443" y="134" width="12" height="26" rx="3" transform="rotate(20 449 147)"/>
+  <rect class="f-ink" x="513" y="134" width="12" height="26" rx="3" transform="rotate(20 519 147)"/>
+  <rect class="f-ink" x="443" y="204" width="12" height="26" rx="3"/>
+  <rect class="f-ink" x="513" y="204" width="12" height="26" rx="3"/>
+  <rect class="car" x="457" y="116" width="54" height="120" rx="12"/>
+  <rect class="glass" x="464" y="138" width="40" height="16" rx="4"/>
+  <rect class="glass" x="464" y="206" width="40" height="12" rx="4"/>
+  <path class="ln-green" d="M484 110 C484 80 496 66 528 60" marker-end="url(#g)"/>
+  <path class="ln-green" d="M484 242 C484 272 496 286 528 292" marker-end="url(#g)"/>
+  <text x="544" y="65" class="t-green">Forward: goes RIGHT</text>
+  <text x="544" y="297" class="t-green">Reverse: goes RIGHT</text>
+  <text x="360" y="328" class="t-s t-mut t-mid">In reverse the car answers more slowly, so do not oversteer.</text>
+</svg>
