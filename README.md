@@ -4,7 +4,8 @@ A static study website for the Final Theory Test (Class 3 / 3A), in the same sty
 
 - **Start Here**, then **15 lessons** that follow the official handbook in order, and **Lesson 16** on what the 23 official Traffic Police practice sets mark as correct.
 - **Pictures** page: every diagram and flowchart in one place.
-- **Mock test**: 50 random questions, 50 minutes, pass at 45, like the real test. No feedback until the end.
+- **Mock test**: pick the lessons (one, a few or all) and the length (10, 20, 30, 50 like the real test, or every question in those lessons). One minute per question, pass at 90% (45 of 50). Right or wrong can show straight after each answer, with the full explanation, or only at the end like the real test. Keys: A–D or 1–4 to answer, → or Enter for the next question, ← to go back.
+- **Full explanations**: every question, wherever it is asked (lesson quizzes, Review, Mock test), shows a longer explanation once answered, a picture when one shows the point, and a link to the lesson section that teaches it.
 - **Review**: drill the questions you missed, the ⚑ weak spots from your earlier practice tests, or a random 20.
 - **Cheat sheet**: every number and rule on one page.
 
@@ -31,6 +32,8 @@ The diagrams are original drawings (SVG) made for this site.
 | `assets/style.css`, `assets/app.js` | Styling (light and dark) and the quiz / mock-test engine |
 | `assets/questions.js` | Every MCQ (generated) |
 | `src/lessons/*.md` | The lesson text, flowcharts and questions: edit these |
+| `src/explain/*.json` | The full explanation, picture and section of every question, one file per lesson |
+| `assets/figs.js` | The pictures used only in explanations (generated) |
 | `src/figs/*.svg` | The diagrams |
 | `src/cheatsheet.md` | The cheat sheet |
 | `build.py` | Rebuilds the HTML (Python 3 standard library only) |
@@ -124,6 +127,16 @@ Inside `:::quiz Title` (a quick check after a section) or `:::test` (the end-of-
 - Exactly one `+` option and two `-` options (the real FTT gives three choices). Every option needs ` || why`.
 - `> hint` is optional.
 
+### Full explanations (in `src/explain/<lesson>.json`)
+
+```json
+{"l04-f9e9821d": {"more": "**Down quickly, up slowly.** Pressing the clutch ...", "fig": "l04-acg", "sec": 3}}
+```
+
+- The key is the question id (`<lesson>-` + the first 8 hex digits of the SHA-1 of the question text, as written in the `.md`), so **rewording a question gives it a new id** and its explanation drops off: the build prints how many questions have one. `python3 build.py --export all.json` writes every question with its id, section and picture name.
+- `more`: 45–90 words, only facts the lesson states; the same inline markup as lessons (`**bold**`, `{HB 29}`, `[[L:l08]]`).
+- `fig`: a picture from `src/figs/` that shows the point, or `""`. `sec`: the section number (the `# ` headings, counted from 1) the link goes to.
+
 ## Drawing rules for `src/figs/*.svg`
 
 - Start with `<svg viewBox="0 0 720 H" xmlns="http://www.w3.org/2000/svg">` (H between 180 and 420) and a `<title>`. No width/height attributes, no `<style>`, no scripts, no `<image>`, no external links.
@@ -139,7 +152,7 @@ Inside `:::quiz Title` (a quick check after a section) or `:::test` (the end-of-
 ## Check log
 
 - **4 Dec 2026.** The whole site (lessons, questions, diagrams, cheat sheet) was checked again against the current handbook file, `ft-eng-2126-revised.pdf` (published 2 Jan 2026; the file the Traffic Police Online Learning Portal links to), and the 2026–27 rule changes were checked against Traffic Police, MHA and LTA pages. Fixed: road users cause *most* accidents, not "nearly all" (p.107); the learner prohibited area now lists all 16 boundary roads (p.110); the 2027 demerit table gives a new threshold for the first suspension only, as the Traffic Police table does; the 13-point bar on a PDL or test is described as not mentioned in the 2027 announcement, not as unchanged; the zone penalty now shows the $500 cap.
-- **4 Dec 2026, page-by-page audit.** Every lesson, every question and the cheat sheet were checked page by page against the handbook: two auditors per lesson (site to handbook, and handbook to site), an adversarial check of each finding, then an editor and an independent reviewer. 114 findings were confirmed and fixed (wrong or unclear wording, a few answer explanations, page chips, missing points, pictures that disagreed with the handbook), 38 new diagrams were drawn and 16 existing ones corrected. The copy from before the audit is in `TEST/_backup/2026-12-04 before handbook audit/`.
+- **4 Dec 2026, page-by-page audit.** Every lesson, every question and the cheat sheet were checked page by page against the handbook: two auditors per lesson (site to handbook, and handbook to site), an adversarial check of each finding, then an editor and an independent reviewer. 114 findings were confirmed and fixed (wrong or unclear wording, a few answer explanations, page chips, missing points, pictures that disagreed with the handbook), 38 new diagrams were drawn and 16 existing ones corrected. The copy from before the audit is in `4 Driving/_backup/2026-12-04 FTT before handbook audit/`.
 
 ## Publishing
 

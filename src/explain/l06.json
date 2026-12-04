@@ -1,0 +1,412 @@
+{
+ "l06-04c836eb": {
+  "more": "You analyse the situation at a junction **continuously, because it keeps changing** {HB 40}. Many accidents happen at junctions, so you read the situation quickly and accurately, which lets you choose the right speed and work the controls smoothly. A single look when you first see the junction is the tempting mistake: what you saw from far away may have changed completely. Waiting until the stop line leaves it too late to choose your speed and lane.",
+  "fig": "",
+  "sec": 2
+ },
+ "l06-0da7eaab": {
+  "more": "Approaching a junction you **decide four things**: where to begin signalling, where to begin changing lanes, your final position, and your turning path {HB 40}. Alongside them you look out for four things: traffic lights, vehicles crossing, oncoming vehicles and pedestrians. An overtaking gap is not on the list, because you do not plan to overtake near a junction, and a parking position has nothing to do with driving through one.",
+  "fig": "",
+  "sec": 2
+ },
+ "l06-592b8f8d": {
+  "more": "You **get into the correct lane early**, well before the junction {HB 44}. At most junctions each lane is marked for a direction, and the markings must always be obeyed. Leaving it until the stop line is too late and forces a sudden lane change, which is exactly what the handbook warns against. Changing lanes inside the junction itself is dangerous. Your notes say the same: before a junction, form up in the correct lane.",
+  "fig": "l06-shared-lane",
+  "sec": 2
+ },
+ "l06-8a05306b": {
+  "more": "If you find yourself in the wrong lane near a junction, **do not change lane suddenly** {HB 44}. The handbook's cure is to get into the correct lane early, before the problem arises. Obeying the lane markings is never the thing to avoid, since they must always be obeyed. Reducing your speed is not wrong either: slowing down on the approach to a junction is always right.",
+  "fig": "",
+  "sec": 2
+ },
+ "l06-3c2e2f95": {
+  "more": "Close behind a large vehicle **you cannot see the traffic lights** {HB 44}. All you see is its back. If it brakes for a red light you may run into it, and if it just clears the lights as they change, you may follow it through on red without ever seeing them. So keep a safe distance: a longer gap gives you the view back. Size gives the lorry no right of way, and exhaust fumes do not stall an engine.",
+  "fig": "l12-large-follow",
+  "sec": 2
+ },
+ "l06-de007215": {
+  "more": "Too close behind a lorry, the hidden lights can lead to a rear-end collision or to you **beating the red light without meaning to** {HB 44}. If the lorry just clears the lights as they change, you follow it through on red without ever having seen them. Keeping a safe distance gives you the view back. Your signals work at any distance, and losing your place in the lane is not the danger: the hidden lights are.",
+  "fig": "l12-large-follow",
+  "sec": 2
+ },
+ "l06-e889b7db": {
+  "more": "Before turning left you **check your left blind spot**, and if it is safe, keep left {HB 41}. You are moving to the left, and the danger on that side is a motorcycle or bicycle between you and the kerb. The right blind spot is the one for a move to the right, as when you take the right-turn lane. No mirror can show a blind spot, so you turn your head and look over your shoulder.",
+  "fig": "l12-cyclist",
+  "sec": 3
+ },
+ "l06-883c1404": {
+  "more": "Turning left at a junction, you **turn into the nearest lane**, and after the turn you pick up speed {HB 41}. That is point g of the left-turn drill. Swinging out to the lane furthest from the kerb cuts across other traffic. Picking whichever lane is empty is not the rule either: the handbook names the nearest lane. For minor roads it adds never to make a wide turn just because the angle is acute {HB 49}.",
+  "fig": "",
+  "sec": 3
+ },
+ "l06-9d1c834c": {
+  "more": "Just before the left turn, at point f, you **look right and ahead** to confirm it is safe {HB 41}. Traffic that could conflict with you comes from the right and from ahead. The inside mirror shows only what is behind you, not what is crossing. You do watch the kerb side for riders, which is what the earlier left blind-spot check is for, but the final safety check before turning is right and ahead.",
+  "fig": "",
+  "sec": 3
+ },
+ "l06-4ac27894": {
+  "more": "At point f of a left turn the handbook tells you to **look out for two-wheeled vehicles** {HB 41}. Turning left, the danger is on your left side: a motorcycle or bicycle between you and the kerb. When turning, leave cyclists enough space to turn {HB 97}. Buses and lorries are easy to see. The warning is about the small vehicles, and the practice bank counts cyclists and motorcyclists among the most vulnerable road users at junctions.",
+  "fig": "l12-cyclist",
+  "sec": 3
+ },
+ "l06-17a9af10": {
+  "more": "When you turn left, you **always give way to pedestrians crossing** the road you are turning into {HB 41}. The danger when turning left is on your left side, and that includes people on the crossing. Sounding the horn to hurry them is wrong, since the horn is not for hurrying people. Turning quickly before they reach your path is turning in the face of a pedestrian, which the handbook says you must never do {HB 47}.",
+  "fig": "",
+  "sec": 3
+ },
+ "l06-ab2663e3": {
+  "more": "Going straight through a junction, you watch the oncoming vehicles because **they may turn across your path** {HB 42}. The danger is an oncoming vehicle that turns right in front of you. That does not give them priority: a turning vehicle gives way to one going straight. It is their path that matters, not how fast they are going. You also check for pedestrians crossing the junction before you pick up speed again.",
+  "fig": "",
+  "sec": 3
+ },
+ "l06-85a89ade": {
+  "more": "Going straight, you **choose the lane the road markings show** for going straight {HB 42}. At most junctions each lane is marked for a direction, and you must always obey the lane markings {HB 44}. The right-hand lane is not a quick lane: lanes are chosen by direction, not by speed. A shorter queue is no reason to pick a lane either. Choosing the lane is the first step of the straight-ahead drill.",
+  "fig": "",
+  "sec": 3
+ },
+ "l06-e44b6deb": {
+  "more": "When the light does not let you go, you **stop behind the stop line**, whether you are turning left, going straight or turning right. Stopping over the line gets in the way of pedestrians {HB 46}, and stopping on the crossing blocks the people using it. You move into the junction only when the light allows you, so waiting in the middle of it is wrong.",
+  "fig": "",
+  "sec": 3
+ },
+ "l06-2b3d0dd7": {
+  "more": "At point f you **creep carefully to the centre of the junction and let oncoming vehicles go first** {HB 43}. You cross when there is a safe gap or when the green arrow comes on. A plain green light lets you into the junction but gives you no priority over oncoming traffic, so turning at once is wrong. Staying behind the stop line until the road is empty is also wrong: the handbook has you move cautiously towards the centre and wait there.",
+  "fig": "",
+  "sec": 4
+ },
+ "l06-0d3efff1": {
+  "more": "Before moving into the right-turn lane, at point c, you **check your right blind spot**, then take the lane the road markings show {HB 43}. You are moving to the right, so the right side is the one to check. The left blind spot is for a move to the left, as before a left turn. The view through the rear windscreen is covered by the inside mirror, so it is not the check you need here.",
+  "fig": "l06-right-turn",
+  "sec": 4
+ },
+ "l06-e84d64bc": {
+  "more": "Waiting in the centre of the junction, you turn when there is a safe gap or when **the green arrow comes on** {HB 43}. The green arrow tells turning traffic it may go. A horn from the driver behind never tells you it is safe. Amber gives you no right to turn either, since oncoming drivers too close to stop may still come through. If the lights change while you wait, finish the turn only once the oncoming traffic has stopped.",
+  "fig": "l06-right-turn",
+  "sec": 4
+ },
+ "l06-21c562be": {
+  "more": "Turning right, you **give way to oncoming vehicles** {HB 43}. They are going straight and you are crossing their path, and turning vehicles give way to vehicles going straight. A plain green light does not change that: it lets you move into the junction, but it gives a right-turner no priority over oncoming traffic. Vehicles behind you are following you, not crossing your path. Turning either way, you also stop for pedestrians.",
+  "fig": "l06-right-turn",
+  "sec": 4
+ },
+ "l06-f4442120": {
+  "more": "Once it is safe, you **turn briskly into the correct lane, watching for pedestrians on the crossing** {HB 43}. Dawdling across the oncoming lanes keeps you in danger for longer, so stopping halfway is wrong. Watching only the oncoming cars is the tempting half-answer: the pedestrian lights for the road you turn into may be green at the same time, and you never turn in the face of a pedestrian {HB 47}.",
+  "fig": "l06-right-turn",
+  "sec": 4
+ },
+ "l06-e8cd8200": {
+  "more": "Turning right from a shared lane, you **signal early so that vehicles behind you that are going straight can take another lane** {HB 44}. The driver behind sees your signal and moves over instead of being stuck behind you while you wait to turn. Oncoming vehicles do not give way to a right-turner because of a signal, and a signal has no effect on the traffic lights.",
+  "fig": "",
+  "sec": 4
+ },
+ "l06-cec8169c": {
+  "more": "Going straight, you **avoid the shared lane** {HB 44}. When the light turns red for straight traffic, you would be stopped there, blocking the vehicles behind you that want to turn right. Going straight from a shared lane is not an offence: it is allowed, and the handbook asks you to avoid it out of consideration for others. A shared lane is not a bus lane either, just one lane marked for two directions.",
+  "fig": "l06-shared-lane",
+  "sec": 4
+ },
+ "l06-f151c39f": {
+  "more": "If pedestrians are crossing the road you are turning into, you **come to a complete halt** and move on only when they have cleared your path {HB 47}. At a signalised junction the pedestrian lights for the roads on your left and right may be green at the same time as yours. The handbook's rule is never to make a turn in the face of a pedestrian, and edging forward to hurry them or turning through a gap between them is exactly that.",
+  "fig": "l06-right-turn",
+  "sec": 4
+ },
+ "l06-4e5573a5": {
+  "more": "When you turn left or right at a signalised junction, the pedestrian lights for the roads on your left and right **may be green as well** {HB 47}. People may be crossing with a green man while you turn. That is why you go carefully, and if there are pedestrians you come to a complete halt until they have cleared your path. A green light for you is not a clear road.",
+  "fig": "",
+  "sec": 4
+ },
+ "l06-017684e5": {
+  "more": "A green light seen from some distance away can change before you reach it, so you **reduce your speed and be ready for it to change** {HB 44}. The handbook says not to accelerate as you approach a signalised junction. Speeding up to get through before it changes is the tempting answer, and it is the one thing the handbook forbids. Sounding the horn does not hold the light at green.",
+  "fig": "l16-green-ahead",
+  "sec": 5
+ },
+ "l06-a08f0984": {
+  "more": "You reduce speed as you approach green lights **so that you can slow down evenly** if green changes to amber {HB 44}. Arriving at a lower speed gives you time to decelerate smoothly when the light changes. Engine temperature has nothing to do with it. Letting the vehicle behind overtake is not the reason either, since overtaking near a junction is not allowed. And never accelerate towards a signalised junction.",
+  "fig": "l16-green-ahead",
+  "sec": 5
+ },
+ "l06-e200bc81": {
+  "more": "Car a has enough distance, so it must **slow down and stop at the stop line** {HB 45}. The amber rule turns on one question: can you stop safely before the line? With room to stop, you stop. Accelerating to clear the junction is the tempting mistake, and carrying on at the same speed is no better. Only a car too near to stop safely, like car b, may proceed.",
+  "fig": "",
+  "sec": 5
+ },
+ "l06-a1bee4a4": {
+  "more": "When the light has just turned amber and you are so near the stop line that you **cannot possibly stop safely before it, you may proceed** {HB 45}. That is car b. Braking hard and stopping wherever it can would leave it over the line or in the junction, which is worse. Stopping and reversing behind the line is dangerous at a junction. Car a, further back with room to stop, must stop.",
+  "fig": "",
+  "sec": 5
+ },
+ "l06-19da8434": {
+  "more": "**Amber never means speed up.** When the light has just turned amber and you have room to stop, you slow down and stop at the stop line {HB 45}. Only when you are so near the line that you cannot possibly stop safely may you proceed. Those are the only two amber cases the handbook gives. The handbook's wider rule points the same way: do not accelerate as you approach a signalised junction {HB 44}.",
+  "fig": "l06-amber",
+  "sec": 5
+ },
+ "l06-ddbe910f": {
+  "more": "The amber decision turns on one thing: **whether you can stop safely before the stop line** {HB 45}. Enough distance means slow down and stop at the line. Too near to stop safely means you may proceed. A vehicle behind you does not change the rule, and the amber rule is the same whether you are turning or going straight. Approaching at a reduced speed makes the stop easier to make.",
+  "fig": "l06-amber",
+  "sec": 5
+ },
+ "l06-72d7ead0": {
+  "more": "When the road beyond the junction is congested, you **never enter the junction**, even if the light is in your favour {HB 45}. A green light does not let you block the junction. The tempting idea that this rule belongs only to yellow boxes is wrong: the handbook applies it whether or not it is a yellow-box junction. The yellow box only makes the rule visible.",
+  "fig": "",
+  "sec": 6
+ },
+ "l06-43955144": {
+  "more": "The rule against entering a congested junction applies **regardless of whether it is a yellow-box junction** {HB 45}. Many people think it belongs only to yellow boxes, but the handbook says the opposite. It also applies at signalised junctions, even when your light is green. The yellow box only makes the rule visible. Going straight into a jammed junction is never one of the cases the Basic Theory handbook allows in a yellow box.",
+  "fig": "",
+  "sec": 6
+ },
+ "l06-bfa3b6ce": {
+  "more": "In a traffic hold-up it is courteous to **let vehicles in the minor road come out**, even where there is no yellow box {HB 45}. The courtesy does not depend on painted lines. The handbook repeats it for traffic jams and asks you to leave a gap at the mouth of a side road when you are queueing {HB 114}. Sounding the horn to keep the vehicle back is the opposite of courtesy.",
+  "fig": "l15-queue-gap",
+  "sec": 6
+ },
+ "l06-65c79812": {
+  "more": "You **always stop before the stop line**, because stopping over it gets in the way of pedestrians {HB 46}. Where you stop has no effect on the engine, so stalling is not the reason. The line is placed where you can see the lights, so a poor view is not the reason either. Whether you are turning left, going straight or turning right, you stop behind the line.",
+  "fig": "l15-red-light-wait",
+  "sec": 6
+ },
+ "l06-e63da20f": {
+  "more": "When your light turns green, you **look left and right for other vehicles** before you move off {HB 46}. Someone may still be crossing your path, so a green light does not prove the junction is clear. Moving off at once skips that check. Sounding the horn is no substitute: what is needed is a check to both sides. And if the road beyond the junction is congested, you do not move in at all.",
+  "fig": "",
+  "sec": 6
+ },
+ "l06-d06bd4cb": {
+  "more": "At a complex junction with many sets of traffic lights, you **obey the lights facing you** {HB 46}. The nearest set may be meant for another direction, so nearness is not the test. Following the car in front is no better, because that driver may be going a different way, or may simply be wrong. Whatever the other sets show, the ones facing you are yours.",
+  "fig": "",
+  "sec": 6
+ },
+ "l06-190da3b0": {
+  "more": "Stopped at a red light, you **pull up the handbrake** to prevent any accidental movement {HB 47}. Holding the car on the clutch is the tempting habit, but slipping the clutch wears it out and the car can creep. Selecting neutral and leaving the handbrake off is wrong too, because without the handbrake the car can roll. The handbrake holds the car still until it is your turn to move.",
+  "fig": "",
+  "sec": 6
+ },
+ "l06-2c3dfd2e": {
+  "more": "Amber lights **flashing continuously mean the traffic lights are out of order** {HB 48}. Nobody is being told when to go, so you slow down, look out for other vehicles and watch for a police officer who may be directing traffic. Do not confuse it with a steady amber, which is the light that comes before red. Flashing amber is not a pedestrian signal either.",
+  "fig": "l16-flashing-amber",
+  "sec": 6
+ },
+ "l06-b9a2688c": {
+  "more": "When the amber lights flash continuously, the traffic lights are out of order, so you **slow down and look out for other vehicles** {HB 48}. With the lights not working, nobody is being told when to go. Treating flashing amber as green is the dangerous mistake, because it gives you no priority at all. You do not stop and wait for a repair: you proceed with care, and obey a police officer's hand signals if one is directing traffic.",
+  "fig": "l16-flashing-amber",
+  "sec": 6
+ },
+ "l06-bb89f8b3": {
+  "more": "When the lights are out of order, look out for a police officer who may be controlling the traffic, and **obey the officer's hand signals** {HB 48}. The hand signals and instructions of a police officer override traffic lights and traffic signs. The flashing lights are out of order, so they tell you nothing. Following the vehicle in front is wrong, because the officer may have signalled that vehicle and not you.",
+  "fig": "l16-who-overrules",
+  "sec": 6
+ },
+ "l06-6b1aba05": {
+  "more": "At a STOP sign you **must stop behind the line, then let main-road traffic go first** {HB 48}. A STOP sign means stop every time, even when no other vehicle is coming. Slowing down and going on if the main road is clear describes a GIVE WAY sign, where you stop only if necessary. Both signs give priority to the main road. The difference is whether the stop is compulsory.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-2566c00d": {
+  "more": "At a GIVE WAY sign you **slow down and let main-road traffic go first, stopping only if necessary** {HB 48}. If the main road is clear, you may slow down and go. Stopping completely every time is the STOP sign rule. Sounding the horn and proceeding misreads the sign: it tells you to give way, not to warn others. Both signs give the main road priority.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-4350b90b": {
+  "more": "With the main road clear, only **the STOP sign** still requires you to stop. It always means stop behind the stop line, then let main-road traffic go first {HB 48}. At a GIVE WAY sign you slow down and stop only if necessary, so with a clear road you may slow down and go. Saying neither sign requires a stop misses that a STOP sign means a full stop every time.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-94547b22": {
+  "more": "Passing minor roads that join from the left and the right, you **ease off the accelerator**. The handbook rule is to reduce your speed as you approach a side road, look out for other road users first to the right, then to the left, and be ready to stop {HB 48}. A vehicle or a pedestrian can come out of either opening without warning. The tempting answer, carrying on at your normal speed, ignores the rule to reduce speed near side roads. Accelerating to get past quickly is worse: more speed leaves you less time to react.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-8b1b81ff": {
+  "more": "As you approach a side road you look out for other road users **first to the right, then to the left** {HB 48}, and you reduce your speed and get ready to stop. The handbook gives right first, so the reverse order is wrong. Looking straight ahead only is not enough, because something can come out of either side. This is also why you ease off the accelerator when passing side roads.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-958b8e6d": {
+  "more": "When parked vehicles block your view as you emerge, the practice bank's answer is the **reflections of traffic in shop windows**. The glass can show you what the parked vehicles hide. This tip is a practice-bank answer and is not in the handbook, so learn it as it is worded. The tempting answer, the interior mirror, only shows what is behind you, so it cannot show traffic coming along the road you are about to join. Sounding the horn as you move out does not show you anything.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-3fc13232": {
+  "more": "Turning left into a minor road, you never make a wide turn just because the angle is acute. If the angle is too acute, **slow down further to complete the turn** {HB 49}. Swinging out wide before turning in is exactly what the handbook forbids. Keeping your speed and turning the wheel faster is wrong as well: a tight turn needs less speed, not faster hands. Signal early, keep left and slow down as you approach.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-8eafd755": {
+  "more": "For a left turn into a minor road you signal early, then **keep left and slow down** as you approach {HB 49}. Moving to the centre of the road first is wrong: you keep left for a left turn, and the handbook says never to make a wide turn just because the angle is acute. Keeping your speed up to clear the main road is wrong too, since you must slow down before turning.",
+  "fig": "l06-minor-road",
+  "sec": 7
+ },
+ "l06-69ad5d0c": {
+  "more": "Turning right into a minor road, you get into the correct position early, then **slow down or stop to give way to oncoming vehicles** {HB 49}. Oncoming vehicles have priority over a turning one, so turning quickly in front of them is wrong. Waiting at the left kerb is wrong too: you position for a right turn early, moving beside the centre line, not waiting on the left.",
+  "fig": "l06-minor-road",
+  "sec": 7
+ },
+ "l06-8565be12": {
+  "more": "At an uncontrolled cross road you **give way to vehicles from the right** {HB 50}. B is coming from A's right, so A waits and B goes first. The tempting reverse gets the sides mixed up: A is on B's left, so B has priority over A. The size of the vehicles does not decide priority. Memory hook: cross = right, so at a cross road, look right and give way.",
+  "fig": "",
+  "sec": 8
+ },
+ "l06-1cca06c7": {
+  "more": "At an uncontrolled cross road, with no lights and no STOP or GIVE WAY sign, you **give way to vehicles coming from your right** {HB 50}. Vehicles from your left give way to you, unless you are turning and they are going straight, because turning traffic always waits for straight-going traffic. Vehicles behind are not crossing your path. Memory hook: cross = right.",
+  "fig": "l06-crossroads",
+  "sec": 8
+ },
+ "l06-8e7d7625": {
+  "more": "At an uncontrolled T-junction you **give way to vehicles on the major road** {HB 50}. A is on the minor road, the one that ends, so A waits for both B and C to pass before joining. Going first is wrong because traffic on the major road has priority, and slipping in between them is wrong because A gives way to all the vehicles on the major road. Memory hook: T = top, so the top bar of the T goes first.",
+  "fig": "",
+  "sec": 8
+ },
+ "l06-018f3f6b": {
+  "more": "At an uncontrolled T-junction, **vehicles on the major road have priority** {HB 50}. The major road is the one that carries on, and the minor road is the one that ends and gives way. Turning does not give priority either: a turning vehicle gives way to one going straight. Memory hook: T = top. The top bar of the T is the major road, and it goes first.",
+  "fig": "l06-t-junction",
+  "sec": 8
+ },
+ "l06-686859b0": {
+  "more": "At an uncontrolled junction, **turning vehicles give way to vehicles going straight**, whichever side they come from {HB 50}. In the handbook's picture, the car turning right waits for straight-going cars from its left, from its right and from ahead. The rule is about turning and going straight, not about who arrived first. Memory hook: turning waits, so whoever is turning waits for whoever is going straight.",
+  "fig": "l06-turning-gives-way",
+  "sec": 8
+ },
+ "l06-8d74b13f": {
+  "more": "**Turning vehicles give way to vehicles going straight**, whichever side they come from {HB 50}. You are turning right and the car from your left is going straight across, so you wait. The tempting answer leans on the cross-road rule: you are on its right, but being on its right does not let you turn across a car that is going straight. Arrival order does not decide it either. Memory hook: turning waits.",
+  "fig": "",
+  "sec": 8
+ },
+ "l06-e279dfa6": {
+  "more": "Turning into a one-way road, **each vehicle keeps to its own lane** {HB 50}. In the handbook's pictures, lane 1 is the lane nearest the side road, and vehicle B, turning from a single lane, takes lane 1 {HB 51}. Lane 2 is where A and C go in the other pictures. Reaching lane 3 would mean cutting across two lanes. Work out your path early and reduce speed as you approach the turn.",
+  "fig": "",
+  "sec": 8
+ },
+ "l06-57dad079": {
+  "more": "Turning into a one-way road, **each vehicle turns into the lane that matches the lane it came from** {HB 50}. Vehicle C is in the middle of three turning lanes, so it turns into lane 2, the middle lane {HB 51}. Lane 1 belongs to the turning lane on C's right, and lane 3 to the turning lane on C's left. Nobody cuts across another lane, so all three vehicles can turn side by side.",
+  "fig": "",
+  "sec": 8
+ },
+ "l06-1b4d42b5": {
+  "more": "When several vehicles turn side by side into a one-way road, **each keeps to its own lane** {HB 50}. Each turns into the lane that matches the lane it came from, so nobody cuts across a neighbour. If all of them took the nearest lane they would collide, and picking whichever lane is free means cutting across the vehicles beside you. Work out your path early and reduce speed for the turn {HB 51}.",
+  "fig": "l06-oneway-lanes",
+  "sec": 8
+ },
+ "l06-99ff1741": {
+  "more": "As you approach a turn you work out your path of travel early and **reduce your speed** {HB 51}. A turn needs a lower speed than the straight, so keeping the same speed is wrong. Increasing speed to clear the junction is worse: a faster approach leaves less time to judge the turn. The same idea runs through the whole lesson, from side roads to roundabouts: arrive slowly, already knowing who goes first.",
+  "fig": "",
+  "sec": 8
+ },
+ "l06-957e9d30": {
+  "more": "Entering a roundabout, you **give way to traffic on your right** in the roundabout, unless road markings say otherwise {HB 52}. Traffic comes round to you from the right, so traffic on your left is not the issue, and vehicles waiting behind you are not in your path. Look out for traffic already in the roundabout. Memory hook: right, right, left. Give way to the right, traffic from the right has priority, signal left to leave.",
+  "fig": "l06-roundabout",
+  "sec": 9
+ },
+ "l06-55232f05": {
+  "more": "The general rule is that **lane A goes to exit A**, the left exit {HB 52}. In the three-lane picture the left lane takes the left exit, the middle lane goes straight ahead, and the right lane goes round to the right exit or all the way round. Straight ahead belongs to lane B, and the right exit to lane C. Decide your exit as early as possible so that you can get into the correct lane.",
+  "fig": "",
+  "sec": 9
+ },
+ "l06-15c11a42": {
+  "more": "Under the general rule, **lane C goes to exit C**, round to the right {HB 52}. It is also the lane for going all the way round and leaving by the road you came in on. The left exit belongs to lane A and straight ahead to lane B. With only two approach lanes the picture changes: the right lane then goes straight ahead, round to the right, or all the way round.",
+  "fig": "",
+  "sec": 9
+ },
+ "l06-4b74efab": {
+  "more": "On a three-lane approach, **the middle lane, lane B, goes straight ahead** to exit B {HB 52}. The left lane takes the left exit, and the right lane goes round to the right exit or all the way round. Be careful with the handbook's two-lane picture, where the left lane may also go straight ahead: in the three-lane picture the left lane takes the left exit.",
+  "fig": "l06-roundabout",
+  "sec": 9
+ },
+ "l06-1c64fee1": {
+  "more": "To go all the way round and leave by the road you came in on, you use **the right lane, lane C** {HB 52}. In the handbook's three-lane picture, lane C goes round to the right exit or all the way round. Lane A takes the first exit, on the left, and lane B goes straight ahead, so neither takes you round. Decide your exit early so that you are in lane C in good time.",
+  "fig": "",
+  "sec": 9
+ },
+ "l06-c06ec977": {
+  "more": "If you can see that your exit is blocked, you **do not enter the roundabout** {HB 52}. Wait outside until your exit is clear. Entering and waiting inside, or stopping beside the central island, leaves a stopped car in the roundabout that blocks the traffic going round. The same thinking applies at any junction: when the road ahead is congested, you do not enter.",
+  "fig": "l06-roundabout",
+  "sec": 9
+ },
+ "l06-50b44142": {
+  "more": "You **signal left when you are about to leave** the roundabout {HB 52}. Others need to know that you are leaving, so giving no signal is wrong. A right signal says you are staying in the roundabout, which is the opposite message. Inside the roundabout you also signal early when changing lanes. Memory hook: right, right, left. Give way to the right, traffic from the right has priority, signal left to leave.",
+  "fig": "l06-roundabout",
+  "sec": 9
+ },
+ "l06-50f43af5": {
+  "more": "You **decide as early as possible**, on the approach, which exit you need {HB 52}. That lets you get into the correct lane before you arrive, because each approach lane leads to its own exit. Deciding once you are inside the roundabout is too late, since you may already be in the wrong lane, and leaving it until the exit itself leads to a sudden swerve. Reduce your speed on the approach too.",
+  "fig": "",
+  "sec": 9
+ },
+ "l06-074647cb": {
+  "more": "Entering a roundabout, you **give way to traffic on your right**, and traffic coming from your right takes priority over you {HB 52}. D is already in the roundabout and is coming from B's right, so D goes first and B waits. Speed does not give priority, so it makes no difference which of them is moving faster. Memory hook: right, right, left.",
+  "fig": "",
+  "sec": 9
+ },
+ "l06-0858dd35": {
+  "more": "Inside the roundabout you **look out for and give way to vehicles crossing in front of you** {HB 52}. Take care when passing an exit or when you intend to leave by the next one. Holding your speed because you were there first is wrong: the handbook tells you to give way. Sounding the horn and overtaking is the opposite of letting it cross.",
+  "fig": "",
+  "sec": 9
+ },
+ "l06-09cebbb0": {
+  "more": "At a junction the handbook lists **four things to look out for**: traffic lights, vehicles travelling across the road, oncoming vehicles, and pedestrians waiting to cross or already crossing {HB 40}. Many accidents happen at junctions, so you keep reading the situation all the time. A gap for overtaking is not on the list, because you do not overtake near a junction, and a place to park has nothing to do with driving through one.",
+  "fig": "",
+  "sec": 2
+ },
+ "l06-8ba4522d": {
+  "more": "Following a bus closely, the main danger is that **it hides the traffic lights from you** {HB 44}. If it brakes for a red light you may run into it, and if it just clears the lights as they change, you may follow it through on red without ever seeing them. So drop back and keep a safe distance until you can see the lights. The bus reversing is not the stated danger, and the problem is what you cannot see, not what others cannot see.",
+  "fig": "l12-large-follow",
+  "sec": 2
+ },
+ "l06-10b2fd8b": {
+  "more": "The left-turn drill starts at point a with a **check to the front and rear** for vehicles and other road users {HB 41}. Then comes b, signal early, then c, check your left blind spot, then d, reduce your speed. So the blind-spot check is point c, after the signal, and reducing speed is point d. After those you check the light, look right and ahead, and turn into the nearest lane.",
+  "fig": "",
+  "sec": 3
+ },
+ "l06-1c7a1b67": {
+  "more": "**A plain green light does not give you priority over oncoming vehicles.** Turning right, you still give way to them, because they are going straight and you are crossing their path {HB 43}. What is true: at point f you creep carefully to the centre of the junction and wait there, and you may turn when there is a safe gap or when the green arrow comes on.",
+  "fig": "l06-right-turn",
+  "sec": 4
+ },
+ "l06-387b400e": {
+  "more": "When the light turns amber and you still have room to stop, you **slow down and stop at the stop line** {HB 45}. With enough distance you must stop, so accelerating to cross before red is wrong. Stopping where you are, well before the line, is wrong too: you stop at the stop line, not in the middle of the road. Only a driver too near to stop safely may proceed.",
+  "fig": "l06-amber",
+  "sec": 5
+ },
+ "l06-071cd2a0": {
+  "more": "With side roads joining on both sides, your right foot should **ease off the accelerator**. The handbook rule is to reduce your speed as you approach a side road, look first to the right, then to the left, and be ready to stop {HB 48}. A vehicle or a pedestrian can come out of either opening without warning. Holding the accelerator steady is the tempting answer, but it means carrying on at normal speed, the wrong answer picked before. Pressing harder is worse, since speeding past openings gives you no time to react.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-59dd5004": {
+  "more": "In the practice bank, the answer is **reflections of traffic in shop windows**: the glass can show you what the parked vans hide. This tip is a practice-bank answer and is not in the handbook, so learn it as it is worded. The interior mirror is the tempting choice, but it only shows what is behind you, so it cannot show traffic coming along the road you are about to join. The wing mirrors also point behind you, not along that road.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-3cb2b428": {
+  "more": "At a STOP sign you **stop behind the stop line**, then let main-road traffic go first {HB 48}. Stopping beyond the line for a better view is wrong: the stop is made behind it. Slowing down is not enough either, because a STOP sign needs a full stop every time, even when the main road is clear. At a GIVE WAY sign, by contrast, you stop only if necessary.",
+  "fig": "",
+  "sec": 7
+ },
+ "l06-adcf31d7": {
+  "more": "At an uncontrolled cross road you **give way to vehicles from the right** {HB 50}. A car coming from your left has you on its right, so it gives way to you while you go straight on. The tempting answer gets the sides reversed: you give way to the right, not the left. Timing does not decide it. The one exception is turning: if you were turning and it was going straight, you would wait.",
+  "fig": "l06-crossroads",
+  "sec": 8
+ },
+ "l06-269b87f3": {
+  "more": "At a red light you pull up the handbrake **to prevent any accidental movement** of the car {HB 47}. That is the reason the handbook gives. The handbrake has no effect on the engine, so overheating is not it, and the brake lights have nothing to do with it either. Holding the car on the clutch instead wears the clutch out and lets the car creep.",
+  "fig": "",
+  "sec": 6
+ },
+ "l06-cfbb2cb8": {
+  "more": "Even with no yellow box, you **still must not enter the junction** when the traffic beyond is at a standstill {HB 45}. The handbook applies the rule regardless of whether it is a yellow-box junction, and even when your light is green. The yellow box only makes the rule visible. Keeping to the left does not help: you would still be stopped inside the junction, blocking it.",
+  "fig": "",
+  "sec": 6
+ },
+ "l06-de6ccf50": {
+  "more": "Turning into a one-way road, each vehicle keeps to its own lane {HB 50}. In the handbook's picture with two turning lanes, **vehicle A, in the left lane, turns into lane 2** {HB 51}. Lane 1, the lane nearest the side road, belongs to the turning lane on A's right. Lane 3 is not where the handbook puts A. Nobody cuts across another lane, so both vehicles can turn side by side.",
+  "fig": "",
+  "sec": 8
+ },
+ "l06-84a2f186": {
+  "more": "Speeding up to join ahead of traffic on your right is not advice, because you **give way to traffic on your right** in the roundabout {HB 52}. The approach advice is the opposite: reduce your speed, decide your exit as early as possible, get into the correct lane, and be aware of the speed and position of the traffic around you. Do not enter if you can see your exit is blocked.",
+  "fig": "l06-roundabout",
+  "sec": 9
+ },
+ "l06-206375fc": {
+  "more": "The handbook's reminder is that **traffic coming from your right takes priority over you** {HB 52}. Traffic reaches you round the roundabout from the right, so you give way to it when entering, unless road markings say otherwise. The width of the road does not decide priority, and traffic from your left is not the issue. Memory hook: right, right, left. Give way to the right, traffic from the right has priority, signal left to leave.",
+  "fig": "l06-roundabout",
+  "sec": 9
+ }
+}

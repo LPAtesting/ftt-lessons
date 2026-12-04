@@ -1,0 +1,387 @@
+{
+ "l01-a6bdcabb": {
+  "more": "The handbook's list of controls gives **regulating the speed** of the vehicle to the accelerator pedal {HB 5}. The brake pedal's job is worded differently: reducing speed or stopping. Your FTE notes say you regulate speed with the brake, and that is one of the lines where they disagree with the handbook, so learn the handbook version. The clutch only connects or disconnects engine power. Memory hook: accelerator regulates, brake reduces.",
+  "fig": "l01-controls",
+  "sec": 1
+ },
+ "l01-e1e429dd": {
+  "more": "The steering wheel controls the direction of travel, and it works on the **two front wheels only** {HB 5}. Only the front wheels turn when you steer, forward or in reverse. The rear wheels are where the handbrake works, holding a stationary car, which is why the two are easy to swap in a question. All four wheels is the footbrake, according to your FTE notes, not the steering. Steering at the front, handbrake at the rear.",
+  "fig": "l01-brake-wheels",
+  "sec": 1
+ },
+ "l01-9a4f5afa": {
+  "more": "The gear lever changes gear to regulate the **power and speed** of the car {HB 5}. Low gears give power and high gears give speed, so choosing a gear trades one for the other. Direction is the steering wheel's job, and the fuel-air mixture is controlled by the accelerator pedal. Memory hook: the lever selects. Careful with the word \"regulate\": speed alone is the accelerator, while power and speed together is the gear lever.",
+  "fig": "l01-controls",
+  "sec": 1
+ },
+ "l01-30a63673": {
+  "more": "The handbrake's listed function is keeping the car in a **stationary position** {HB 5}. It holds a car that has already stopped, so that it cannot roll forward or backward. It is not used to stop a moving car, except in an emergency such as footbrake failure. The clutch pedal only disconnects the engine, so it does not hold the car. The accelerator makes the car go, not stay. Memory hook: the handbrake holds.",
+  "fig": "l01-controls",
+  "sec": 1
+ },
+ "l01-cc54d3aa": {
+  "more": "The clutch pedal is for **transmitting or disconnecting** engine power {HB 5}. With the pedal up the clutch is engaged and power passes on to the gearbox. With the pedal down it is disengaged and no power passes, which is what lets you change gear or come to a stop. Reducing speed or stopping is the brake pedal's function, and regulating the speed belongs to the accelerator. Memory hook: the clutch connects.",
+  "fig": "l01-clutch",
+  "sec": 1
+ },
+ "l01-903a136a": {
+  "more": "The handbook lists the brake pedal's function as **reducing speed or stopping** the car {HB 5}. The wording matters, because regulating speed belongs to the accelerator, and so does the supply of fuel to the engine. Holding a parked car so that it cannot roll is the handbrake's job, not the brake pedal's. If a question says reduce, slow down or stop, think brake pedal. If it says regulate, think accelerator.",
+  "fig": "l01-controls",
+  "sec": 1
+ },
+ "l01-96c1ad93": {
+  "more": "Two hands should be on the wheel **whenever the car is moving** {HB 5}. Good control of the steering wheel is the basis of the car's balance and stability, so you keep maximum control of it at all times. One hand leaves the wheel only for a moment, for example to move the gear lever when you change gear. The rule covers all movement, not just bends, and there is no speed below which one hand is acceptable.",
+  "fig": "l01-controls",
+  "sec": 2
+ },
+ "l01-76c8d7eb": {
+  "more": "This one follows the official practice set (Competency Set 6). The handbook rule is two hands on the wheel whenever the car is moving {HB 5}, but your left hand does leave the wheel briefly to move the gear lever every time you change gear {HB 8, 29}. So the true statement is that you should **not take both hands off** while moving. \"At all times\" sounds safer but is too absolute, and the set marks it wrong. Self-centring means a light grip is enough, not one hand.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-e01170c8": {
+  "more": "The handbook recommends only **two holds**: ten-to-two and quarter-to-three {HB 6}. Both are acceptable, and you choose whichever of the two is more comfortable for you. Twenty-to-four is not one of them, so it is the odd one out. Ten-to-two and quarter-to-three are the recommended positions themselves, so neither can be the exception. Comfort only ever chooses between the two named holds. It never means any grip you like.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-9fe339d7": {
+  "more": "Ten-to-two is one of the handbook's **two recommended holds**, along with quarter-to-three, and you may pick whichever of the two suits you {HB 6}. The official practice set (Competency Set 6) asks this question and marks ten-to-two, while marking \"the most comfortable position\" and \"any position\" wrong. Comfort only chooses between the two named holds. In the test pick ten-to-two, and take quarter-to-three only if ten-to-two is not offered.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-1b3169eb": {
+  "more": "The steering is **self-centring**: it tends to go back to the straight-ahead position by itself, so a light grip is enough to keep the car straight on an even road {HB 5}. You still keep two hands on the wheel while moving. The front wheels are never locked while you drive, and the handbrake has nothing to do with steering: it holds a stationary car. Tighten your grip for cornering, braking and uneven roads.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-6d837787": {
+  "more": "The handbook gives three cases for a **tighter grip**: cornering, braking, and uneven roads such as gravel paths, muddy tracks and road humps {HB 5}. Each of them can pull the wheel off course, so you hold it more firmly. On a straight, smooth road the self-centring steering means a light grip is enough, so cruising is exactly the wrong case. At a red light the car is stationary and there is nothing to steer.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-6686309f": {
+  "more": "After a turn, **turn the wheel back yourself** {HB 6}. The handbook tells you not to let go and allow it to spring back, so that you stay in control of the wheel all the way back to straight. Holding it turned is wrong too: the car keeps turning for as long as the wheel is turned. On a gradual bend you turn back to straight, and after a sharp bend you turn back quickly, always with your hands on the wheel.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-57afa449": {
+  "more": "A sharp bend may need several turns of the wheel, but you must **not cross your hands** {HB 6}. After the bend, turn the wheel back to straight quickly. Looking far ahead is something you should do, because it lets you adjust your grip and speed before you turn. Keeping two hands on the wheel is the rule whenever the car is moving. Neither of those is a mistake, which is why crossing the hands is the one to avoid.",
+  "fig": "l01-steering-hands",
+  "sec": 2
+ },
+ "l01-dd21b307": {
+  "more": "On a **gradual bend**, turn the wheel gradually and keep both hands where they are on the wheel {HB 6}. A gentle curve needs only a small, smooth turn, and after the bend you turn the wheel back to straight. Several turns of the wheel, hand over hand, belong to a sharp bend, and even then the hands must not cross. Steering one-handed is wrong too: a hand goes to the gear lever only for the moment of a gear change.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-28ad7347": {
+  "more": "Knowing how much to turn the wheel, and how fast, for each kind of road and bend comes only with **constant practice** {HB 6}. Turn the wheel to suit the curve of the road, and look far ahead so that you can adjust your grip and speed before the turn. A tighter grip is for cornering, braking and rough roads, and it does not tell you how much to steer. Always turning quickly is wrong because the speed of the turn must suit the bend.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-58ef6bcf": {
+  "more": "In reverse the car **responds less sharply** to the steering wheel than it does going forward {HB 6}. The slow response tempts you to turn too much, and that is the oversteer the handbook warns about. The direction does not change: wheel to the left, the car goes left, forward or backward {HB 7}. Thinking the wheel works the other way round in reverse is the common trap. The rear wheels never steer, because the steering wheel only works on the front wheels.",
+  "fig": "l01-steer-reverse",
+  "sec": 2
+ },
+ "l01-62846b38": {
+  "more": "Steering in reverse follows the **same rule as going forward**: turn the wheel towards the side you want the car to go {HB 7}. Wheel to the left, the car goes left, forward or backward. Turning to the right would send the car back towards the right. Many learners think reverse flips the steering, but it does not. What changes is the feel: the car answers more slowly, so you are tempted to oversteer. Memory hook: steer in the direction you wish to move.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-bf9159ed": {
+  "more": "In **neutral** the car is not in gear, so pressing the accelerator will not move it {HB 8}. No engine power reaches the wheels, and the engine only spins faster. The car will not creep forward, because nothing connects the engine to the wheels, and the accelerator will not make it roll backwards either. For the same reason there is no engine braking in neutral. To check for neutral, move the lever from side to side: it should move freely.",
+  "fig": "",
+  "sec": 3
+ },
+ "l01-f4ab9d0e": {
+  "more": "The handbook gives 1st gear the **lowest speed range, 10 to 20 km/h** {HB 8}. It is the gear for moving off from a stationary position, steep slopes and very slow speeds. 15 to 35 km/h is 2nd gear and 30 to 45 km/h is 3rd. The ranges overlap, so there is always a gear that fits your speed. Low speed goes with more power, which is why the slowest gear does the hardest jobs.",
+  "fig": "l01-gear-ranges",
+  "sec": 3
+ },
+ "l01-61adf438": {
+  "more": "3rd gear covers the **moderate range, 30 to 45 km/h**, and the handbook lists it for bends and low-gradient slopes {HB 8}. 2nd covers 15 to 35 km/h and is for low speeds, sharp corners and steep slopes, the harder work at lower speed. 4th starts at 40 km/h and is for cruising. Notice the overlap between the ranges: it means there is always a gear that fits your speed.",
+  "fig": "",
+  "sec": 3
+ },
+ "l01-3c96100b": {
+  "more": "The handbook lists 2nd gear for **low speeds, sharp corners and steep slopes**, with a range of 15 to 35 km/h {HB 8}. Cruising is not on that list: it is the job of 4th gear, at 40 km/h and upwards, or 5th above 70 km/h. Sharp corners and steep slopes are both genuine 2nd-gear jobs, so neither can be the exception. A lower gear gives more power and less speed, which suits corners and climbs, not steady high speed.",
+  "fig": "l01-gear-ranges",
+  "sec": 3
+ },
+ "l01-031c5649": {
+  "more": "5th gear, also called overdrive, is for cruising **above 70 km/h** {HB 8}. Not every car has it. The tempting 50 km/h comes from the handbook's chart, which has you change up into 5th at about 50 to 65 km/h {HB 29}, but the gear is used for cruising above 70. 90 km/h is simply too high. At 80 km/h you should be in 4th or 5th, which fits the same figures.",
+  "fig": "l01-gear-ranges",
+  "sec": 3
+ },
+ "l01-4601dc28": {
+  "more": "A lower gear gives **more power but less speed**. You can read it straight off the handbook's table: 1st gear has the lowest speed range, 10 to 20 km/h, yet it does the hardest jobs, moving off from rest and climbing steep slopes {HB 8}. Low gear means low speed and high torque, the turning force or pulling power at the wheels. The tempting wrong answer is \"more power and more speed\", but no gear gives both: the gears trade one for the other. The same idea comes back as \"which gear has the most pulling power?\" (1st) and \"which has more power, 2nd, 3rd or 4th?\" (2nd).",
+  "fig": "l01-gear-ranges",
+  "sec": 3
+ },
+ "l01-f89bd283": {
+  "more": "The **clutch pedal must be fully depressed** whenever you change gear {HB 8}. With the pedal fully down the clutch is disengaged, so the engine is disconnected from the gearbox while the gear changes. Half-way is the half-clutch position, where some power still passes to the gearbox. Fully released means the engine is still driving the gearbox. Only a fully depressed pedal cuts the power off completely.",
+  "fig": "l01-clutch",
+  "sec": 3
+ },
+ "l01-2ba51948": {
+  "more": "To check for neutral, hold the knob and **move the lever from side to side**. It should move freely {HB 9}. Only in neutral does the lever move freely sideways, so the check is done with the lever, without moving the car. Pressing the accelerator to see whether the car moves is dangerous if it turns out to be in gear. Letting the clutch up to see whether the car creeps is unsafe for the same reason.",
+  "fig": "",
+  "sec": 3
+ },
+ "l01-aed3d9b1": {
+  "more": "**Changing up** means going from 1st to 2nd, 2nd to 3rd and onwards, so that the car picks up speed smoothly from rest {HB 9}. Each gear has its own speed range, and you move up through them as the speed rises. Moving to the next lower gear as you slow down is the opposite, changing down, which you do to match a reduced speed. Pressing the accelerator harder without changing gear is simply accelerating.",
+  "fig": "",
+  "sec": 3
+ },
+ "l01-9b2e9c14": {
+  "more": "To shift, **cup your left palm** over the knob, with the palm facing the way you are about to push the lever {HB 8}. The palm then pushes the lever in the direction it has to go. The gear lever is worked with the left hand, so a right-hand grip is wrong from the start. Holding the lever low down near its base is wrong too, because the hand goes over the knob. Keep your eyes on the road while you change gear {HB 29}.",
+  "fig": "",
+  "sec": 3
+ },
+ "l01-b105042d": {
+  "more": "The **markings on the knob** show where each gear is and which way to move the lever to engage it {HB 8}. In other words, the knob carries the gear pattern. It does not show speeds: the speed range of each gear is in the handbook's gear list, not on the knob. Nor does it set an order for changing down. It shows positions and directions only, and the clutch pedal must still be fully depressed for every change.",
+  "fig": "",
+  "sec": 3
+ },
+ "l01-d1d667e6": {
+  "more": "The handbrake is also called the **parking brake** {HB 9}. Its job is to stop the car rolling forward or backward when it is parked, stationary, or halted at a traffic light junction. It may stop a moving car in an emergency, such as footbrake failure, which makes \"emergency brake\" tempting, but parking brake is the name the handbook gives. The engine brake is something else: the slowing effect you get when you lift off the accelerator with a gear engaged.",
+  "fig": "l01-brake-wheels",
+  "sec": 4
+ },
+ "l01-fdb9fb96": {
+  "more": "The handbrake works on the **two rear wheels only** {HB 9}. The front wheels are the ones that steer, which is the easy way to keep the two apart: steering at the front, handbrake at the rear. All four wheels describes the footbrake. That fact comes from your FTE notes rather than the handbook, but it is what the wrong option is pointing at. The handbrake is for holding a car that is stopped, stationary or parked.",
+  "fig": "",
+  "sec": 4
+ },
+ "l01-33ecb837": {
+  "more": "The handbrake is **not used to stop a moving car**, with one exception: an emergency, for example when the footbrake fails {HB 9}. In normal driving the footbrake does the slowing and stopping, and the handbrake goes on only after the car has stopped, to hold it. A wet road is no reason to brake with the handbrake, and slowing for a junction is the footbrake's job. Memory hook: the handbrake is a holder, not a stopper.",
+  "fig": "",
+  "sec": 4
+ },
+ "l01-f056ac5f": {
+  "more": "The handbook names three times to use the handbrake: when the car is parked, when it is stationary, and when it has **come to a halt at a traffic light junction** {HB 9}. In each case it stops the car rolling forward or backward. Holding the car on the clutch at the biting point slips the clutch, wears it out and does not hold the car safely. A light touch on the accelerator moves the car rather than holding it still.",
+  "fig": "",
+  "sec": 4
+ },
+ "l01-803c7b18": {
+  "more": "Applying the handbrake starts with **pressing the footbrake** {HB 10}. The footbrake holds the car while you press the button with your thumb, pull the lever up fully and let go of the button. Only then do you release the footbrake, so releasing it is the last step, not the first. Pushing the lever down is the release direction. The handbook uses the same first step for releasing the handbrake: footbrake first, either way.",
+  "fig": "",
+  "sec": 4
+ },
+ "l01-bce1165a": {
+  "more": "In the handbook's drill you press the footbrake, press the button to release the catch, **pull the lever up fully**, and only then release the button {HB 10}. Letting go of the button at that point lets the catch hold the lever in place. Letting go before you pull does not work, because the button is pressed first to free the catch. The footbrake is released last, after the button, so waiting for the footbrake gets the order wrong.",
+  "fig": "",
+  "sec": 4
+ },
+ "l01-89398f64": {
+  "more": "To release the handbrake, press the footbrake, pull the lever slightly upward, press the button, then lower the lever fully, **keeping the button pressed until the lever reaches OFF** {HB 10}. Letting go early can leave the brake partly on, because the catch could hold the lever half-way. Letting go as soon as the lever starts to move is that same mistake. The footbrake stays pressed while you lower the lever, so it does not set the moment either.",
+  "fig": "",
+  "sec": 4
+ },
+ "l01-7d862d34": {
+  "more": "Steering works on the **two front wheels only** {HB 5}, the handbrake holds the two rear wheels {HB 9}, and the footbrake works on all four. That last fact comes from your FTE notes, not the handbook. So the only control in the picture that works on the front wheels alone is the steering wheel. The handbrake is at the opposite end of the car, and the footbrake covers every wheel, so neither is limited to the front pair.",
+  "fig": "",
+  "sec": 4
+ },
+ "l01-fce4ec8c": {
+  "more": "The accelerator is the **most sensitive pedal** {HB 10}. A slight change of pressure makes a big change in engine revolutions, so accurate control of it gives a smooth start and a comfortable journey. That is why you work it with your heel resting on the floorboard, so that your foot can make tiny, steady movements. The brake needs firm pressure and the clutch is pressed fully, so neither is described as the most sensitive.",
+  "fig": "l01-controls",
+  "sec": 5
+ },
+ "l01-5e0af935": {
+  "more": "The accelerator controls the supply of **fuel-air mixture** to the engine {HB 10}. More mixture means more engine revolutions, which is how it regulates the speed of the car. Passing engine power to the gearbox is the clutch's job, not the accelerator's. Brake fluid belongs to the braking system and has nothing to do with this pedal. Keep the three pedals apart by their jobs: the accelerator regulates, the brake reduces, the clutch connects.",
+  "fig": "",
+  "sec": 5
+ },
+ "l01-873154a6": {
+  "more": "Work the accelerator with the **outer edge of the ball of your right foot**, the part nearer the toes, with your heel resting on the floorboard {HB 10}. The resting heel lets your foot make tiny, steady movements on a very sensitive pedal. The left foot is for the clutch, so a left-foot answer is wrong from the start. Pressing with the heel is wrong too: the ball of the foot does the pressing. Memory hook: heel down for the accelerator, heel up for the brake and clutch.",
+  "fig": "l01-feet",
+  "sec": 5
+ },
+ "l01-4ab5164c": {
+  "more": "**Release the accelerator for a moment** whenever you press the clutch to engage a gear {HB 10}. With the clutch down the engine is disconnected, so any pressure on the accelerator just makes it race with no load on it. Pressing harder makes that worse, and holding the pedal where it is still leaves the engine racing. This is the A and C of the gear change order ACG: accelerator released and clutch pressed at the same moment, then the new gear {HB 29}.",
+  "fig": "l04-acg",
+  "sec": 5
+ },
+ "l01-c18431e2": {
+  "more": "To gain speed gradually and smoothly, press the accelerator **steadily and progressively** {HB 10}. The pedal is so sensitive that a slight change of pressure makes a big change in engine revolutions, so smooth pressure gives a smooth gain in speed. Short, sharp jabs make the car surge, and pressing fully down then lifting off gives a jerk instead of a gradual increase. Keep the heel on the floorboard so that the foot can make small, steady movements.",
+  "fig": "",
+  "sec": 5
+ },
+ "l01-ee11f9fd": {
+  "more": "A slight change of pressure on the accelerator makes a **big change in engine revolutions** {HB 10}. That is exactly why the handbook calls it the most sensitive pedal, and why accurate control of it gives a smooth start and a comfortable journey. Almost no change is the opposite of the truth. A change in braking force is wrong because the accelerator has nothing to do with the brakes: it controls the supply of fuel-air mixture to the engine.",
+  "fig": "",
+  "sec": 5
+ },
+ "l01-9fc2670f": {
+  "more": "Accurate control of the accelerator gives a **smooth start and a comfortable journey** {HB 10}. The pedal is so sensitive that a slight change of pressure makes a big change in engine revolutions, so a clumsy foot makes the car jerk or surge. It does not let you skip the clutch: the clutch pedal must be fully depressed for every gear change {HB 8}. And it matters at every speed, from the moment you move off, not only above 70 km/h.",
+  "fig": "",
+  "sec": 5
+ },
+ "l01-4ad2706d": {
+  "more": "Press the brake **firmly at first, then reduce the pressure gradually** as you get close to where you want to stop {HB 10}. Braking early and firmly takes off most of the speed while you still have plenty of road, so you can ease off and roll gently to the exact spot. Light at first then harder and harder is the incorrect pattern: late braking ends in a jolt, or a car that does not stop in time. The handbrake plays no part in a normal stop.",
+  "fig": "l01-brake-curve",
+  "sec": 6
+ },
+ "l01-f42ed2f1": {
+  "more": "The incorrect driver **brakes late and then presses harder and harder** as the stopping point rushes up {HB 31-32}. The car stops with a jolt, or does not stop in time. Correct braking is the reverse: depress early, depress hard, then reduce the pressure gradually, so the pressure falls towards the stop instead of rising. Braking early is part of the correct method, and easing off near the stop is exactly what the correct graph shows.",
+  "fig": "",
+  "sec": 6
+ },
+ "l01-76ceb873": {
+  "more": "While braking, press with the ball of your right foot and keep your **heel off the floorboard** {HB 10}. A lifted heel lets your leg push, which the brake needs. A heel resting on the floor is the rule for the accelerator, the one pedal that needs only tiny movements, so it is the tempting mix-up. Resting the heel on the accelerator is wrong too: the foot moves fully across to the brake. Memory hook: heel down for one pedal only.",
+  "fig": "l01-feet",
+  "sec": 6
+ },
+ "l01-b7c86213": {
+  "more": "In intermittent (ON/OFF) braking you press and release the brake pedal **2 or 3 times** before the car comes to a complete stop {HB 11}. Each press flashes your brake lights, which warns the driver behind, and it stops the wheels locking. 5 or 6 times is more than the handbook asks for, and a single hard press is the opposite of ON/OFF braking. Remember the exception: never use the technique for an emergency stop.",
+  "fig": "l01-on-off",
+  "sec": 6
+ },
+ "l01-f23aa7b7": {
+  "more": "The handbook calls intermittent (ON/OFF) braking **the safest way of braking** {HB 11}. Pressing and releasing the pedal 2 or 3 times before the stop warns the drivers behind, stops the wheels locking and dries the brakes after a flood. A single hard press at the last moment is the incorrect, late-braking method. Footbrake and handbrake together is wrong too: on a moving car the handbrake is for an emergency only, such as a failed footbrake.",
+  "fig": "l01-on-off",
+  "sec": 6
+ },
+ "l01-bc3479a3": {
+  "more": "ON/OFF braking has three listed advantages: it warns the drivers behind, it stops the wheels locking, which can cause a skid, and it dries the brakes after a flood. A short emergency stop is not on that list. In fact the handbook says **not to use it in an emergency** {HB 11}. The warning to drivers behind and the locked-wheel point are both genuine advantages, so neither can be the one that is NOT.",
+  "fig": "",
+  "sec": 6
+ },
+ "l01-f4309eb8": {
+  "more": "Do **not use ON/OFF braking for an emergency stop** {HB 11}. In normal stops it is the safest way of braking. A vehicle following behind is exactly when it is most useful, because the flashing brake lights warn that driver. After a flood is another time it helps: pumping the pedal dries the brakes until the braking effect comes back. So the emergency stop is the only case where the handbook rules it out.",
+  "fig": "l01-on-off",
+  "sec": 6
+ },
+ "l01-fc8e762a": {
+  "more": "After a flood, **pump the brake pedal repeatedly** until the braking effect comes back {HB 11}. This is ON/OFF braking, and drying the brakes is one of its three listed advantages. The handbrake does not dry the brakes, and on a moving car it is only for an emergency such as a failed footbrake. Driving faster so that the wind dries the brakes is the dangerous choice: you would be speeding up with weak brakes.",
+  "fig": "l01-on-off",
+  "sec": 6
+ },
+ "l01-09a510ea": {
+  "more": "Braking is more effective **with the gear engaged**. With a gear in and the clutch pedal up, the engine brake works alongside the footbrake, and the handbook lists \"more effective braking together with the footbrake\" as one of the engine brake's advantages {HB 33}. Press the clutch, or go into neutral, and the engine brake stops working, so the footbrake is left to do everything. You missed this twice by choosing the clutch answer. That is why, in a normal stop, the clutch goes down only when the car is about to stop {HB 27}.",
+  "fig": "l04-clutch-link",
+  "sec": 6
+ },
+ "l01-8376fd23": {
+  "more": "With the clutch pedal down, the engine is **cut off from the wheels**, so the engine brake stops helping the footbrake {HB 33}. With a gear engaged and the clutch up, the engine brake adds \"more effective braking together with the footbrake\", which the handbook lists as an advantage. Press the clutch at the start of the stop and the footbrake has to do all the work alone. The clutch has no effect on the brake fluid, and the handbrake is not involved at all. In a normal stop, the clutch goes down only when the car is about to stop {HB 27}.",
+  "fig": "l04-clutch-link",
+  "sec": 6
+ },
+ "l01-6b48548a": {
+  "more": "Pedal **fully depressed means the clutch is disengaged**, and engine power is not transmitted to the gearbox {HB 11}. The words run opposite to your foot: foot pushing down, clutch disconnected. Engaged, with power passing, is what you get when the pedal is fully released. The engine is not switched off either: it keeps running and is only disconnected. If a question says the clutch is engaged, picture your left foot resting on the floor.",
+  "fig": "l01-clutch",
+  "sec": 7
+ },
+ "l01-19783ea2": {
+  "more": "The clutch is **engaged when the pedal is fully released** {HB 11}. With your foot off the pedal, engine power passes to the gearbox and the engine is driving the car. Fully depressed means the opposite, disengaged, with no power passing. Half-way is the half-clutch position, where the clutch is only partly engaged. The words run opposite to the foot, so picture your left foot resting on the floor whenever a question says the clutch is engaged.",
+  "fig": "l01-clutch",
+  "sec": 7
+ },
+ "l01-c085a41b": {
+  "more": "The handbook gives **three occasions** for pressing the clutch: engaging 1st or reverse to start from rest, changing gear while moving, and coming to a stop {HB 12}. Going round a bend at a steady speed is none of them. Pressing the clutch there disconnects the engine, so there is no drive and no engine brake. Changing gear and stopping are both on the handbook's list, so they are times when you should use it. Free-wheeling is covered in [[L:l03]].",
+  "fig": "",
+  "sec": 7
+ },
+ "l01-1e35739f": {
+  "more": "The clutch is pressed with the **ball of the left foot**, with your heel off the floorboard while you use it {HB 12}. A lifted heel lets your leg push from the knee. The heel of the left foot is wrong because it should not even touch the floor while the clutch is in use. The ball of the right foot is wrong because the right foot works the accelerator and the brake. Afterwards the left foot goes straight back to the floorboard.",
+  "fig": "l01-feet",
+  "sec": 7
+ },
+ "l01-40c710d6": {
+  "more": "Depress and release the clutch with a **knee movement** {HB 12}. Your heel is off the floorboard and the ball of the left foot does the pressing, so the leg moves from the knee. Keeping the heel on the floor is the accelerator technique, not the clutch one. A quick stamp with the whole leg is wrong because the handbook asks for a controlled knee movement. When you finish, put the foot back on the floorboard straight away.",
+  "fig": "l01-feet",
+  "sec": 7
+ },
+ "l01-dbc35c25": {
+  "more": "The handbook rule is general: put your left foot **back on the floorboard immediately** after using the clutch, whatever gear you have just selected {HB 12}. So after the change up to 5th it rests on the floor. Resting it lightly on the clutch pedal is the tempting wrong option, but a foot on the pedal can partly disengage the clutch. Hovering just above the pedal is the other trap: there is no need, because the next gear change is not due yet. You answered this correctly before but flagged it, so learn the reason as well as the answer.",
+  "fig": "",
+  "sec": 7
+ },
+ "l01-82f904fe": {
+  "more": "With the pedal fully down the clutch is disengaged, so **no engine power reaches the gearbox** {HB 11}. The engine keeps running but is cut off. Full power passes only when the pedal is fully released and the clutch is engaged. About half would need the pedal held half-way, the half-clutch position where the clutch is only partly engaged, and the picture shows the pedal right down. Pedal up, connected. Pedal down, disconnected.",
+  "fig": "",
+  "sec": 7
+ },
+ "l01-52ec883a": {
+  "more": "Engaging **1st or reverse to start from rest** is the first of the handbook's three occasions for the clutch {HB 12}, and the clutch pedal must be fully depressed whenever you change gear {HB 8}. So the clutch goes down before the lever moves. The handbrake stays on until you are ready to move, so releasing it now is too early. Pressing the accelerator hard only races the engine and does not help the gear engage.",
+  "fig": "",
+  "sec": 7
+ },
+ "l01-56b9258a": {
+  "more": "The steering wheel works on the **two front wheels only** {HB 5}, and the handbrake on the two rear wheels only {HB 9}: two wheels each, at opposite ends of the car. All four wheels belongs to the footbrake, a fact from your FTE notes rather than the handbook, so it fits neither control here. The rear wheels never steer, so any pairing that puts the steering at the back is wrong too, and the handbrake never works on the front.",
+  "fig": "l01-brake-wheels",
+  "sec": 4
+ },
+ "l01-3c3adb61": {
+  "more": "\"Transmitting or disconnecting engine power\" is the handbook's wording for the **clutch pedal** {HB 5}. Pedal up, the clutch is engaged and power passes on. Pedal down, it is disengaged and the power is cut off. The gear lever is a near miss: it selects the gear to regulate power and speed, but it does not connect or disconnect the engine. The accelerator regulates the speed. Memory hook: the clutch connects.",
+  "fig": "l01-clutch",
+  "sec": 1
+ },
+ "l01-0622b50e": {
+  "more": "The handbook gives 2nd gear a range of **15 to 35 km/h** {HB 8}, for low speeds, sharp corners and steep slopes. 1st covers 10 to 20 km/h, the lowest range, and 3rd covers 30 to 45 km/h, the moderate range. The ranges overlap, so there is always a gear that fits your speed, which is why the neighbouring figures look so close. 4th starts at 40 km/h and is for cruising.",
+  "fig": "l01-gear-ranges",
+  "sec": 3
+ },
+ "l01-3cccf87f": {
+  "more": "The handbook lists **steep slopes under both 1st and 2nd gear** {HB 8}. These are the low gears, and a lower gear gives more power but less speed, which is what a climb needs. 3rd is for bends and low-gradient slopes, the gentler climbs, and 4th is for cruising. 4th and 5th are cruising gears with the least power, the wrong tools for a steep hill.",
+  "fig": "l01-gear-ranges",
+  "sec": 3
+ },
+ "l01-e3baf5e8": {
+  "more": "The handbrake is not normally used to stop a moving car, but the handbook allows **one exception: an emergency**, and footbrake failure is its example {HB 9}. The clutch only disconnects the engine, so pressing it would just let the car roll on. The accelerator cannot slow the car at all. In every other case the footbrake does the stopping, and the handbrake only holds the car after it has stopped.",
+  "fig": "",
+  "sec": 4
+ },
+ "l01-b7ff83e8": {
+  "more": "You must **never cross your hands** when turning the wheel, even on a sharp bend that needs several turns {HB 6}. That makes it the false statement. The statements about a light grip and about keeping your body still are both straight from the handbook. A light grip is enough on a straight course because the steering is self-centring {HB 5}, and you should not move your body when you turn the wheel {HB 6}.",
+  "fig": "l01-steering-hands",
+  "sec": 2
+ },
+ "l01-12a4b89d": {
+  "more": "Only the **accelerator** is worked with the heel resting on the floorboard, using the outer edge of the ball of the right foot {HB 10}. It is the most sensitive pedal, so a resting heel lets the foot make tiny, steady movements. For the brake and the clutch the heel should not touch the floorboard: you press with the ball of the foot so that the leg can push. Memory hook: heel down for one pedal, heel up for two.",
+  "fig": "",
+  "sec": 5
+ },
+ "l01-ff71d1f2": {
+  "more": "In neutral the car is not in gear, so **no engine power reaches the wheels** {HB 8}. That is why pressing the accelerator in neutral will not move the car. Neutral is not a gear with the lowest speed range: that is 1st, at 10 to 20 km/h. And far from being stuck, the lever in neutral moves freely from side to side, which is exactly how the handbook tells you to check for neutral {HB 9}.",
+  "fig": "",
+  "sec": 3
+ },
+ "l01-8c0e3f57": {
+  "more": "For reverse, shift the lever to the **extreme right**, using more pressure than for 4th gear, and pull it down {HB 9}. The mirror-image answer, extreme left and forward, is wrong because left and forward is the move from neutral into 1st gear, and reverse is on the other side. To neutral, across to the right and forward is the change from 2nd to 3rd. The pattern on the knob shows where each gear is.",
+  "fig": "",
+  "sec": 3
+ },
+ "l01-84501831": {
+  "more": "Drying the brakes after a flood is one of the three listed advantages of ON/OFF braking: **pump the pedal repeatedly until the braking effect returns** {HB 11}. The other two are warning the drivers behind and stopping the wheels locking. Braking has no effect on engine temperature, so cooling the engine is not a reason. Pumping water out of the exhaust is not mentioned anywhere in the handbook.",
+  "fig": "l01-on-off",
+  "sec": 6
+ },
+ "l01-5dbef7b1": {
+  "more": "Keep the **gear engaged** while you brake. With the clutch up, the engine brake works together with the footbrake, and the handbook lists \"more effective braking together with the footbrake\" as an advantage of the engine brake {HB 33}. Press the clutch down first, or shift to neutral, and the engine brake is gone, so the footbrake has to do everything on its own. This is a point you lost marks on twice, by choosing the clutch answer. In a normal stop the clutch goes down only when the car is about to stop {HB 27}.",
+  "fig": "l04-clutch-link",
+  "sec": 6
+ },
+ "l01-41cd2929": {
+  "more": "In reverse the car responds **less sharply** to the steering wheel than it does going forward {HB 6}. That slow response is why learners tend to oversteer: they turn the wheel more than the car needs. More sensitive is the opposite of what the handbook says. Exactly the same is half right: the direction rule does not change, wheel to the left and the car goes left {HB 7}, but the response does.",
+  "fig": "l01-steer-reverse",
+  "sec": 2
+ },
+ "l01-98e9a24c": {
+  "more": "On uneven roads such as gravel paths, muddy tracks and road humps, **tighten your grip** on the wheel {HB 5}. Uneven surfaces try to pull the wheel off course. Cornering and braking are the handbook's other two cases for a firmer grip. Loosening it gives less control on a rough surface, the opposite of what you need. Taking a hand off to steady the gear lever is wrong too: a rough surface calls for a firm grip with both hands.",
+  "fig": "",
+  "sec": 2
+ },
+ "l01-f315b4f4": {
+  "more": "Your **right foot works both the accelerator and the brake pedal**, with the ball of the foot {HB 10}. On the accelerator the heel rests on the floorboard. For the brake the foot moves fully across and the heel lifts off the floor. The clutch belongs to the left foot, so any answer pairing it with the right foot is wrong. The accelerator alone is wrong because the right foot also does all the braking.",
+  "fig": "l01-feet",
+  "sec": 5
+ },
+ "l01-8c9ee26a": {
+  "more": "ON/OFF braking **stops the wheels from locking**, and locked wheels can skid {HB 11}. That is one of its three listed advantages, alongside warning the drivers behind and drying the brakes after a flood. Your notes add that if the car skids while braking, you release the brake and re-apply it intermittently. Warming the tyres is not the reason given. The handbrake plays no part in ON/OFF braking: it is all done with the brake pedal.",
+  "fig": "l01-on-off",
+  "sec": 6
+ }
+}

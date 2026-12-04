@@ -1,0 +1,422 @@
+{
+ "l03-b75a74e7": {
+  "more": "**Pedal fully down means the clutch is disengaged.** The engine is separated from the gearbox and wheels, so no engine power reaches them {HB 11}. Think of a bicycle chain lifted off: pedalling does nothing to the wheel. The biting point is the tempting wrong answer, but that is only about half-way up, where the clutch just starts to grip. Engaged is the other end of the pedal's travel, fully up.",
+  "fig": "l03-clutch-pedal",
+  "sec": 2
+ },
+ "l03-ed2d268f": {
+  "more": "**Pedal fully up means the clutch is engaged**, and engine power is sent to the gearbox {HB 11}. The chain is on: the engine and the wheels are joined. Holding the pedal down with the lever in neutral sends nothing at all, because a pressed clutch cuts the engine off whatever the gear lever position. Fully depressed is the disengaged position, the exact opposite of the answer.",
+  "fig": "l01-clutch",
+  "sec": 2
+ },
+ "l03-17a8e456": {
+  "more": "With the clutch pedal down, **the engine brake is no longer effective** {HB 33}. The engine can only hold the wheels back while it is joined to them. Press the clutch and the chain is off, so nothing holds the wheels back except the footbrake. Pressing the clutch does not slow the car at all. The answer you picked before, that it becomes effective, is the exact reverse. Working on the rear wheels only describes the handbrake, not the engine brake.",
+  "fig": "l04-clutch-link",
+  "sec": 2
+ },
+ "l03-1e35739f": {
+  "more": "You press the clutch with **the ball of your left foot** {HB 12}. In normal driving the left foot works the clutch, and the right foot works the accelerator and the brake, so the right foot is the wrong one here. The heel does not press at all: it stays off the floorboard while the ball of the foot does the work and the leg moves from the knee.",
+  "fig": "l03-clutch-foot",
+  "sec": 2
+ },
+ "l03-0a332ca5": {
+  "more": "While you work the clutch, **your heel should not touch the floorboard** {HB 12}. The whole lower leg moves from the knee, with the heel clear of the floor. The tempting answer, a heel resting on the floor as a pivot, is the rule for the accelerator, not the clutch. The two feet follow different rules: heel off for the clutch and the brake, heel resting for the accelerator ([[L:l01]]).",
+  "fig": "l03-clutch-foot",
+  "sec": 2
+ },
+ "l03-03485e79": {
+  "more": "Put your left foot **back on the floorboard immediately after use** {HB 12}. Do not leave it resting on the clutch pedal, even lightly. The same rule holds after the last gear change: once you have changed up to 5th, the left foot rests on the floorboard ([[L:l04]]). Moving it over the brake pedal is wrong too, because the brake is worked by the right foot.",
+  "fig": "l03-clutch-foot",
+  "sec": 2
+ },
+ "l03-e3262f42": {
+  "more": "You press the clutch on **three occasions** only: to engage 1st or reverse gear from rest, to change gear while moving, and to come to a stop {HB 12}. A bend is not one of them. Free-wheeling is especially dangerous when cornering at high speed, so the clutch stays up through a bend and the engine keeps control of the wheels. Changing gear and stopping are both on the list, which is why they are wrong here.",
+  "fig": "",
+  "sec": 2
+ },
+ "l03-13a80c65": {
+  "more": "The clutch is pressed and released with **a movement of the knee** {HB 12}, so the whole lower leg moves while the heel stays clear of the floorboard. Moving only the ankle with the heel on the floor is the tempting wrong answer, but that is how the accelerator is worked, not the clutch. A quick kick of the toes is wrong too: it gives no control over the release.",
+  "fig": "l03-clutch-foot",
+  "sec": 2
+ },
+ "l03-fa02cb0f": {
+  "more": "In the walk-round before every drive, the two tyre checks are that the **tyres are properly inflated and none is punctured** {HB 23}. The same walk-round looks for damage to the body, the registration plates and the light fittings. Warmth is not part of it: tyre temperature is not something the routine checks. Which way the wheels point matters when parking on a slope, not here.",
+  "fig": "",
+  "sec": 3
+ },
+ "l03-1f45bbfe": {
+  "more": "Besides the tyres, the walk-round looks for **damage to the body, including the registration plates and all the light fittings** {HB 23}. You do it before every drive, so a damaged plate or light is spotted before you set off. The cash card is dealt with once you are inside the car, not on the walk-round. Vehicles parked close behind are not part of checking your own car.",
+  "fig": "",
+  "sec": 3
+ },
+ "l03-221cf024": {
+  "more": "Wear **soft-soled shoes, never slippers**, so that you can feel the pedals {HB 23}. Soft soles let you feel how far each pedal has gone. Slippers are tempting because they are light and comfortable, but the handbook rules them out. Thick hard-soled boots are wrong too, because hard, thick soles make the pedals harder to feel. The same advice asks for clothes that leave your arms, hands and body free to move.",
+  "fig": "l03-attire",
+  "sec": 3
+ },
+ "l03-45de77f2": {
+  "more": "When traffic is heavy, **use the kerb-side door** {HB 23}. In Singapore you sit on the right, so the driver's door opens into the road, where it can hit a passing motorcyclist or cyclist, or be hit by a car. The kerb-side door opens over the pavement side, away from moving traffic. Opening the driver's door quickly does not remove that danger, and sounding the horn does not make an open door safe.",
+  "fig": "",
+  "sec": 3
+ },
+ "l03-44c4be64": {
+  "more": "When you get in, you must **watch for vehicles coming from behind** and not open the door too wide {HB 23}. Rider B is exactly such a vehicle, so you wait until B has passed. Opening the door fully so that B can see it is the tempting mistake: a wide-open door blocks B's path. Opening it quickly before B arrives is wrong too, because B may not be able to stop or swerve in time.",
+  "fig": "",
+  "sec": 3
+ },
+ "l03-bf5c3967": {
+  "more": "**Once you are inside, lock the doors** {HB 23}. It is one of the handbook's steps for getting into the car, followed by adjusting the seat, putting on the seat belt, setting the mirrors and making sure the handbrake is fully on. Leaving the doors unlocked so that you can get out quickly is not the advice. Neither is keeping the driver's door slightly open until the engine starts: the door should be closed and locked.",
+  "fig": "l03-door",
+  "sec": 3
+ },
+ "l03-ca4dcf03": {
+  "more": "Adjust the seat so that **you can reach all the controls without stretching** {HB 23}. That is the test the handbook gives. Seat comes first in S-B-M-H (Seat, Belt, Mirrors, Handbrake), because the mirrors are only right once you are sitting where you will drive. Arms fully straight on the wheel are the tempting wrong answer: they mean you are sitting too far back.",
+  "fig": "l02-seating",
+  "sec": 3
+ },
+ "l03-e862cbdf": {
+  "more": "Before you touch the ignition, make sure **the handbrake is fully on** {HB 23}. It holds the car still while you start up and select a gear. Releasing it early to be ready is the tempting mistake: in the moving-off drill the handbrake comes off much later, only once the clutch is biting and the blind spots are clear. Half-way up is not enough, because the handbook says fully on. Hook: S-B-M-H, handbrake last.",
+  "fig": "",
+  "sec": 3
+ },
+ "l03-97e53c8b": {
+  "more": "Put your cash card in **in advance, before you set off** {HB 23}. Fumbling with a card while you drive takes your attention off the road. The handbook was written for the old in-vehicle unit and LTA is moving to ERP 2.0, but in the test you keep the handbook's answer: sort the card out before the car moves. Waiting until you have parked is wrong too, because ERP charges are deducted during the journey.",
+  "fig": "",
+  "sec": 3
+ },
+ "l03-07a97057": {
+  "more": "**Beginners should practise in a driving circuit.** If there is none, use a quiet area where practising is not prohibited {HB 24}. Safety comes first while the basic techniques are new. A main road, even outside peak hours, is not a quiet practice area. A busy car park is the tempting choice for getting used to other vehicles, but it is neither quiet nor safe for a beginner.",
+  "fig": "",
+  "sec": 4
+ },
+ "l03-6f4e6616": {
+  "more": "Sitting in the driver's seat and looking around gives you **a feel of the car's dimensions**, its length and width, from where you will drive {HB 24}. Then you get out and look at the real length and width, and put the two pictures together. Letting the engine warm up has nothing to do with it, and locking the doors is a separate step done when you first get in.",
+  "fig": "",
+  "sec": 4
+ },
+ "l03-2b873e50": {
+  "more": "After the two looks, one from the driver's seat and one from outside, you find that **the width of road the car really needs is less than you thought** {HB 24}. From the seat the car feels wider than it is. Much wider is the tempting reversal. Exactly one lane is wrong too: the handbook makes no such claim, and lanes vary. On the move you judge the width from the lane markings and your own judgement.",
+  "fig": "",
+  "sec": 4
+ },
+ "l03-90714ba1": {
+  "more": "On the move, you judge the width of road you need from **the lane markings and your own sense of judgement** {HB 24}. Those are the two guides the handbook names. Following the tyre tracks of the car in front is wrong, because another car's path is not a measure of your own width. Looking down at the corners of the bonnet takes your eyes off the road ahead and the lane markings.",
+  "fig": "",
+  "sec": 4
+ },
+ "l03-b15c4612": {
+  "more": "A manual car must be in **neutral** before you start the engine, and an automatic must be in P {HB 25}. With the lever in neutral the car cannot lurch when the engine fires. 1st gear is the tempting answer, but it is engaged later in the drill, after the look and the signal, with the clutch down. Reverse is a holding gear for parking facing downhill, not the position for starting.",
+  "fig": "l03-moving-off-strip",
+  "sec": 5
+ },
+ "l03-d7931243": {
+  "more": "An automatic car is started with the selector at **P (Park)**. The handbook says it three times: in the moving-off drill (neutral for a manual, P for an automatic), in the automatic section (start at P, and only then move to D) and in the ignition section (handbrake applied, selector at P) {HB 13, 15, 25}. D, one of your earlier picks, leaves the car ready to drive off. 1 or L is still a driving position. Hook: manual, neutral; automatic, P.",
+  "fig": "l02-selector",
+  "sec": 5
+ },
+ "l03-377ca3c7": {
+  "more": "Once the engine fires you release the accelerator, and the engine runs at **idling speed** {HB 25}: the slow speed it turns at by itself with your foot off the pedal. Cruising is the tempting wrong word, but it describes the car travelling steadily, not the engine at rest. The biting point is a clutch position, not an engine speed.",
+  "fig": "",
+  "sec": 5
+ },
+ "l03-c200e736": {
+  "more": "In the moving-off drill you **look out for other road users in front and behind** before you signal {HB 25}, so that you know of any immediate hazard. The order is look, then signal, then clutch down and 1st gear. Bringing the clutch to the biting point comes after the signal, and the handbrake is released much later still, once the clutch is biting and the blind spots are clear.",
+  "fig": "l03-moving-off-strip",
+  "sec": 5
+ },
+ "l03-9557ab31": {
+  "more": "At the biting point **the engine revolutions drop slightly** {HB 25}. The engine suddenly has work to do: it starts to carry the weight of the car, and an engine given a load slows a little. So the sign is a drop, never a rise, and revolutions rising sharply is wrong. The pedal has not reached its limit either: it can still travel the rest of the way up from the biting point.",
+  "fig": "l03-clutch-pedal",
+  "sec": 5
+ },
+ "l03-7a93730d": {
+  "more": "The biting point is found **about half-way up** the pedal {HB 25}, where the clutch starts to grip and the engine revolutions drop slightly. Fully released is wrong, because then the clutch is completely engaged. Still fully depressed is wrong too: that is the disengaged position, with the engine cut off from the wheels. Holding the pedal at the biting point is called the half-clutch.",
+  "fig": "l03-clutch-pedal",
+  "sec": 5
+ },
+ "l03-18d34b6d": {
+  "more": "Holding the pedal at the biting point is the **half-clutch position** {HB 25}. The biting point is the place, about half-way up; half-clutch is holding it there. In the drill you hold it while you glance at the blind spots and release the handbrake. Free-wheeling is wrong: it means the car rolling with the engine cut off. Idling is wrong too: that is the engine running with no load at all.",
+  "fig": "l03-clutch-pedal",
+  "sec": 5
+ },
+ "l03-b67aff1d": {
+  "more": "Before the handbrake comes off you **glance over your shoulder at the blind spots** {HB 25}. The order is 1st gear, biting point, blind spots, and only then the handbrake, which is released once the clutch is biting and it is safe. Letting the clutch fully up with the handbrake still on would stall the engine. Changing to 2nd is wrong too, because you move off in 1st gear.",
+  "fig": "",
+  "sec": 5
+ },
+ "l03-1ef34280": {
+  "more": "Moving off needs **both feet working together**: the accelerator goes down slightly while the clutch comes up slowly {HB 25}. The accelerator alone is the tempting wrong answer, but without the clutch the engine is never joined to the wheels. The brake and the clutch is wrong as well, because the right foot is on the accelerator during the move-off, not on the brake.",
+  "fig": "",
+  "sec": 5
+ },
+ "l03-21d30980": {
+  "more": "Let the clutch **fully up only when the car has reached the speed of a walking man** {HB 25}. Until then the clutch is still slipping gently. Letting it up the moment the handbrake comes off is the tempting mistake: releasing it at once makes the car jerk or stall. Waiting until about 30 km/h is far too late, since 30 km/h is already 2nd gear territory.",
+  "fig": "l03-moving-off-strip",
+  "sec": 5
+ },
+ "l03-4e5ff0a8": {
+  "more": "Look ahead **a distance in metres of at least three times your speed in km/h** {HB 25}. At 50 km/h that is 3 × 50 = 150 metres. The wrong figures are the usual slips: 50 metres is only one times the speed, and 100 metres is two times. Multiply your speed by three and call it metres. This is how far ahead to look, not the gap to the car in front.",
+  "fig": "",
+  "sec": 5
+ },
+ "l03-6ed7934f": {
+  "more": "The look-ahead rule is that the distance in metres should be **at least three times your speed in km/h** {HB 25}. At 30 km/h you look at least 90 metres ahead. Equal to your speed is the tempting wrong answer, but it is only a third of what the handbook asks. Half your speed would be 15 metres at 30 km/h, far too short. The other distance numbers are in [[L:l10]].",
+  "fig": "l03-look-ahead",
+  "sec": 5
+ },
+ "l03-f6986e47": {
+  "more": "If the car drifts to one side, **adjust the steering slightly** to keep it straight {HB 26}. A small correction is all that is needed. Braking hard and starting again is the over-reaction: nothing has gone wrong that needs a stop. Taking a hand off the wheel to steady the gear lever is wrong too, because the lever needs no steadying and you need both hands on the wheel to make the correction.",
+  "fig": "",
+  "sec": 5
+ },
+ "l03-62937655": {
+  "more": "If an uneven surface stops you driving straight, **reduce your speed** {HB 26}. That is the handbook's answer. Gripping the wheel and accelerating over it is the tempting wrong choice: more speed makes the car harder to hold straight. Pressing the clutch and letting the car roll is wrong too, because rolling with the clutch down cuts the engine off from the wheels and gives you less control, not more.",
+  "fig": "",
+  "sec": 5
+ },
+ "l03-6b3b3b49": {
+  "more": "**Violent vibration** comes from too little accelerator and/or a clutch over-released past the half-clutch position {HB 27}. The engine is being asked to pull the car without enough fuel. Too much accelerator is the tempting wrong cause, but it makes the car surge, not shudder. With the lever in neutral the engine would run smoothly and the car would not move. Hook: little = shake or stall, much = jump.",
+  "fig": "l03-moving-off-problems",
+  "sec": 6
+ },
+ "l03-e26fa398": {
+  "more": "A car that **jumps, jerks or surges forward** has had too much accelerator and/or a clutch released suddenly {HB 27}. Plenty of power arriving all at once throws the car forward. Too little accelerator with an over-released clutch is the tempting answer, but that combination makes the engine vibrate violently. Holding the biting point gives a smooth start, not a jump. Hook: little = shake or stall, much = jump.",
+  "fig": "l03-moving-off-problems",
+  "sec": 6
+ },
+ "l03-3c111959": {
+  "more": "An engine that **stops suddenly** as you move off has had too little accelerator and/or a clutch released too suddenly {HB 27}. The full load of the car lands on an engine with no power to carry it, so it stalls. More accelerator with a slow release would not stop the engine. The order of handbrake and signal has nothing to do with stalling. Hook: little = shake or stall, much = jump.",
+  "fig": "l03-moving-off-problems",
+  "sec": 6
+ },
+ "l03-e91d7858": {
+  "more": "Pressing hard and letting the clutch up all at once is **too much accelerator with a sudden clutch release**, the cause of a car that jumps, jerks or surges forward {HB 27}. Plenty of power arrives at the wheels at once. Violent vibration is the tempting wrong answer, but it comes from too little accelerator. A smooth start needs a slow clutch and only a slight press on the accelerator. Hook: much = jump.",
+  "fig": "",
+  "sec": 6
+ },
+ "l03-85524ebc": {
+  "more": "Of the three moving-off problems, only the car surging forward comes from **too much accelerator** {HB 27}. The engine vibrating violently and the engine stopping suddenly both list too little accelerator as a cause, which is why they are wrong here. Hook: little = shake or stall, much = jump. If a stem says surges, look for excessive accelerator; if it says vibrates or stops, look for insufficient accelerator.",
+  "fig": "l03-moving-off-problems",
+  "sec": 6
+ },
+ "l03-b3471537": {
+  "more": "**Releasing the clutch too suddenly** can stall the engine as you move off {HB 27}, because the engine is hit with the whole load of the car at once. Too little accelerator is the other cause listed with it. A slow release is the tempting wrong answer, but slow is the correct technique. Checking the blind spot before releasing the handbrake is the correct order and has no effect on the engine.",
+  "fig": "l03-moving-off-problems",
+  "sec": 6
+ },
+ "l03-4bcd5bbd": {
+  "more": "Before you stop, think about **your speed and the distance ahead** {HB 27}. Together they decide how early you must begin braking, so that you can brake early and stop where you intend. The gear and the fuel level are wrong: fuel has nothing to do with stopping. The time of day and the speed limit are wrong too, because neither tells you how much room you need.",
+  "fig": "",
+  "sec": 7
+ },
+ "l03-946de866": {
+  "more": "**Brake early, and get ready to stop slightly before the place you are aiming for** {HB 27}. Aim a little short, then practise until you can stop exactly where you want. Slightly beyond is the tempting wrong answer, but overshooting is the very error that early braking prevents. Waiting until you are level with the stopping position is wrong too: by then it is too late to stop there.",
+  "fig": "",
+  "sec": 7
+ },
+ "l03-760c5eec": {
+  "more": "In the stopping drill you check **the left blind spot** {HB 27}, because you are pulling over to the left edge of the road. A cyclist or motorcyclist riding up your left side is exactly where your car is about to go. The right blind spot is not the one at risk when the car moves left. Relying on the mirror is wrong: it shows what is behind, not the blind spots beside you.",
+  "fig": "l03-stop-strip",
+  "sec": 7
+ },
+ "l03-630aaa24": {
+  "more": "The stopping drill runs: look in front, check the rear-view mirror, **signal your intention**, then check the left blind spot {HB 27}. So the signal comes straight after the mirror. Pressing the clutch is the tempting wrong answer, but the clutch is almost the last thing you touch, only when the car is about to stop. The handbrake goes on after the car has stopped.",
+  "fig": "l03-stop-strip",
+  "sec": 7
+ },
+ "l03-c264ff33": {
+  "more": "In a normal stop it is **brake first, clutch last (BC)** {HB 27}. The brake does the slowing. The clutch goes fully down only when the car is about to stop, to keep the engine from stalling. Pressing the clutch first means free-wheeling, because with the clutch down the engine brake is no longer effective. Pressing both pedals fully at the same moment cuts the engine off too early as well. The same order holds in an emergency stop {HB 71}.",
+  "fig": "l03-stop-strip",
+  "sec": 7
+ },
+ "l03-3741ab15": {
+  "more": "After releasing the accelerator and moving to the left edge, you **press the brake pedal gently** {HB 27}. The brake comes before the clutch. Pressing the clutch now is the tempting mistake: it waits until the car is about to stop. The handbrake is for after the car has stopped. Other pages describe the same stop as firm pressure at first, then eased off, but a question quoting the drill wants gently.",
+  "fig": "l03-stop-strip",
+  "sec": 7
+ },
+ "l03-53b890ab": {
+  "more": "Once the car has stopped, keep both pedals down, then **pull up the handbrake and shift to neutral** {HB 27}. Only then can your feet come off the pedals. Releasing the clutch first is the tempting mistake: with the car still in gear, it would stall the engine. Releasing the brake and holding the car on the clutch is wrong too, because nothing would be holding the car.",
+  "fig": "l03-stop-strip",
+  "sec": 7
+ },
+ "l03-ee6d9e1b": {
+  "more": "The engine stalls if the clutch is pressed **too late** {HB 27}. A stall happens when the wheels have almost stopped but are still joined to the engine, so they drag the engine to a stop as well. That only happens if the clutch is still up at the end. Too early, your earlier pick, gives free-wheeling, not a stall, and pressing before the brake pedal is also too early. Hook: E-F, L-S. Early = free-wheel, late = stall.",
+  "fig": "l03-stop-timeline",
+  "sec": 8
+ },
+ "l03-e1fc4e62": {
+  "more": "Pressing the clutch too soon when stopping makes the car **free-wheel** {HB 27}. The engine is cut off while the car is still rolling, so there is no engine braking and the footbrake has to do everything. A stall, the tempting answer, comes from the opposite mistake, pressing too late. Locked brakes are wrong too: the clutch has no effect on how hard the brakes grip. Hook: E-F, L-S. Early = free-wheel, late = stall.",
+  "fig": "l03-stop-timeline",
+  "sec": 8
+ },
+ "l03-29c89e78": {
+  "more": "To avoid free-wheeling, **do not depress the clutch pedal too soon** {HB 27}. Keep it up until the car is about to stop, just before the engine begins to vibrate. This is the mirror image of the stall question, and the two are easy to swap: early = free-wheel, late = stall. Pressing the brake before the clutch is the correct order, not a mistake, and releasing the accelerator before braking is part of the correct drill.",
+  "fig": "l03-stop-timeline",
+  "sec": 8
+ },
+ "l03-72e70754": {
+  "more": "Free-wheeling is wrong because **there is no engine braking** {HB 33}. With the clutch down the engine is cut off from the wheels, so nothing but the footbrake slows the car, and the car runs on more freely than you expect. Skidding, picked twice before, is not the marked reason, although being unlikely to skid is one of the engine brake's listed advantages ([[L:l04]]). Overheating is wrong too: the engine is doing no work at all while free-wheeling.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l03-04901f46": {
+  "more": "The handbook singles out two situations: free-wheeling is **especially dangerous when stopping from a high speed and when cornering at high speed** {HB 27}. Those are the moments you want the most control, and with the clutch down the engine brake is gone. That is also why the clutch stays up through a bend. Moving off from rest is wrong, because the car is not rolling freely, and a car waiting at a red light is not moving at all.",
+  "fig": "l03-stop-timeline",
+  "sec": 8
+ },
+ "l03-25b17329": {
+  "more": "The right moment is **just before the engine begins to vibrate** {HB 27}, point B in the picture. It is late enough to keep the engine brake for most of the stop and early enough to avoid a stall. Experience teaches you where it is. Pressing as you first touch the brake pedal is the tempting wrong answer: that is far too early and means free-wheeling for most of the stop. Waiting until the engine has stopped turning means it has already stalled.",
+  "fig": "",
+  "sec": 8
+ },
+ "l03-1ba715d5": {
+  "more": "Point A is **too early**, so the car free-wheels for the rest of the stop {HB 27}. With the clutch down the engine brake is no longer effective, only the footbrake slows the car, and free-wheeling is especially dangerous when stopping from a high speed. A stall, the tempting answer, comes from pressing too late, at point C. The safest moment is point B, just before the engine begins to vibrate. Hook: early = free-wheel.",
+  "fig": "",
+  "sec": 8
+ },
+ "l03-b281a9de": {
+  "more": "Point C is **too late**, so the engine stalls {HB 27}. The wheels have almost stopped but are still joined to the engine, and they drag it to a stop as well. Free-wheeling is the tempting answer, but it comes from pressing too early, at point A. The engine brake cannot bring the car smoothly to rest either: in gear, the engine cannot keep turning at almost zero speed. Hook: late = stall.",
+  "fig": "",
+  "sec": 8
+ },
+ "l03-c958ab8b": {
+  "more": "By pressing much earlier he has swapped one fault for the other: **the car is now free-wheeling** as it slows {HB 27}. The handbook warns about exactly this. Because a late clutch stalls the engine, learners tend to press too early, and an early clutch means free-wheeling with no engine brake. The cure is the moment just before the engine begins to vibrate. Vibration is the sign of pressing too late, not too early, and the clutch does not affect the handbrake.",
+  "fig": "l03-stop-timeline",
+  "sec": 8
+ },
+ "l03-4c31b676": {
+  "more": "With **neutral engaged while driving, the vehicle is very difficult to control**. In neutral the car is not in gear and engine power does not reach the wheels {HB 8}, so you have neither drive nor engine braking. Slipping into neutral on the move cuts the engine off just as pressing the clutch does: it is free-wheeling too. Easier steering is the tempting wrong answer, but losing the engine's hold on the wheels does not help steering. There is no engine brake in neutral.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l03-3d84df3b": {
+  "more": "Free-wheeling, or coasting, means the car is rolling along with **the engine disconnected from the wheels**, because the clutch is down or the gear is in neutral. The wheels turn without engine power and there is no engine braking. The tempting wrong answer, accelerator released with a gear engaged and the clutch up, describes engine braking, the exact opposite. A partly applied handbrake is a different mistake altogether.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l03-b987d34c": {
+  "more": "The on-and-off clutch is for **a narrow, winding path** {HB 74}. There you want the car to creep, so you change down to 2nd or 1st and feed the engine's power in little bursts: clutch on, clutch off. A slope, picked twice before, needs the opposite. Downhill you want the engine to hold the car back, and every time the clutch goes off the engine brake disappears and the car runs away. At cruising speed the clutch stays fully up. More in [[L:l09]] and [[L:l08]].",
+  "fig": "",
+  "sec": 9
+ },
+ "l03-1e71cdd9": {
+  "more": "Downhill you need **the engine brake all the time**, and it needs the clutch up {HB 33}. Every time the clutch is pressed in the on-and-off technique, the engine brake stops working and the car runs on. That is why the technique belongs to narrow courses and reversing, where you want to creep, not to slopes. Pressing the clutch cannot make the engine brake too strong, because it removes it. On a moving car the handbrake is for an emergency only, such as a failed footbrake.",
+  "fig": "l04-clutch-link",
+  "sec": 9
+ },
+ "l03-eb8e59b6": {
+  "more": "In a narrow course you keep **the speed very low** by changing down to 2nd or 1st and connecting and disconnecting the clutch {HB 74}. Power reaches the wheels only in short bursts, so the car creeps slowly enough to place the wheels accurately. Saving fuel is not the reason. Warming the clutch is wrong as well: a slipping clutch heats up and its lining wears quickly, so heat is something to avoid.",
+  "fig": "",
+  "sec": 9
+ },
+ "l03-fd1f7678": {
+  "more": "The handbook also uses this technique for **reversing**, which must always be done very slowly {HB 63}. You release and press the clutch repeatedly, with the accelerator slightly pressed, so that engine power is not sent to the wheels continuously. Overtaking is wrong: it needs steady power with the clutch fully up. In an emergency stop the brake comes first and the clutch only near the end.",
+  "fig": "",
+  "sec": 9
+ },
+ "l03-0f02c0cd": {
+  "more": "The correct pairing is **narrow winding course: on-and-off clutch in a low gear** {HB 74}. It keeps the speed low enough to creep. Using the same technique down a steep slope is the tempting mistake: downhill the clutch stays fully up in a low gear, so that the engine brake keeps working {HB 33}. Clutch first at a red light is wrong as well, because the brake goes down first and the clutch only at the last moment.",
+  "fig": "",
+  "sec": 9
+ },
+ "l03-4b921ba8": {
+  "more": "The first step in getting out is to **switch off the engine and take out the ignition key** {HB 28}. Everything else follows: unfasten the seat belt, unlock the door and hold it slightly ajar, open it slowly, get out, close it firmly and lock all the doors. Unfastening the seat belt is the tempting answer, but it is the second step. Opening the door comes after both.",
+  "fig": "",
+  "sec": 10
+ },
+ "l03-d5cee831": {
+  "more": "The door is opened in two stages: first **held slightly ajar to see whether it is safe**, then opened slowly the rest of the way {HB 28}. The small gap lets you check for traffic from behind. Pushing it wide open so that others can see it is the tempting wrong answer, but a wide-open door is a hazard to passing riders. Sounding the horn is not part of getting out of the car.",
+  "fig": "",
+  "sec": 10
+ },
+ "l03-c99c139c": {
+  "more": "Once you have checked through the gap, **open the door slowly** and get out {HB 28}. A door swung out fast gives other road users no time to react. Opening it as fast as possible, to spend less time with it open, gets this backwards. Opening it only half-way and squeezing out misses the point: the handbook's instruction is about speed, not about how far the door opens.",
+  "fig": "",
+  "sec": 10
+ },
+ "l03-4ee70392": {
+  "more": "The last two steps before you leave are to **close the door firmly and lock all the doors** {HB 28}. Locking only the driver's door is not enough: all of them are to be locked. Leaving the key in the ignition is wrong too, because switching off the engine and withdrawing the key is the very first step of getting out of the car.",
+  "fig": "",
+  "sec": 10
+ },
+ "l03-b745c765": {
+  "more": "The clutch pedal is for **transmitting or disconnecting engine power** {HB 5}: it joins the engine to the wheels or separates them. Regulating the speed of the vehicle is the tempting wrong answer, but that is the job of the accelerator. Keeping the vehicle stationary is the handbrake's job. Pressing the clutch does not slow the car at all; it only cuts the link.",
+  "fig": "l01-controls",
+  "sec": 2
+ },
+ "l03-abad1f6e": {
+  "more": "**The engine brake is not effective while the clutch is depressed** {HB 33}, whatever gear is selected. The engine can only hold the wheels back while it is joined to them, and pressing the clutch cuts that link. A selected gear does nothing once the clutch has cut the engine off, so being in 3rd changes nothing. Pressing the clutch removes engine braking altogether; it never makes it stronger.",
+  "fig": "l04-clutch-link",
+  "sec": 2
+ },
+ "l03-d883cfe3": {
+  "more": "Pressing the clutch early is **not safer**: it causes free-wheeling, which is especially dangerous when stopping from a high speed or cornering at high speed {HB 27}. Learners press early because a late clutch stalls the engine, but that swaps one fault for another. Too late makes the engine stall, and the clutch goes down just before the engine begins to vibrate: both of those are true and come straight from the handbook. Hook: E-F, L-S.",
+  "fig": "l03-stop-timeline",
+  "sec": 8
+ },
+ "l03-73202839": {
+  "more": "A car rolling with the clutch held down has lost **its engine braking** {HB 33}. That is exactly what makes free-wheeling wrong. The footbrake is the tempting wrong answer, but it still works; it is simply doing all the work alone. The steering still works too, although the car is harder to control without the engine's hold on the wheels.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l03-931ceb6c": {
+  "more": "An engine that stalls as the car comes to rest means **the clutch went down too late** {HB 27}. The slowing wheels were still joined to the engine and dragged it to a stop. Too early is the tempting opposite: it gives free-wheeling, and the engine keeps running. Braking gently does not stall an engine. Hook: E-F, L-S, said as Every Foot Learns Slowly. Early = free-wheel, late = stall.",
+  "fig": "l03-stop-timeline",
+  "sec": 8
+ },
+ "l03-3189ad09": {
+  "more": "The connecting-and-disconnecting clutch is for **keeping a low speed through a narrow course**, combined with 2nd or 1st gear {HB 74}. It lets the car creep. Controlling your speed down a long hill is the tempting wrong answer: there you rely on the engine brake, which needs the clutch up, and every press of the clutch would switch it off {HB 33}. Building up speed after a junction needs the clutch fully engaged.",
+  "fig": "",
+  "sec": 9
+ },
+ "l03-4240e3de": {
+  "more": "The handbook's order is **biting point, then blind spots, then handbrake** {HB 25}. The blind spot check comes once the clutch is biting, so that you can move off at once, and the handbrake comes off last. Learners want to release the handbrake early to be ready, but if it comes off before the clutch is biting, nothing is holding the car. Checking the blind spots before the clutch is biting is too early as well.",
+  "fig": "l03-moving-off-strip",
+  "sec": 5
+ },
+ "l03-ea93376d": {
+  "more": "Look ahead at least **three times your speed in km/h, in metres** {HB 25}. At 60 km/h that is 3 × 60 = 180 metres. The wrong figures are the usual slips: 60 metres is only one times the speed, and 120 metres is two times. Multiply your speed by three and call it metres. At 30 km/h the same rule gives 90 metres.",
+  "fig": "l03-look-ahead",
+  "sec": 5
+ },
+ "l03-ea553d3c": {
+  "more": "The look-ahead distance in metres is **at least three times your speed in km/h** {HB 25}, so work backwards: 90 divided by 3 is 30 km/h. The lesson's own example is the same pair, 30 km/h and 90 metres. Reading 90 metres as 90 km/h forgets the three: at 90 km/h the minimum would be 270 metres. At 45 km/h it would be 135 metres.",
+  "fig": "l03-look-ahead",
+  "sec": 5
+ },
+ "l03-6d8c4b90": {
+  "more": "Too little accelerator and/or a clutch over-released past the half-clutch position makes **the engine vibrate violently** {HB 27}. It is the first row of the problems table. A surge forward is the tempting wrong answer, but it needs too much accelerator. A sudden release does not cause vibration either: it gives a jerk or a stall. The handbrake has nothing to do with the pedals. Hook: little = shake or stall.",
+  "fig": "l03-moving-off-problems",
+  "sec": 6
+ },
+ "l03-23b5c6ae": {
+  "more": "The handbook says **do not open the door too wide** {HB 23}, so opening it as wide as it will go is the odd one out. A wide-open door blocks the path of a rider coming from behind. Paying attention to vehicles approaching from behind, and using the kerb-side door when traffic is heavy, are both part of the advice: the kerb-side door opens away from moving traffic.",
+  "fig": "l03-door",
+  "sec": 3
+ },
+ "l03-1cdb7a07": {
+  "more": "Once stopped, keep both pedals down, pull up the handbrake and **shift to neutral** {HB 27}. The drill ends in neutral, not in gear. Holding 1st gear with the clutch down is the tempting answer, but you keep the clutch down only until the handbrake is up and the lever is in neutral. Left in the gear you were driving in, the engine would stall when the clutch is released.",
+  "fig": "l03-stop-strip",
+  "sec": 7
+ },
+ "l03-d14706a6": {
+  "more": "After switching off the engine and taking out the key, you **unfasten your seat belt** {HB 28}. Then you unlock the door, hold it slightly ajar to check, open it slowly, get out, close it firmly and lock all the doors. Locking all the doors is the last step, done from outside. Opening the door fully is wrong: it is first held slightly ajar, and only after the belt is off.",
+  "fig": "",
+  "sec": 10
+ },
+ "l03-4cb5b62f": {
+  "more": "With the pedal fully released, **the clutch is engaged and the engine is connected to the gearbox** {HB 11}. Pedal up = chain on. With the pedal fully down the engine is cut off, so there is no engine brake at all, let alone the best one. Pressing the pedal all the way through a bend is false too: free-wheeling is especially dangerous when cornering at high speed, so the clutch stays up through a bend.",
+  "fig": "l03-clutch-pedal",
+  "sec": 2
+ },
+ "l03-7a83646f": {
+  "more": "The engine brake works only with **the pedal fully up and the clutch engaged**. The plates are locked together, so the slowing engine can hold the wheels back when you lift off the accelerator. Fully down is the tempting wrong answer, but there the plates are apart: no power to the wheels and no engine brake {HB 33}. It does not work the same in every position, because only an engaged clutch joins the engine to the wheels.",
+  "fig": "",
+  "sec": 2
+ },
+ "l03-d1baa270": {
+  "more": "You select a gear with **the pedal fully down**, so that the plates are apart and the gears can be changed cleanly. Engaging 1st or reverse from rest and changing gear are two of the three occasions for pressing the clutch {HB 12}. The biting point is the tempting wrong answer, but that half-way position is for moving off. With the pedal fully up the clutch is engaged and the gears cannot be changed cleanly.",
+  "fig": "",
+  "sec": 2
+ }
+}

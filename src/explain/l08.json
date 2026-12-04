@@ -1,0 +1,157 @@
+{
+ "l08-3be1c73c": {
+  "more": "Moving off uphill means coordinating **the handbrake, the clutch and the accelerator** {HB 60}. The handbrake holds the car while the clutch comes up to the biting point and the accelerator supplies power. Only then does the handbrake come off. The footbrake is not part of the move-off, because your right foot is on the accelerator. Leave out the clutch or the handbrake and the car stalls or rolls back. Memory hook: HCA.",
+  "fig": "",
+  "sec": 2
+ },
+ "l08-a9c02a23": {
+  "more": "If the engine stalls on the way up, **step on the brake pedal at once** so the car cannot roll back {HB 61}. Then pull the handbrake up, put the gear lever in neutral, and restart with a little accelerator. Pulling up the handbrake and restarting are real steps, but they come after the footbrake, which is why they tempt. Letting the car roll back to a flat spot is exactly what you must prevent.",
+  "fig": "",
+  "sec": 2
+ },
+ "l08-71f9e1cc": {
+  "more": "**Footbrake first, then handbrake.** Pull the handbrake up before you take your foot off the brake pedal {HB 60}. The slope is always pulling on the car, so something must hold it at every moment. Release the pedal first and, for a moment, nothing holds the car at all. The handbrake is needed whenever you are stopped on a slope, not only when you are about to switch off the engine.",
+  "fig": "",
+  "sec": 2
+ },
+ "l08-be194262": {
+  "more": "Do not sit at the half-clutch position for long, because **the slipping clutch heats up and its lining wears out quickly** {HB 60}. Half-clutch means holding the pedal at the biting point, where the clutch is slipping. Use the handbrake to hold the car, not the clutch. The engine brake and the handbrake cable have nothing to do with it: the damage is to the clutch itself.",
+  "fig": "",
+  "sec": 2
+ },
+ "l08-d03583cb": {
+  "more": "In the drill, **the handbrake comes off only after the clutch reaches the biting point and you have checked the mirrors** {HB 61}. The clutch must be holding the car before the handbrake lets go. Releasing it before 1st gear is engaged leaves no gear and no handbrake, so the car rolls back. Waiting until the car has moved a few metres does not work, because the car cannot move off properly with the handbrake on. Memory hook: HCA.",
+  "fig": "",
+  "sec": 2
+ },
+ "l08-c0cf94ad": {
+  "more": "On a steep hill, **select 2nd or 1st gear before you start climbing** {HB 82}. Changing gear halfway up is difficult, and while the clutch is down the car loses drive and may roll back. Waiting until the engine struggles halfway up risks losing all your momentum, and a low gear chosen at the top is no help, because the low gear is needed for the climb itself.",
+  "fig": "",
+  "sec": 3
+ },
+ "l08-d3ef75e3": {
+  "more": "The false statement is **drive very near the vehicle in front**. On a hill you keep further back, because the vehicle ahead may roll back or stall {HB 82}. You chose \"keep left as you reach the top\" before, but that one is true: near the top you cannot see what is coming from the other side, so you keep to the left and go carefully {HB 83}. Selecting a low gear before the climb is true as well, because changing gear on the slope is hard.",
+  "fig": "l08-crest",
+  "sec": 3
+ },
+ "l08-43e661ce": {
+  "more": "Near the top of a hill **you cannot see what is coming from the other side, so keep to the left and go carefully** {HB 83}. Moving to the centre for a better view puts you exactly where an oncoming vehicle will appear over the crest. Accelerating to clear the top quickly is the opposite of careful: speed is the last thing you want where you cannot see.",
+  "fig": "",
+  "sec": 3
+ },
+ "l08-300f54ea": {
+  "more": "If the car is losing speed on the way up, **change quickly to a lower gear and accelerate** {HB 82}. A lower gear gives more pulling power. A higher gear has less, so the engine labours or stalls. Pressing the clutch and coasting is worse still: with the clutch down there is no drive at all, and the car slows further. Better still, build up speed on the flat before the hill so the car carries up.",
+  "fig": "l08-uphill",
+  "sec": 3
+ },
+ "l08-11a2724a": {
+  "more": "Over a long descent the engine brake is far better than the footbrake, because **the brake linings will not overheat and fade** {HB 83}. Brakes turn speed into heat. On a long hill the footbrake never gets a rest, the linings overheat, and hot linings stop gripping: that is brake fade. The engine brake makes no heat in the brakes, so the footbrake stays cool for when you really need it. You chose \"the engine is more durable than the brake linings\" before. The reason is heat in the brakes, not which part lasts longer.",
+  "fig": "",
+  "sec": 4
+ },
+ "l08-68ecfcbf": {
+  "more": "Braking downhill is helped by **the front and rear brakes together with the engine brake**. The footbrake works on all four wheels, front and rear, and staying in a low gear adds the engine brake on top. Your notes shorten this to FRE: Front, Rear, Engine. The handbrake is for a car that is standing still, and pressing the clutch removes engine braking altogether {HB 33}. Rear brakes alone would leave out both the front wheels and the engine.",
+  "fig": "l04-clutch-link",
+  "sec": 4
+ },
+ "l08-ff2c870c": {
+  "more": "**The lower the gear, the stronger the engine brake** {HB 33}, so 3rd gear holds the car less than 2nd. That is why the handbook pairs gears with slopes: 3rd or 2nd on a gentle hill, 2nd or 1st on a steep one, and 1st with the footbrake on a short, steep slope. Thinking the higher gear brakes harder gets it the wrong way round, and the effect is not the same in every gear: it changes with each one.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 4
+ },
+ "l08-ad0510cf": {
+  "more": "On a **short, steep slope use 1st gear together with the footbrake** {HB 33}. Short and steep needs the strongest engine brake, and 1st gear gives the strongest, with the footbrake on top. 3rd gear is for a gradual slope and holds the car far less. Neutral is the dangerous choice: with no gear engaged there is no engine brake at all, and the footbrake would have to do everything.",
+  "fig": "",
+  "sec": 4
+ },
+ "l08-10aa7dc1": {
+  "more": "**The vehicle going up has the right of way**, so the one coming down gives way {HB 83}. It is harder for the climbing vehicle to stop and restart on the slope, while controlling a car downhill is easier, as your notes put it. Size does not decide it: direction does. So expecting the uphill vehicle to give way, or letting the smaller one decide, gets the rule wrong.",
+  "fig": "",
+  "sec": 4
+ },
+ "l08-1cfd2b90": {
+  "more": "**The engine brake stops working the moment you press the clutch** {HB 33}. With the pedal down, the engine is disconnected from the wheels, so it cannot hold them back, whatever gear the lever is in. That is why the lever being in 2nd does not help once the clutch is pressed. Coasting like this is free-wheeling: the car picks up speed and the footbrake has to do everything. Never coast downhill.",
+  "fig": "l04-clutch-link",
+  "sec": 4
+ },
+ "l08-78a3d247": {
+  "more": "**Keep a bigger following distance going downhill** {HB 83}. It takes longer to stop when the slope is pulling you on, just as stopping on a slope needs more pressure on the brake pedal. Closing up to use the car in front as a guide is never safer on a descent, and keeping the same gap as on the level ignores the handbook, which asks for a greater gap downhill.",
+  "fig": "",
+  "sec": 4
+ },
+ "l08-6915435b": {
+  "more": "Choose the gear before you start down: **on a low (gentle) hill use 3rd or 2nd**, and on a steep hill 2nd or 1st {HB 83}. A gentle slope needs only a moderate engine brake. 4th and 5th give almost no engine braking, so they leave the work to the footbrake, while 1st gear is kept for steep slopes. The steeper the slope, the lower the gear.",
+  "fig": "slope-engine-brake",
+  "sec": 4
+ },
+ "l08-15401c6b": {
+  "more": "Facing downhill, the car wants to roll forward, so **leave it in reverse gear**, with the front wheels turned in towards the kerb {HB 84}. Choose the gear that would drive the car against the way it wants to roll. 1st gear is for a car parked facing uphill, where the roll is backwards. Neutral gives no holding effect at all. Pull the handbrake up fully either way.",
+  "fig": "",
+  "sec": 5
+ },
+ "l08-69c7123c": {
+  "more": "Facing uphill, the car wants to roll back, so **leave it in 1st gear**, the forward gear that resists that roll {HB 84}. Reverse is for a car parked facing downhill, where the car wants to roll forward. 4th gear gives very little holding effect. Turn the front wheels outward, away from the kerb, and pull the handbrake up fully. Memory hook: the gear fights the roll.",
+  "fig": "slope-parking",
+  "sec": 5
+ },
+ "l08-0482cc96": {
+  "more": "Facing uphill, **turn the front wheels outward, away from the kerb** {HB 84}. If the car slides back, the front wheel swings into the kerb and the kerb stops it. Inward is for a car parked facing downhill, where a forward roll should carry the wheel into the kerb. Straight wheels would let the car roll freely down the road. Memory hook: Up = Out, or UO, and down = in.",
+  "fig": "",
+  "sec": 5
+ },
+ "l08-92bf185b": {
+  "more": "Facing downhill, **turn the front wheels inward, towards the kerb** {HB 84}. If the car rolls forward, the wheel meets the kerb and stops. Outward would steer a rolling car into the road. Even with the handbrake on, the wheels matter: they are a second line of defence if the handbrake fails. Leave the car in reverse gear as well. Memory hook: Up = Out, so down = in.",
+  "fig": "slope-parking",
+  "sec": 5
+ },
+ "l08-4500504b": {
+  "more": "Park close to the edge, pull the handbrake up fully, set the wheels and gear, and **use a wedge under a wheel if necessary** {HB 84}. A wedge stops the car sliding. Leaving the engine running does not hold the car and is unsafe. Leaving the handbrake off to spare the cable is the opposite of the rule, because the handbrake must be pulled up fully. And if the slope is too steep, do not park there at all.",
+  "fig": "",
+  "sec": 5
+ },
+ "l08-a92108b5": {
+  "more": "Stopping on a slope is almost the same as on level ground, but **the slope is pulling on the car, so the brake pedal needs more pressure** {HB 60}. Going downhill the slope pulls you on, so less pressure would not hold the car. A low gear does not replace the brake either: the engine brake slows the car but does not bring it to a held stop. Once stopped, footbrake first, then handbrake.",
+  "fig": "",
+  "sec": 2
+ },
+ "l08-17befcfc": {
+  "more": "The **biting point is the clutch position where the engine starts to grip the wheels**. You hear the engine note drop slightly and feel the car wanting to move. In the uphill drill it tells you the clutch can hold the car, and only after it, and a mirror check, does the handbrake come off. So the biting point comes before the handbrake is released, and it has nothing to do with engine temperature.",
+  "fig": "l03-clutch-pedal",
+  "sec": 2
+ },
+ "l08-473f6707": {
+  "more": "The handbook order after a stall uphill is: brake pedal at once, handbrake up, **gear lever to neutral, then restart with a little accelerator** {HB 61}. You restart in neutral and move off again in 1st, so engaging 3rd gear to restart is wrong. Releasing the handbrake and rolling back to try again is the one thing the whole drill exists to prevent: never let the car roll back.",
+  "fig": "",
+  "sec": 2
+ },
+ "l08-487701e5": {
+  "more": "Going downhill in neutral, or with the clutch pressed, is free-wheeling or coasting. The engine is disconnected, so **there is no engine braking**: the car picks up speed and the footbrake has to do everything. On a long, steep slope that much footbraking overheats the linings until the brakes fade {HB 83}. Skidding is not the marked reason. The loss of engine braking is. The gear lever is not harmed either. Never coast downhill, and see [[L:l03]] for the clutch.",
+  "fig": "l04-clutch-link",
+  "sec": 4
+ },
+ "l08-69be8b84": {
+  "more": "Following more closely is never an advantage downhill: the handbook asks for a **bigger following distance going downhill** {HB 83}. The real advantages of the engine brake are the three the handbook lists: braking is more effective when the two are used together, the car is less likely to skid, and the linings do not fade on a long steep slope {HB 33}. The statements about skidding and fading are both true advantages.",
+  "fig": "",
+  "sec": 4
+ },
+ "l08-9c590f75": {
+  "more": "**On a steep hill use 2nd or 1st gear**, chosen before you start down {HB 83}. The steeper the slope, the lower the gear, because the lower the gear, the stronger the engine brake. 3rd or 4th is too high for a steep slope, and 5th gives almost no engine braking, which leaves the footbrake doing all the work until it overheats and fades. On a short, steep slope, use 1st with the footbrake.",
+  "fig": "slope-engine-brake",
+  "sec": 4
+ },
+ "l08-4594a542": {
+  "more": "Changing gear halfway up a steep hill is difficult, and **while the clutch is down the car loses drive and may roll back** {HB 82}. That is why you select 2nd or 1st before you start climbing. The gearbox can change gear on a slope: the problem is the loss of drive while you do it. Engine braking does not lock the wheels, so that is not the risk either.",
+  "fig": "l08-uphill",
+  "sec": 3
+ },
+ "l08-f23c2df8": {
+  "more": "**The vehicle going up has the right of way**, so you, coming down, give way to the lorry {HB 83}. It is harder for the climbing vehicle to stop and restart, and controlling a car downhill is easier. Priority goes to the ascending vehicle whatever its size, so expecting the lorry to give way because it is larger gets the rule wrong. The horn does not give you priority either.",
+  "fig": "slope-priority",
+  "sec": 4
+ },
+ "l08-58c4c5eb": {
+  "more": "**Do not park on a slope that is too steep** {HB 84}. On any slope, park close to the edge of the road with the handbrake pulled up fully, the right gear engaged and the front wheels turned so the kerb catches the car, and add a wedge under a wheel if necessary. Parking close to the edge on a gentle slope, or on a gentle slope with the handbrake fully up, is exactly what the handbook asks.",
+  "fig": "",
+  "sec": 5
+ }
+}

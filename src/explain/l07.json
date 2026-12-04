@@ -1,0 +1,257 @@
+{
+ "l07-c33d641a": {
+  "more": "Overtaking is not like a lane change: you must judge the space ahead **and the speed and distance of oncoming vehicles** {HB 53}. In a lane change everything moves your way, so gaps close slowly. On a two-way road you and the oncoming vehicle rush towards each other, so the gap shrinks at your speed plus its speed, and a space that looks huge can be gone in a few seconds. Traffic behind does matter, but it is not the extra judgement the handbook singles out.",
+  "fig": "",
+  "sec": 2
+ },
+ "l07-0ba4aa96": {
+  "more": "The courtesy rules say to **overtake only when it is absolutely necessary** {HB 114}, and only when you are sure no other vehicle is trying to pass or overtake you. The handbook calls overtaking a difficult technique that needs good judgement and skill, so it is a risk you take only when you really need to. A vehicle going below the speed limit, or an empty right lane, does not by itself make an overtake necessary or safe.",
+  "fig": "",
+  "sec": 2
+ },
+ "l07-33eb7c4b": {
+  "more": "The handbook says overtaking is **not like changing lanes or simply passing another vehicle** {HB 53}, so calling it no different is false. It calls overtaking a difficult technique that needs good judgement and skill. You must estimate the space ahead of you and also the speed and distance of oncoming vehicles, because you are borrowing the lane that traffic coming towards you uses. The statements about skill and about judging the space ahead are both true.",
+  "fig": "",
+  "sec": 2
+ },
+ "l07-0f56f9f2": {
+  "more": "With two lanes your way, **normal driving is done in the left lane, and the right lane is kept for overtaking and for turning right** {HB 39}. With three lanes, the right lane is still the one for overtaking and turning right. That is why you overtake on the right. Slower vehicles keep to the left, so treating the right lane as a place to cruise at any speed gets the rule the wrong way round.",
+  "fig": "l05-lane-use",
+  "sec": 2
+ },
+ "l07-c4d404a3": {
+  "more": "The rule is to overtake on the right {HB 39}. The Basic Theory handbook (para 71) lists four exceptions, and the practice sets ask about the first: **the driver in front has signalled that he is turning right**, so you pass on his left. The other three are turning left at a junction, slow queues where the lanes on your right move more slowly, and one-way streets. A slow lorry on an open road is not on the list, and none of the four is a licence to weave.",
+  "fig": "l16-overtake-left",
+  "sec": 2
+ },
+ "l07-4e23ab76": {
+  "more": "The handbook lists eleven overtaking precautions in the order you do them, and the first is to **look for any traffic sign or road marking that forbids overtaking** {HB 53}. If the road itself says no, none of the other checks matter. The speed of the vehicle in front tells you nothing about whether overtaking is allowed here. The memory hook for the five looks before you move: down, front, gap, far, behind. Down is the road markings, and up at the signs.",
+  "fig": "l07-overtake-path",
+  "sec": 3
+ },
+ "l07-6e3cecc6": {
+  "more": "Before you overtake, **watch the vehicle in front and read its driver's intention from the signals** {HB 54}. If that driver is about to turn right or pull out, you must not be alongside when it happens. You are not checking whether its lamps work, and you are not choosing between the horn and the headlights: the point is to learn what the other driver will do. In the memory hook down, front, gap, far, behind, this is front.",
+  "fig": "l07-overtake-path",
+  "sec": 3
+ },
+ "l07-167b6fcb": {
+  "more": "While you wait for your chance, **keep a safe following distance** {HB 54}. Sitting close behind a vehicle blocks your own view of the road ahead {HB 85}. From further back you can see past it, judge the oncoming traffic, and you still have room to brake if it stops. Closing up to shorten the overtake feels efficient, but it is tailgating: it hides the road and leaves no room to stop. In the hook down, front, gap, far, behind, this is gap.",
+  "fig": "l07-overtake-path",
+  "sec": 3
+ },
+ "l07-e7321cdb": {
+  "more": "Look out for oncoming traffic and **make sure you will have enough space to get back into your own lane** after overtaking {HB 54}. An overtake is only safe if you can finish it. Never plan around the oncoming driver: a flash of headlights does not create space, and you cannot count on that vehicle slowing down for you. Remember that the gap closes at your speed plus its speed. In the hook down, front, gap, far, behind, this is far.",
+  "fig": "l07-overtake-path",
+  "sec": 3
+ },
+ "l07-d440e1af": {
+  "more": "Before moving out, **check the rear-view and wing mirrors for anyone trying to overtake you** {HB 54}. Moving out into a vehicle that is already passing you causes a side collision, and the handbook says to overtake only when you are sure no other vehicle is trying to pass you {HB 114}. Mirrors show what is behind and beside you, not what the driver ahead has noticed. The mirror check for the vehicle you passed comes at the end. In down, front, gap, far, behind, this is behind.",
+  "fig": "l07-overtake-path",
+  "sec": 3
+ },
+ "l07-21b6fd7f": {
+  "more": "At point 1 you are still behind B, running your checks. The one that must be true before you move out is that **oncoming car C is far enough away for you to pass B and get back into your lane** {HB 54}. You and C close on each other at both your speeds added together. If B were moving out towards the centre line, that would be a reason to hold back, not to go. And you wait at a safe following distance, never close up behind B.",
+  "fig": "",
+  "sec": 3
+ },
+ "l07-fea9db2d": {
+  "more": "A slow cyclist or motorcyclist ahead is overtaken only when it is safe. The handbook's instruction for cyclists is that **if conditions do not permit, slow down behind them and wait** {HB 98}. Squeezing past inside the same lane gives none of the wide gap a cyclist needs: when you do pass a cyclist, the gap is at least 1.5 m. Sounding the horn to make the cyclist move aside is wrong too, because the horn is never for demanding the right of way.",
+  "fig": "",
+  "sec": 3
+ },
+ "l07-4add43c3": {
+  "more": "The Final Theory handbook simply says to signal early {HB 55}. The minimum that is taught, **at least 3 seconds**, is the Basic Theory rule for any manoeuvre, and your notes apply it to overtaking and changing lane. One second is too short for anyone to notice and react. A longer signal does no harm, but the question asks for the minimum, and that is 3 seconds.",
+  "fig": "",
+  "sec": 4
+ },
+ "l07-5188354f": {
+  "more": "After the mirrors and the signal, **move over to the right only after checking that your blind spot is clear** {HB 55}. The blind spot is the area beside and just behind your car that the mirrors do not show, so you check it by turning your head and looking over your shoulder {HB 22}. A vehicle sitting there would be hit the moment you move. The horn comes later, as a tap when you are about to pass, never as a long blast.",
+  "fig": "l02-blind-spots",
+  "sec": 4
+ },
+ "l07-24118dc7": {
+  "more": "Tap the horn as you are about to pass, because **the driver in front might not have noticed you** {HB 55}. It is a short warning that you are coming past. That fits the courtesy rule: the horn is only for warning others of danger, never for showing anger or demanding the right of way {HB 114}. So it is not an order to slow down, and not a thank-you. Flashing your lights or blasting the horn at a slower vehicle is plain rude {HB 115}.",
+  "fig": "l07-overtake-path",
+  "sec": 4
+ },
+ "l07-ca174a67": {
+  "more": "Keep a safe gap from the vehicle while you pass it {HB 55}, and for a **moving vehicle that gap is at least 1.5 metres** {HB 91}. A cyclist needs the same 1.5 m. The smaller figures belong to things that are not moving: about 1 m for a parked vehicle, because a door may open, and 0.5 m for a fixed obstacle. Picking one of those mixes up the list.",
+  "fig": "l07-passing-gap",
+  "sec": 4
+ },
+ "l07-72053be6": {
+  "more": "If the car you are overtaking starts drifting in its lane, **use the horn to warn its driver**. Warning others of danger, such as a likely collision, is exactly what the horn is for {HB 114}. A driver who drifts towards you has clearly not seen you, so squeezing through the shrinking gap in silence is the dangerous choice. Holding the horn down to show annoyance is wrong as well: the horn is never for expressing anger.",
+  "fig": "",
+  "sec": 4
+ },
+ "l07-d8749b2d": {
+  "more": "The handbook's order is **mirrors, signal, blind spot, then move right**. The mirrors tell you whether anyone is already overtaking you {HB 54}. The early signal tells others what you plan, and the shoulder check covers the area the mirrors cannot show, just before you move {HB 55}. Any order that moves first and checks afterwards is too late, and a signal given after the move warns nobody. Every check comes before the steering.",
+  "fig": "l07-overtake-path",
+  "sec": 4
+ },
+ "l07-d51d4755": {
+  "more": "In an automatic car, a short, sharp push right down on the accelerator, past the fully open position, makes the gearbox change down to the next lower gear. This **kick-down gives quick acceleration when you need it, for example for overtaking** {HB 14}. It is not for holding a low gear down a long hill: that is the job of the L position. Stopping is always done with the brakes. Ease off the accelerator and the gearbox goes back to the higher gear.",
+  "fig": "",
+  "sec": 4
+ },
+ "l07-9ad714e3": {
+  "more": "This is a practice-bank answer: once you are out, **accelerate and pass as quickly as possible**. The handbook does not put it in those words, but it fits. The overtaken driver is told to slow down so that you can pass quickly {HB 114}, and kick-down exists to give quick acceleration for overtaking {HB 14}. Lingering alongside, waiting for a wave or slowing for a look keeps you in the borrowed lane for longer, which turns a short risk into a long one.",
+  "fig": "",
+  "sec": 4
+ },
+ "l07-23bf1d6b": {
+  "more": "After passing, **signal your intention to keep left** {HB 56}, then return when you can see the vehicle you overtook in your rear-view mirror. The signal tells that driver, and anyone behind, that you are about to come back in. Steering back at once without it is cutting in, and braking in front of the vehicle you have just passed is dangerous. In the picture, the left signal is given at point 3, still in the right lane and well past B.",
+  "fig": "l07-overtake-path",
+  "sec": 5
+ },
+ "l07-15acccfb": {
+  "more": "**When you can see the vehicle you have overtaken in your rear-view mirror, it is safe to keep left** {HB 56}. No vehicle in the mirror means it is still beside you. In the mirror means it is behind you with room to spare. Your rear bumper clearing its front bumper is far too early and leaves the other driver no room, and another driver's headlight flash is no substitute for your own mirror. Memory hook: see it, then leave it.",
+  "fig": "l07-mirror-return",
+  "sec": 5
+ },
+ "l07-92378ab3": {
+  "more": "In the left-hand panel B is still alongside A, so A's rear-view mirror cannot show it yet. **An empty mirror here means B is beside you, not behind you**, and moving left now would cut in. The handbook's cue is to keep left only when you can see the overtaken vehicle in your rear-view mirror {HB 56}. B has not dropped too far back to be seen: it is not behind at all yet. The horn has nothing to do with the return. See it, then leave it.",
+  "fig": "",
+  "sec": 5
+ },
+ "l07-51ff89ad": {
+  "more": "After overtaking a cyclist, **do not cut in sharply** {HB 98}. Come back gently and keep a safe distance. Cutting in means moving back in front of a vehicle too soon, leaving it too little room. Moving left the moment your front wheels are ahead does exactly that: it swings your car across the cyclist's path. Braking in front of the cyclist to let it catch up is just as dangerous. As with any overtake, return only when there is room.",
+  "fig": "",
+  "sec": 5
+ },
+ "l07-48e263ff": {
+  "more": "The handbook's five no-overtaking places are **near or around a sharp bend, near a pedestrian crossing, near a road junction, on a narrow bridge, and on a steep slope**. A straight, level road with a clear view is where an overtake can be planned safely, so it is the odd one out. At each listed place something can appear that you cannot see or cannot avoid. Memory hook: Be Careful: Junctions, Bridges, Slopes, for bend, crossing, junction, bridge, slope.",
+  "fig": "",
+  "sec": 6
+ },
+ "l07-7dd6b661": {
+  "more": "If the vehicle you are overtaking suddenly speeds up, **do not persist** {HB 58}. Ease off and drop back behind it; the practice bank marks the same answer. The instinct is to press harder and win, but that turns the overtake into a race on the wrong side of the road. Staying alongside until it slows keeps you in the path of oncoming traffic. Memory hook for the three situations: one at a time, not if it speeds up, not if you cannot see.",
+  "fig": "l07-no-overtake-situations",
+  "sec": 6
+ },
+ "l07-ca8b0aec": {
+  "more": "**Do not overtake more than one vehicle at a time** {HB 58}. Vehicles travelling close together leave no gap to return to between them, so the moment something comes towards you there is nowhere to go. The size of the gap in the oncoming traffic does not change the limit: the handbook's rule is one at a time. Memory hook for the three no-overtaking situations: one at a time, not if it speeds up, not if you cannot see.",
+  "fig": "l07-no-overtake-situations",
+  "sec": 6
+ },
+ "l07-6a6dbf66": {
+  "more": "**Do not overtake when your front view is restricted or obscured** {HB 58}. Every overtake depends on judging the speed and distance of oncoming traffic, and you cannot judge a vehicle you cannot see. Overtaking quickly before the view gets worse does not replace a clear view, and sounding the horn all the way does not show you what is coming. Memory hook for the three situations: one at a time, not if it speeds up, not if you cannot see.",
+  "fig": "l07-no-overtake-situations",
+  "sec": 6
+ },
+ "l07-2b82c09e": {
+  "more": "In the right-hand panel the lorry hides oncoming car C from A. **Never overtake when your front view is restricted or obscured** {HB 58}: A cannot judge a car it cannot see. The cure is not to close up behind the lorry. Sitting close behind a vehicle blocks your view even more {HB 85}, while from further back you can see past it. The rule to overtake on the right still stands. The problem here is the hidden road ahead, not the side.",
+  "fig": "l12-large-follow",
+  "sec": 6
+ },
+ "l07-204acc93": {
+  "more": "Inside the zig-zag lines before a zebra crossing **you must not overtake, park or accelerate** {HB 93}. So you slow down and stay behind. The rule does not depend on whether you can see a pedestrian: the slow car may be stopping for someone hidden from you. It applies on either side, so passing on the left is no way round it. The Basic Theory handbook and the law go further: no stopping there either, except to give way to pedestrians on the crossing [[L:l12]].",
+  "fig": "l12-zebra",
+  "sec": 6
+ },
+ "l07-e92346b5": {
+  "more": "**A steep slope or incline is on the handbook's no-overtaking list** {HB 57}, however slow the lorry is. On a hill a vehicle can appear over the top that you cannot see, and an overtake needs a clear view and an escape route. A slow vehicle does not make the slope a safe place, and changing to top gear would make things worse, because top gear has the least pulling power. Memory hook: Be Careful: Junctions, Bridges, Slopes.",
+  "fig": "l07-no-overtake",
+  "sec": 6
+ },
+ "l07-66f905fb": {
+  "more": "**Do not overtake near or around a sharp bend** {HB 56}. You cannot see what is coming round it, and an overtake needs both a clear view and an escape route. A straight road with a clear view is where an overtake can be planned. A wide one-way street has no oncoming traffic and is not on the list. Memory hook for the five places: Be Careful: Junctions, Bridges, Slopes, standing for bend, crossing, junction, bridge, slope.",
+  "fig": "l07-no-overtake",
+  "sec": 6
+ },
+ "l07-dc59df2c": {
+  "more": "**Near a road junction is a no-overtaking place** {HB 57}. Stay behind, and once you are both past the junction and the road is clear, run through the checks and overtake then. Just before the junction the van may be slowing in order to turn, and a vehicle may pull out of the side road. The middle of the junction may look wide, but that is exactly where vehicles enter from the side roads.",
+  "fig": "l07-no-overtake",
+  "sec": 6
+ },
+ "l07-a45f88ea": {
+  "more": "When a vehicle overtakes you, **slow down and make it easy for it** {HB 59}. While it is beside you it is on the wrong side of the road, or in a lane it wants to leave, so the sooner it is past, the sooner the danger is over for both of you. Holding your speed is not enough, because the handbook asks you to slow down. Speeding up so that it drops back is unsafe and not gracious {HB 114}.",
+  "fig": "l07-being-overtaken",
+  "sec": 7
+ },
+ "l07-cd27c403": {
+  "more": "While you are being overtaken, **keep close to the side, if necessary** {HB 59}. The courtesy rules say the same: slow down and keep left, so that the overtaking vehicle can pass quickly {HB 114}. Keeping to the left edge gives it more room to get by. Moving towards the centre line so that the other driver can see you takes away exactly the room that driver needs, and sitting in the right lane blocks the overtake completely.",
+  "fig": "l07-being-overtaken",
+  "sec": 7
+ },
+ "l07-21ae6eeb": {
+  "more": "**Do not try to overtake others while you are being overtaken** {HB 59}. B is already out beside you, so pulling out as well puts you in its path and leaves it nowhere to go. Easing off the accelerator and keeping close to the left edge are both right: the handbook says slow down, make it easy for the overtaking vehicle, and keep close to the side if necessary. Do not race either. The sooner B is past, the safer for both of you.",
+  "fig": "",
+  "sec": 7
+ },
+ "l07-32cbe26e": {
+  "more": "The courtesy rules call accelerating while others are trying to overtake you **unsafe and not gracious** {HB 114}. The overtaking vehicle is on the wrong side of the road, or in a lane it wants to leave, and speeding up keeps it out there longer. Staying within the speed limit does not make it acceptable, because the limit is not the issue. Nor does it shorten the overtake: it lengthens it. Slow down and keep left instead.",
+  "fig": "l07-being-overtaken",
+  "sec": 7
+ },
+ "l07-1281c179": {
+  "more": "The courtesy rules ask you to slow down and keep left **so that the overtaking vehicle can pass quickly** {HB 114}. While it is beside you it is on the wrong side of the road, or in a lane it wants to leave, so the sooner it is past, the sooner the danger is over for both of you. It is not so that you can overtake it back afterwards, which would be racing. And you are asked to slow down, not to stop.",
+  "fig": "l07-being-overtaken",
+  "sec": 7
+ },
+ "l07-e1ea0514": {
+  "more": "**Do not race with the passing vehicle** {HB 59}. Even when it is only slightly faster than you, your job is to slow down and make it easy for it to pass. Matching its speed traps it beside you, out on the wrong side of the road or in a lane it wants to leave. Accelerating to stay in front is racing, which the courtesy rules call unsafe and not gracious {HB 114}. Let it go, and the danger is over sooner for both of you.",
+  "fig": "l07-being-overtaken",
+  "sec": 7
+ },
+ "l07-cbe54865": {
+  "more": "Seeing the overtaken vehicle in your rear-view mirror means **it is behind you with room to spare, so it is safe to keep left** {HB 56}. If you were still alongside, it would not show in the rear-view mirror at all: an empty mirror is the warning sign, not this. Seeing it behind you says nothing about it overtaking you. Signal left first, then return. Memory hook: see it, then leave it.",
+  "fig": "l07-mirror-return",
+  "sec": 5
+ },
+ "l07-dbd7dfc4": {
+  "more": "At point 3 A is well past B but still in the right lane, and this is where you **signal your intention to keep left** {HB 56}. Then, at point 4, A returns when B shows in the rear-view mirror. At point 1 A is still behind B, and the signal there is to the right. At point 2 A is alongside B and still passing, so a left signal would announce a move that would cut in.",
+  "fig": "",
+  "sec": 5
+ },
+ "l07-755df57a": {
+  "more": "Kick-down is a foot control: **a short, sharp push right down on the accelerator, past the fully open position**, makes the gearbox change down to the next lower gear {HB 14}. That gives quick acceleration when you need it, for example for overtaking. Lifting your foot off does the opposite, because easing off sends the gearbox back to the higher gear. The selector stays where it is, so moving it from D to N and back has nothing to do with kick-down.",
+  "fig": "",
+  "sec": 4
+ },
+ "l07-5e3959b1": {
+  "more": "After a kick-down, **ease off the accelerator** and the gearbox goes back to the higher gear by itself {HB 14}. Kick-down itself is a short, sharp push right down on the accelerator, past the fully open position, which drops the gearbox to the next lower gear for quick acceleration. Pressing the brake is not how you change up. Moving the selector to L does the reverse of what you want, because L holds a low gear.",
+  "fig": "",
+  "sec": 4
+ },
+ "l07-7cfd3c97": {
+  "more": "**A narrow bridge is on the handbook's no-overtaking list** {HB 57}. An overtake needs a clear view and an escape route, and on a narrow bridge there is no spare width at all. So stay behind the slow car until you are both off the bridge and the road is clear. Trying to beat the oncoming traffic onto the bridge still leaves no room, and sounding the horn does not make the bridge any wider. Memory hook: Be Careful: Junctions, Bridges, Slopes.",
+  "fig": "l07-no-overtake",
+  "sec": 6
+ },
+ "l07-cd4c8798": {
+  "more": "**Near a pedestrian crossing is a no-overtaking place** {HB 56}, so slow down with the vehicle ahead and stay behind it. That driver may be stopping for a pedestrian you cannot see, and overtaking while it is slow would bring you onto the crossing just as that person steps out. Sounding the horn to hurry it along is wrong too: the horn is not for demanding the right of way. Memory hook: Be Careful: Junctions, Bridges, Slopes.",
+  "fig": "l07-no-overtake",
+  "sec": 6
+ },
+ "l07-0563b9ac": {
+  "more": "When you are being overtaken, **slow down, make it easy for the overtaking vehicle, and keep close to the side if necessary** {HB 59}. Moving towards the centre of the road does the opposite. It takes away the room the other driver needs to get past, and keeps that vehicle on the wrong side of the road for longer. Slowing down and making the pass easy are both right. Do not race it, and do not overtake anyone else while it passes.",
+  "fig": "l07-being-overtaken",
+  "sec": 7
+ },
+ "l07-2ccee928": {
+  "more": "**Tap the horn as you are about to pass** {HB 55}, because the driver in front might not have noticed you. Timing is the whole point: after you have returned to the left the warning is useless, because the danger is over. A continuous horn from the moment you signal is wrong too. One tap is a warning, a horn held on is a demand, and the horn is never for demanding the right of way {HB 114}.",
+  "fig": "l07-overtake-path",
+  "sec": 4
+ },
+ "l07-e1759455": {
+  "more": "Looking over your shoulder checks your **blind spot, the area beside and just behind your car that the mirrors do not show** {HB 22}. The handbook requires it before changing lane, overtaking and turning, and in an overtake you move right only after checking that it is clear {HB 55}. Oncoming traffic is in front of you, and so is the vehicle you are about to overtake, so neither of them is what you see over your shoulder.",
+  "fig": "l02-blind-spots",
+  "sec": 4
+ },
+ "l07-8d534e04": {
+  "more": "The smallest side gap is for **a fixed obstacle: at least 0.5 m**. A parked vehicle needs more, about 1 m, because a door may open. A moving vehicle needs the widest gap of all, at least 1.5 metres {HB 91}, and a cyclist needs the same 1.5 m. Picking the parked vehicle mixes up the two smaller figures: the chance of an opening door is what gives it the larger one.",
+  "fig": "",
+  "sec": 4
+ },
+ "l07-04a1407b": {
+  "more": "You overtake only when you are sure **you will have enough space to get back into your own lane** {HB 54}. If you are not sure, stay behind the bus. You and the oncoming car close on each other at both your speeds added together, so a space that looks big can be gone in a few seconds. Never plan an overtake around someone else braking. Squeezing in close in front of the bus is cutting in, which leaves its driver too little room.",
+  "fig": "l07-overtake-path",
+  "sec": 3
+ },
+ "l07-585a77b3": {
+  "more": "Before overtaking you **watch the vehicle in front and read its driver's intention from the signals** {HB 54}. A right indicator means that car may be about to move right, into the very space you would use, so hold back. Rushing past on its right before it moves puts you alongside just as it turns. Sounding the horn does not cancel that driver's intention. The lesson's flow chart puts it plainly: if the driver in front is signalling right or starting to move out, hold back.",
+  "fig": "l07-overtake-path",
+  "sec": 3
+ }
+}

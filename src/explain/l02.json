@@ -1,0 +1,387 @@
+{
+ "l02-f57b9c33": {
+  "more": "**Start the engine with the selector at P (Park)** {HB 13}. The handbook says it twice: start in P, and before turning the key make sure the handbrake is on and the lever is at P {HB 15}. You missed this twice, once choosing 1st gear and once Drive. D is where the selector goes after the engine is running, when you are ready to move: then you release the brakes and press the accelerator. R is only for going backwards. One practice set marks \"P or N\": if that option appears, take it, and if P stands alone, choose P.",
+  "fig": "l02-selector",
+  "sec": 2
+ },
+ "l02-36200159": {
+  "more": "Before you turn the key in an automatic, two things must be in place: the **handbrake applied and the selector at P** {HB 15}. The car must not be able to move when the engine starts. D is a driving position, and the car must not be in a driving position when the engine starts, which is why that tempting answer is wrong. L is also a driving position, for holding a low gear on the move. Only after the engine is running do you move the selector to D. This is a point you missed twice before.",
+  "fig": "l02-selector",
+  "sec": 2
+ },
+ "l02-348693c9": {
+  "more": "An automatic car has **no clutch pedal** {HB 13}. The gearbox senses when a higher or lower gear is needed and makes the change itself, doing the work of the clutch and the gear lever. That leaves two foot pedals, the accelerator and the brake. Every car has a brake pedal, and you still control the speed with the accelerator, so neither of those is missing. Wrong options on this point always sneak the clutch back in.",
+  "fig": "",
+  "sec": 2
+ },
+ "l02-b3c02bf2": {
+  "more": "With no clutch pedal {HB 13}, an automatic has **two foot pedals: the accelerator and the brake**. The gearbox does the work of the clutch and the gear lever for you. Any answer that includes the clutch is wrong, which is the trap the test sets every time this comes up. And there is always a brake, so a pair that leaves the brake out cannot be right either. You still regulate speed with the accelerator and slow or stop with the brake.",
+  "fig": "",
+  "sec": 2
+ },
+ "l02-753fab83": {
+  "more": "Most automatics have four basic positions, in this order: **P (Park), R (Reverse), N (Neutral), D (Drive)** {HB 13}. Reverse sits between Park and Neutral, and Drive comes last of the four. Putting Neutral before Reverse is the usual mix-up. L, the Lock-up or Hold position, is an extra one for holding a low gear and is not one of the basic four. You start the engine at P, then move to D to drive off.",
+  "fig": "",
+  "sec": 2
+ },
+ "l02-12909378": {
+  "more": "An automatic chooses its gear from two things: the **road speed and the load on the engine** {HB 13}. It changes up as speed rises and down as speed falls, and it also changes down under load, for example for uphill work. Steering has no part in gear selection, and the fuel level does not affect the gear. Because it judges by speed and load, it can choose wrongly on a long steep downhill, where you may need to pick the low gear yourself.",
+  "fig": "",
+  "sec": 2
+ },
+ "l02-fca02531": {
+  "more": "**Heavy acceleration delays the upward gear changes** until the car has built up more speed {HB 13}. Hard acceleration loads the engine much as a steep hill does, and the gearbox judges by road speed and load, so it holds the lower gear for longer. Earlier changes come with gentle acceleration, not heavy. The car never selects neutral by itself. The handbook adds that the lower the speed, the smoother the gear changes.",
+  "fig": "",
+  "sec": 2
+ },
+ "l02-21649c09": {
+  "more": "With too little pressure on the accelerator, an automatic **slows down, changes down and eventually stops** {HB 13}. The handbook's one exception is going downhill. On a level road the car needs enough accelerator pressure to keep going, so it will not hold its speed without help. And because it changes down as the speed falls, a change up to a higher gear is the opposite of what happens. Speed and engine load decide the gear, and here the speed is falling.",
+  "fig": "",
+  "sec": 2
+ },
+ "l02-e610ccba": {
+  "more": "There is usually one position, **N**, that matches neutral on a manual gearbox {HB 13}. N stands for Neutral, and in it the car has no drive. P is Park, the position for starting the engine, so it is a different position with a different job. L holds a low gear and is a driving position. With the engine running, you can move the selector between the driving and reversing positions.",
+  "fig": "l02-selector",
+  "sec": 2
+ },
+ "l02-45f147e9": {
+  "more": "L lets you **keep a low gear** or select a lower one, and it overrides the automatic gear changes {HB 14}. You use it in heavy, slow traffic and down a long steep hill. It does not lock the steering: the steering lock belongs to the ignition switch, at LOCK. Nor is it for cruising in top gear, which is the opposite of its job. Memory hook: L is the hand, kick-down is the foot.",
+  "fig": "l02-selector",
+  "sec": 3
+ },
+ "l02-fb0d6e68": {
+  "more": "Use **L** to go down a long steep hill, where you need a low gear {HB 14}. In D the gearbox sees a steady speed and a light load, which looks to it like easy cruising, so it may stay in a high gear {HB 13}. L is how you tell it to stay low, so that the engine holds the car back. N is worse still: in neutral nothing holds the car back at all. The same idea for a manual car is in [[L:l08]].",
+  "fig": "",
+  "sec": 3
+ },
+ "l02-75a06d05": {
+  "more": "In heavy, slow traffic, **D may keep changing up and down** for no good reason, so you select L to keep the car in a lower gear {HB 14}. L is about holding a low gear, not about picking up speed faster, so that answer gets its purpose wrong. D works at any speed, and there is no lower speed limit for it. The other use the handbook gives for L is a long steep downhill. Memory hook: L is the hand, kick-down is the foot.",
+  "fig": "",
+  "sec": 3
+ },
+ "l02-132b6296": {
+  "more": "Kick-down is a **short, sharp press of the accelerator right down**, past the fully open position {HB 14}. The gearbox then changes quickly to the next lower gear for a burst of acceleration. Moving the selector from D to L is the other way of overruling the gearbox, the hand control, not kick-down. Pumping the brake two or three times is ON/OFF braking. Memory hook: L is the hand, kick-down is the foot.",
+  "fig": "",
+  "sec": 3
+ },
+ "l02-b4b1ea7b": {
+  "more": "Kick-down makes the gearbox **change down quickly to the next lower gear** {HB 14}. The lower gear gives a burst of acceleration when you need it, for example when overtaking. Changing up to the highest gear is the exact opposite. The car does not go into neutral either: it stays in gear throughout. When you ease the pressure on the accelerator, it goes back to the higher gear.",
+  "fig": "",
+  "sec": 3
+ },
+ "l02-77c4856c": {
+  "more": "Kick-down is for **quick acceleration when you need it**, and overtaking is the handbook's example {HB 14}. A sharp press of the accelerator right down drops the car one gear for a burst of speed. Holding a low gear down a long hill is the job of L, the hand control, so that answer mixes up the two ways of overruling the gearbox. Parking in a tight space needs low speed, not a burst of power. Memory hook: L is the hand, kick-down is the foot.",
+  "fig": "",
+  "sec": 3
+ },
+ "l02-db71e622": {
+  "more": "To go back to the higher gear after a kick-down, simply **ease the pressure on the accelerator** {HB 14}. Nothing else is needed. Moving the selector to N and back to D is unnecessary, and in neutral you would have no drive at all. Pressing the brake is not how the gear is changed back. Kick-down is worked by the foot alone: right down for the lower gear, ease off for the higher one.",
+  "fig": "",
+  "sec": 3
+ },
+ "l02-88cf1516": {
+  "more": "On most types, L selected in 2nd gear holds 2nd only **above about 10 km/h** {HB 14}. If the speed drops so low that the bottom gear comes in, L keeps the car in that bottom gear until you select D again. 30 km/h is too high, and 50 km/h is far too high. Many automatics have three forward gears, and L usually lets you hold the middle one or the lowest one.",
+  "fig": "",
+  "sec": 3
+ },
+ "l02-e78d5c3a": {
+  "more": "To start, turn the key **clockwise to START** {HB 15}. The positions run clockwise in the order LOCK, OFF, ACC, ON, START, so START is at the far end. Turning anti-clockwise is how you switch off, to OFF, and further to LOCK to take the key out. ACC only powers the accessories, so waiting there will not fire the engine. Before turning the key, check that the handbrake is on, and in an automatic that the selector is at P.",
+  "fig": "l02-ignition",
+  "sec": 4
+ },
+ "l02-bdc9f9fa": {
+  "more": "As soon as the engine fires, **let go of the key quickly**. It goes back to ON by itself {HB 15}. At START the starter motor turns, and it should not keep turning once the engine is running, so holding the key there is wrong. Turning back to ACC is wrong too: at ACC current flows only to the accessories, the ignition system has none, and the engine would stop.",
+  "fig": "l02-ignition",
+  "sec": 4
+ },
+ "l02-29b81486": {
+  "more": "At **OFF** the engine and accessories are off and the steering wheel is free {HB 15}. LOCK is the trap: the engine is off there too, but once the key is out the steering wheel is locked, and the key comes out only at LOCK. So LOCK and OFF are not the same: the difference is the steering. At ACC the accessories have current, so they are not off.",
+  "fig": "",
+  "sec": 4
+ },
+ "l02-8f7ccbe6": {
+  "more": "To take the key out, turn it anti-clockwise past OFF to **LOCK** {HB 15}. The key can be removed only there, and only with the engine off. Once it is out, the steering wheel is locked. OFF is the tempting answer because it stops the engine, but the key has to go one step further. At ACC the key cannot be removed either: it comes out only at LOCK.",
+  "fig": "l02-ignition",
+  "sec": 4
+ },
+ "l02-f9e2982d": {
+  "more": "At **ACC** electric current flows to the accessories, the car's electrical accessory fittings {HB 15}. ACC is short for accessories. The ignition system gets current one step further on, at ON, and the starter motor turns only at START. Reading clockwise, the order is LOCK, OFF, ACC, ON, START. Waiting at ACC will never start the engine, because the ignition system has no current there.",
+  "fig": "l02-ignition",
+  "sec": 4
+ },
+ "l02-71bccd60": {
+  "more": "At **ON** electric current flows to the ignition system {HB 15}. This is the position the key springs back to after you release it from START. The starter motor turns only at START, and accessories-only is the ACC position, one step back. If you turned back to ACC with the engine running, the ignition system would have no current and the engine would stop. The clockwise order is LOCK, OFF, ACC, ON, START.",
+  "fig": "l02-ignition",
+  "sec": 4
+ },
+ "l02-b034b2b8": {
+  "more": "Before starting the engine of any car, make sure the **handbrake is applied** {HB 15}. The car must not be able to move when the engine starts. In an automatic you also check that the selector is at P. A released handbrake lets the car roll, which is the opposite of what you want. The headlights have nothing to do with starting the engine, so their setting does not matter here.",
+  "fig": "",
+  "sec": 4
+ },
+ "l02-5bd922f6": {
+  "more": "Headlights are compulsory **from 7.00 pm to 7.00 am** {HB 17}. Remember it as seven to seven: twelve hours, the same number at both ends. The wrong options are neighbours that shift one end, so 7.30 pm and 6.00 pm both get the start time wrong. These are the compulsory hours. In the daytime you still switch the headlights on in reduced daylight, so that others can see you.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-f7e145c8": {
+  "more": "In the daytime, **switch the headlights on in reduced daylight** {HB 17}. Heavy rain that cuts the daylight is exactly that case, and the lights make you more conspicuous to other motorists. Hazard lights are for a breakdown or a momentary stop at the roadside, not for driving along in rain. Waiting until 7.00 pm is wrong too: the 7.00 pm to 7.00 am rule sets when lights are compulsory, and it does not stop you using them earlier.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-acc1fffc": {
+  "more": "Headlights in reduced daylight make you **more conspicuous** to other motorists {HB 17}. Conspicuous means easy for others to see, so the point is being seen. Lights are no reason to drive faster. They do not charge the battery either: they use current. This is the daytime headlight question the test likes to ask, alongside the 7.00 pm to 7.00 am hours.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-a049bac4": {
+  "more": "For high beam, **push the lever forward** {HB 17}. Pulling it backward selects low beam. Memory hook: push the lever forward to throw the light forward, far down the road, and pull it back to pull the light back, down and close. Turning the light switch is a different action: it is turned clockwise to switch the lights on, and the beam is changed with the lever, not the switch.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-8351e648": {
+  "more": "Use **low beam in built-up areas or when facing oncoming vehicles** {HB 17}. In both places high beam would dazzle other people. High beam is for night driving when visibility is poor, such as a dark road with no traffic ahead, so the unlit-road answer describes high beam, not low. Low beam is a normal setting, not a spare for a failed bulb. In fact dipped is your normal setting at night.",
+  "fig": "l02-light-lever",
+  "sec": 5
+ },
+ "l02-794af549": {
+  "more": "At night **dipped beam is the normal setting**. This answer goes by the Basic Theory handbook and the official practice sets: the Basic Theory handbook says to dip in built-up areas at night and when it rains, and the practice sets mark dipped headlights for night driving. High beam is only for a poorly lit road with no traffic ahead, because anywhere else it dazzles people. Parking and tail lights alone do not light up the road, and from 7.00 pm to 7.00 am the headlights must be on.",
+  "fig": "l02-light-lever",
+  "sec": 5
+ },
+ "l02-f55e1331": {
+  "more": "The hazard warning switch turns on **all four direction indicator lights** together {HB 17}. Front and rear flash at the same time, so the rear-only answer is wrong. It warns others when your vehicle breaks down, and it can also be used when you stop momentarily at the side of the road. It does not touch the headlights or the horn. On the panel, both signal indicator lights flash together to show it is on.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-2c2e748c": {
+  "more": "Hazard lights **warn other motorists when your vehicle breaks down** {HB 17}. The handbook's only other use for them is a momentary stop at the side of the road. Thanking another driver is not a use the handbook gives them. Driving faster than the traffic around you is never excused by flashing lights. When they are on, all four direction indicator lights flash together, front and rear.",
+  "fig": "l02-switch-symbols",
+  "sec": 5
+ },
+ "l02-dfab9ca5": {
+  "more": "The horn's job is to **warn others of danger that is about to happen** {HB 16}. That is its only stated purpose. It is usually on the cross bar of the steering wheel. It is a warning, not a complaint, so using it to tell a slow driver ahead to hurry up is wrong. Greeting a driver you know is not a use the handbook allows for either.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-3da04f6f": {
+  "more": "The demister **heats the rear windscreen** to clear condensation and prevent misting {HB 17}. Its switch is the one marked REAR with wavy lines. Spraying water on the front windscreen is the windscreen washer, worked by pulling the wiper lever towards you or pushing the button at its end. The demister has nothing to do with the engine or with cooling it.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-bd54f9ec": {
+  "more": "When you signal, **yellow lights at each end of the front and rear** of the car flash {HB 16}. They tell other motorists which way you wish to go. Red lights at the rear only are the wrong colour, and they leave out the front. The headlights do not flash with the indicator. When the turn is completed, the indicator lever returns by itself.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-644aa74c": {
+  "more": "Shift the indicator lever **the way you will turn the wheel** {HB 16}. Turning left, the right side of the wheel moves up, so the lever on the right of the column goes up. Down signals a right turn, when the wheel turns clockwise. Pushing the lever forward, away from you, is not a signal at all: it switches the headlights to high beam. When the turn is completed, the lever returns by itself.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-6d1ba0f8": {
+  "more": "To work the windscreen washer, **pull the lever towards you or push the button at its end** {HB 16}. Moving the lever downwards is a different job: it sets the wiper speed, through intermittent, then low, then high. Turning the light switch clockwise switches on the lights, and that switch sits at the end of the indicator lever. Keep them apart: washer pull or push, wiper speed down.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-2c661057": {
+  "more": "The **odometer** records the mileage travelled {HB 18}. You got this wrong before by choosing the tachometer, which has nothing to do with distance: it counts engine revolutions per minute {HB 19}. The speedometer shows the speed you are travelling at, not how far you have gone. Watch for the twin trap too: the trip odometer is the one you can reset for a single trip, while the plain odometer keeps a running record. Memory hook: odometer, the road you have covered. Tachometer, how fast the engine is turning.",
+  "fig": "l02-meters",
+  "sec": 6
+ },
+ "l02-88ab92e2": {
+  "more": "The **trip odometer** can be reset, so it records the mileage for one trip {HB 18}. It is the only meter with a reset. The plain odometer keeps a running record and is not reset for each trip, which is why the mileage over ten trips added together is the odometer, not the trip meter. The tachometer does not measure distance at all: it counts engine revolutions per minute. Memory hook: trip odometer, one trip, then reset.",
+  "fig": "l02-meters",
+  "sec": 6
+ },
+ "l02-1e4f634a": {
+  "more": "The tachometer, or rev counter, shows the number of **engine revolutions per minute** {HB 19}. It measures the engine, not the distance or the speed of the car. Mileage travelled is the odometer, and mixing the two up is exactly the mistake you made before, choosing the tachometer for mileage. The speed you are travelling at is the speedometer. Memory hook: tachometer, how fast the engine is turning. Two meters measure distance, one measures the engine, one measures the car.",
+  "fig": "l02-meters",
+  "sec": 6
+ },
+ "l02-b1b80b6a": {
+  "more": "The temperature gauge pointer moves from C to H as the engine warms up, and **beyond the normal range the engine is overheating** {HB 19}. H is the hot end of the gauge. A cold engine that has not warmed up keeps the pointer near C, so that answer is the opposite. The fuel level has its own gauge. What to do when the engine overheats is covered in [[L:l14]].",
+  "fig": "l14-overheat-gauge",
+  "sec": 6
+ },
+ "l02-b26fb9ba": {
+  "more": "As the engine warms up, the temperature gauge pointer moves **from C to H**, cold to hot {HB 19}. Beyond the normal range, the engine is overheating. H to C would mean the engine is cooling down, the opposite of what is asked. E and F belong on a fuel gauge, which shows how much fuel is in the tank, a different instrument. Read the letters as cold and hot.",
+  "fig": "l14-overheat-gauge",
+  "sec": 6
+ },
+ "l02-ed67641e": {
+  "more": "The brake warning light comes on when the key is turned to ON and goes off when the handbrake is released. If it **stays on, the brake fluid** in the reservoir is below the prescribed level {HB 20}. Low brake fluid can lead to an accident, which is why the light matters. You have already released the handbrake, so the light should have gone out. It reports the fluid level, not heat.",
+  "fig": "",
+  "sec": 6
+ },
+ "l02-c7738fa4": {
+  "more": "The oil pressure light comes on when the key is turned to ON. If it **does not go off after the engine starts**, the engine's lubricating oil is below the prescribed level {HB 20}. Fuel running low is shown by the fuel gauge, not by this light. Engine temperature has its own gauge, so a cold engine is not what this light reports. The message is in a light that stays on.",
+  "fig": "l02-warning-lights",
+  "sec": 6
+ },
+ "l02-5f7db08e": {
+  "more": "The battery light comes on at ON and goes off once the engine starts. If it **stays on, the battery charging system is faulty** {HB 20}. A healthy system puts the light out, so a fully charged battery is the opposite of what it means. The light does not report on the headlights. Like the brake and oil lights, it is normal at ON and a fault only when it stays on afterwards.",
+  "fig": "l02-warning-lights",
+  "sec": 6
+ },
+ "l02-3df532e6": {
+  "more": "The brake warning light comes on at ON and normally goes off **when the handbrake is released** {HB 20}. The tempting wrong answer, when the engine starts, is the moment the oil pressure and battery lights go out, not the brake light. Shutting all the doors puts out the door warning light. If the brake light stays on after the handbrake is off, the brake fluid is below the prescribed level.",
+  "fig": "l02-warning-lights",
+  "sec": 6
+ },
+ "l02-2a54a9db": {
+  "more": "The **high beam indicator** only tells you that the headlights are on high beam {HB 20}. It is information, not a fault. The oil pressure light still on after the engine has started means the engine oil is below the prescribed level, and the battery light still on after starting means the charging system is faulty. For the brake, oil and battery lights, the message is in a light that stays on.",
+  "fig": "",
+  "sec": 6
+ },
+ "l02-065f2437": {
+  "more": "The signal indicator light on the panel flickers on the side you have signalled, and with the hazard lights on, **both flash together** {HB 19}. They flash to show that the hazard lights are working, so they do not stay off. One side alone means an ordinary turn signal. The hazard switch itself turns on all four direction indicator lights outside the car, front and rear {HB 17}.",
+  "fig": "",
+  "sec": 6
+ },
+ "l02-ea147557": {
+  "more": "Sit upright against the backrest with both hands on the wheel and your **arms slightly bent** {HB 21}. Slightly bent arms can turn the wheel freely. Fully straight, locked arms mean you are sitting too far back. Elbows bent sharply against your body mean you are too close to the wheel. You should also be able to reach all the controls without stretching {HB 23}.",
+  "fig": "l02-seating",
+  "sec": 7
+ },
+ "l02-93cb4f13": {
+  "more": "Adjust the seat so that your **left leg is almost straight when the clutch pedal is fully depressed** {HB 21}. The test is made with the clutch fully down, not released. A sharply bent leg at that point means the seat is too far forward. You should reach all the controls without stretching, and if the seat adjustment alone is not enough, use a cushion.",
+  "fig": "",
+  "sec": 7
+ },
+ "l02-31b859af": {
+  "more": "Set the headrest **level with your ear and eye** {HB 21}. It is there to protect your neck if you are hit from behind, so it has to be high enough to support your head. Neck and shoulders is too low to support the head, and chin and mouth is also too low. The headrest is set with the seat, before the seat belt and the mirrors.",
+  "fig": "l02-seating",
+  "sec": 7
+ },
+ "l02-0fc1b5c8": {
+  "more": "A correctly set headrest **protects your neck if you are hit from behind** {HB 21}. That is why it goes level with your ear and eye, where it can support your head. It is a safety device, not a comfort feature, so it does nothing to keep you awake. It does not hold the seat belt in place either. The belt goes on after the seat and headrest are set.",
+  "fig": "l02-seating",
+  "sec": 7
+ },
+ "l02-ee963b07": {
+  "more": "**The seat belt comes after the seat**: get the seat and your posture right first, then buckle up {HB 21}. If you fasten the belt and then slide the seat, the belt no longer fits you. The mirrors come after the belt, with the belt already secured, so fastening it after the mirrors gets the order wrong too. Seat and posture, then seat belt, then mirrors: each step depends on the one before.",
+  "fig": "l02-seating",
+  "sec": 7
+ },
+ "l02-ffcae5dc": {
+  "more": "With a non-retractable seat belt, the slack between the shoulder belt and your chest should be **no more than a clenched fist** {HB 21}. Two clenched fists is too loose to hold you in a collision, and the length of your forearm is far too loose. Fasten the belt only after the seat and your posture are set, so that it fits your real driving position.",
+  "fig": "l02-seating",
+  "sec": 7
+ },
+ "l02-290cd39b": {
+  "more": "If the seat adjustment alone does not give you the correct position, **use a cushion** {HB 21}. The aim is to sit upright against the backrest, arms slightly bent, left leg almost straight with the clutch fully down. Sitting forward away from the backrest is wrong because you should lean against it. Stretching to reach the pedals is wrong because you should reach every control without stretching {HB 23}.",
+  "fig": "",
+  "sec": 7
+ },
+ "l02-55ea596f": {
+  "more": "Adjust the mirrors when you are **properly seated with the seat belt secured** {HB 22}. Your eyes are then where they will be while you drive. If you set the mirrors first and then change your seat or posture, your eyes move and the mirrors point at the wrong place. After moving off is far too late: everything is set before the car moves. The order is seat, seat belt, mirrors.",
+  "fig": "l02-seating",
+  "sec": 8
+ },
+ "l02-f32c3b16": {
+  "more": "Hold the rear-view mirror by its edge and set it to show as much as possible of the road behind **through the rear windscreen** {HB 22}. The mirror is aimed straight back, so the rear side windows are not what it frames. The front windscreen is the view ahead, which needs no mirror. Set it once you are seated with the seat belt on.",
+  "fig": "l02-side-mirror",
+  "sec": 8
+ },
+ "l02-78a8aa69": {
+  "more": "Set the side mirror so that the **horizon is slightly above the centre line**, and you can see part of the body of your own car {HB 22}. A horizon along the very top edge means the mirror is tilted too far down. A horizon well below the centre line means it shows mostly sky. Set the mirrors after the seat and the seat belt, so that your eyes are where they will be while you drive.",
+  "fig": "",
+  "sec": 8
+ },
+ "l02-ee84015d": {
+  "more": "A correctly set side mirror shows **part of the body of your own car** {HB 22}, with the horizon slightly above the centre line. That part of your own car gives you a reference for where other vehicles are. With none of your car in view, positions are harder to judge. With mostly your own car and only a strip of road, too little of the road is in view.",
+  "fig": "",
+  "sec": 8
+ },
+ "l02-7404f8c1": {
+  "more": "Blind spots are the **two areas beside your car**, one on the right and one on the left, that the mirrors cannot show {HB 22}. The areas lit by your headlights are the ones you can see, the opposite of blind. The part of the road hidden behind the rear-view mirror is not the handbook's blind spot either: the handbook puts them beside the car. Check them by turning your head and looking over your shoulder.",
+  "fig": "l02-blind-spots",
+  "sec": 8
+ },
+ "l02-1ad40d10": {
+  "more": "To check a blind spot, **turn your head and look over your shoulder** {HB 22}. Only a direct look covers it, because the blind spot is the area no mirror shows. Looking again in the side mirror is the tempting wrong answer, and leaning forward to see more in the rear-view mirror fails the same way. A mirror cannot show what no mirror covers. Do the check before changing lane, overtaking and turning.",
+  "fig": "l02-blind-spots",
+  "sec": 8
+ },
+ "l02-fe4eab16": {
+  "more": "Vehicle B is beside your car, in the area no mirror shows, so the only way to find it is to **look over your right shoulder** {HB 22}. Checking the right side mirror once more cannot work: B is outside what that mirror shows. Signalling and moving across at once is worse, because a signal does not make the lane empty. The handbook asks for this shoulder check before changing lane, overtaking and turning.",
+  "fig": "",
+  "sec": 8
+ },
+ "l02-415462e8": {
+  "more": "Check your blind spots **before changing lane, overtaking and turning** {HB 22}. All three move you sideways, across the areas beside the car that the mirrors cannot show. Braking in a straight line does not move you across anyone's path, so it calls for a mirror check of the traffic behind instead. Switching on the headlights involves no movement at all. The check itself is a turn of the head and a look over the shoulder.",
+  "fig": "l02-blind-spots",
+  "sec": 8
+ },
+ "l02-a15d6b75": {
+  "more": "The handbook starts the engine of an automatic with the **selector at P (Park)** {HB 13}, and repeats it in the starting checks: handbrake on and lever at P before you turn the key {HB 15}. Drive is selected only after the engine is running, when you are ready to move off. Lock-up or Hold is for holding a low gear while driving. This point cost you marks twice before, once with 1st gear and once with Drive. If a set offers \"P or N\", that is the one it marks, but P on its own is the handbook answer.",
+  "fig": "l02-selector",
+  "sec": 2
+ },
+ "l02-92f2ed28": {
+  "more": "The four basic positions run **P, R, N, D**: Park, Reverse, Neutral, Drive {HB 13}. So Reverse sits between Park and Neutral. Drive comes after Neutral, at the end of the four. Lock-up or Hold is not one of the basic four at all: it is an extra position for holding a low gear. You start the engine in P, and R, the next position along, is for moving backwards.",
+  "fig": "",
+  "sec": 2
+ },
+ "l02-40ad89b5": {
+  "more": "Quick acceleration for overtaking comes from **kick-down**: a short, sharp press of the accelerator right down, past the fully open position {HB 14}. The gearbox drops quickly to the next lower gear for a burst of speed, then goes back up when you ease off. Selecting N gives no drive at all. Releasing the accelerator completely slows the car down. Memory hook: L is the hand, kick-down is the foot.",
+  "fig": "",
+  "sec": 3
+ },
+ "l02-5bb34562": {
+  "more": "An automatic makes the physical work of driving easier and leaves you **more attention for the road** {HB 13}. The gear changes are done for you, with no clutch pedal to work. It changes nothing else about safe driving. Mirror checks are needed in every car, and two hands should be on the wheel whenever the car is moving. The automatic only saves you the gear changes.",
+  "fig": "",
+  "sec": 2
+ },
+ "l02-e9066de3": {
+  "more": "Reading clockwise, the key positions run **LOCK, OFF, ACC, ON, START**, so ON comes straight after ACC {HB 15}. At ACC current flows to the accessories, and at ON it flows to the ignition system. OFF comes before ACC, and START comes after ON, at the far end. Once the engine fires at START, the key springs back to ON by itself when you let go.",
+  "fig": "",
+  "sec": 4
+ },
+ "l02-23d09209": {
+  "more": "At **LOCK**, once the key is out, the steering wheel is locked {HB 15}. Putting the key back in and turning it clockwise frees the steering. OFF is the trap: the engine is off there too, but the steering wheel is free. ACC powers the accessories and does not lock the steering. The key can only be taken out at LOCK, with the engine off.",
+  "fig": "l02-ignition",
+  "sec": 4
+ },
+ "l02-6b132d0a": {
+  "more": "Turn the light switch clockwise. At the first position the **parking, tail, number plate and instrument panel lights** come on {HB 17}. The headlights join them only at the next position, so headlights alone is wrong twice over: wrong position, and the other lights stay on with them. Hazard warning lights have their own switch. From 7.00 pm to 7.00 am the first position is not enough: the headlights must be on.",
+  "fig": "",
+  "sec": 5
+ },
+ "l02-70ea5eee": {
+  "more": "Besides a breakdown, the handbook allows hazard lights **when you stop momentarily at the side of the road** {HB 17}. They turn on all four direction indicator lights together to warn others. Driving through a tunnel is not a use the handbook gives. Overtaking calls for the direction indicator, which tells others which way you wish to go. Hazard lights are for breakdowns and momentary roadside stops.",
+  "fig": "l02-switch-symbols",
+  "sec": 5
+ },
+ "l02-d5819bde": {
+  "more": "The odometer records the **mileage travelled** and keeps a running record {HB 18}. Engine revolutions per minute are meter B, the tachometer, and the speed of the car at this moment is meter A, the speedometer. Meter D, the trip odometer, also counts distance, but it can be reset for one trip. Memory hook: odometer, the road you have covered. Two meters measure distance, one the engine, one the car.",
+  "fig": "",
+  "sec": 6
+ },
+ "l02-3878bd32": {
+  "more": "The **brake warning light** reports on the brake fluid {HB 20}. It comes on when the key is turned to ON and goes off when the handbrake is released. If it stays on after that, the fluid in the reservoir is below the prescribed level, and low brake fluid can lead to an accident. The oil pressure light is about the engine's lubricating oil, and the battery light is about the charging system.",
+  "fig": "l02-warning-lights",
+  "sec": 6
+ },
+ "l02-d5eec347": {
+  "more": "Brake, oil and battery lights all **come on when the key is turned to ON**, and that is normal {HB 20}. The oil pressure and battery lights should then go off once the engine has started. They are meant to light up at ON, so they do not mean both systems have failed. Refusing to start the engine is wrong too, because starting it is how you find out whether they go off. It is a fault only when a light stays on afterwards.",
+  "fig": "l02-warning-lights",
+  "sec": 6
+ },
+ "l02-7885074b": {
+  "more": "Set yourself up in this order: **seat, seat belt, mirrors** {HB 21-22}. Each step depends on the one before. If you fasten the belt and then slide the seat, the belt no longer fits. If you set the mirrors and then move the seat or change your posture, your eyes have moved and the mirrors point at the wrong place. Any order that puts the mirrors or the belt before the seat means doing them again.",
+  "fig": "l02-seating",
+  "sec": 7
+ },
+ "l02-0cb32c2e": {
+  "more": "The false statement is that the belt goes on before the seat. The handbook says the opposite: **the seat belt comes after the seat**, once the seat and your posture are right {HB 21}. Fasten it first, and moving the seat afterwards changes how it fits. Slightly bent arms on the wheel and a headrest level with your ear and eye are both handbook rules, so those statements are true.",
+  "fig": "l02-seating",
+  "sec": 7
+ },
+ "l02-a2abf57d": {
+  "more": "An area beside your car that none of your mirrors shows is a **blind spot** {HB 22}. There is one on the right and one on the left. Hazard zone is not a term the handbook uses for it. Mirror range is the opposite idea: the point is that the area lies outside the range of the mirrors. To check it, turn your head and look over your shoulder before changing lane, overtaking and turning.",
+  "fig": "l02-blind-spots",
+  "sec": 8
+ }
+}

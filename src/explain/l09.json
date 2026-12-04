@@ -1,0 +1,282 @@
+{
+ "l09-55150c1a": {
+  "more": "In reverse the car **responds less sharply to the steering wheel** than when driving forward {HB 6}. Because the response is duller, learners tend to turn the wheel too much, which is oversteering. The direction rule does not change: steer the way you want the car to go, forward or back {HB 7}. Thinking the response is sharper in reverse gets it the wrong way round.",
+  "fig": "l01-steer-reverse",
+  "sec": 2
+ },
+ "l09-b039b46c": {
+  "more": "In reverse the car responds less sharply to the steering wheel, so **learners tend to oversteer**, turning the wheel too much {HB 6}. The usual fault is too much steering, not too little. Steering the opposite way is not the problem either, because the direction rule is the same as going forward: wheel to the left, the car reverses to the left {HB 7}. Begin in a straight line so that you spot mistracking early.",
+  "fig": "l01-steer-reverse",
+  "sec": 2
+ },
+ "l09-6bba0ef1": {
+  "more": "**Steer the way you want the car to go.** Wheel to the right, the car reverses to the right. Wheel to the left, it reverses to the left. It is the same rule as going forward {HB 7}. Turning left would send the car back to the left, and steering certainly matters in reverse. What does change is the response: the car answers less sharply, so do not oversteer {HB 6}.",
+  "fig": "l01-steer-reverse",
+  "sec": 2
+ },
+ "l09-44725170": {
+  "more": "The slow speed comes from the clutch: **release it and press it again repeatedly, with the accelerator slightly pressed**, so that engine power does not reach the driving wheels all the time {HB 63}. The handbook calls this the connecting-and-disconnecting clutch, and the marked answers call it the on-and-off clutch. With the clutch fully up, the engine drives the wheels all the time. Neutral gives you no control over the drive at all. Your notes say half-clutch here, but keep that term for moving off.",
+  "fig": "",
+  "sec": 2
+ },
+ "l09-966bf930": {
+  "more": "**Turn your body to the left and look through the rear windscreen** {HB 63}, so that you look where the car is going. The handbook says not to sit in a forward-driving posture and rely on the rear-view mirror, which is the tempting answer. The side mirrors are used as well during parking, to confirm the clearance from the kerb {HB 64}, but one wing mirror alone shows only a small slice of what is behind you.",
+  "fig": "",
+  "sec": 2
+ },
+ "l09-c45447cc": {
+  "more": "If your view behind is blocked, **seek help from someone who can guide you**. This is the marked answer in the practice bank, and the Basic Theory handbook says the same: get help if your view to the rear is restricted. The Final Theory handbook's reversing pages do not mention it. You chose \"stop and wait until the obstruction clears\" before. Waiting sounds safe, but it does not give you a view. Someone standing outside can see what you cannot and guide you back. The horn does not show you what is there either.",
+  "fig": "",
+  "sec": 2
+ },
+ "l09-ea3debda": {
+  "more": "Reversing round a corner, **a wide gap from the kerb at the start gives a narrow gap at the end** {HB 62}. A narrow gap at the start gives a wide gap at the end. The gap never stays the same, because it flips as the car comes round, so expecting a wide gap to stay wide is the trap. Memory hook: the gap flips. Start wide, finish narrow. Start narrow, finish wide.",
+  "fig": "l09-reverse-corner",
+  "sec": 2
+ },
+ "l09-ddad2770": {
+  "more": "Reversing with the wheel on full lock, the rear goes into the lot and **the front of the car swings out the other way**, into the road where B is passing. So the handbook tells you to check the right-hand side for passing vehicles as you put on full lock {HB 64}. The front swinging out comes from your FTE notes and the practice bank. Thinking only the rear moves is the trap. The kerb at the back of the lot is behind A, not on its right.",
+  "fig": "",
+  "sec": 2
+ },
+ "l09-fc890ecd": {
+  "more": "The handbook's order is **rear-view mirror, signal, left blind spot**, and then you position the car. The mirror comes first so that you know what is behind before you signal. The signal then warns others, and the blind-spot check is the last of the three, just before you pull over to the left. Starting with the signal means signalling without knowing what is behind you.",
+  "fig": "l09-vertical-parking",
+  "sec": 3
+ },
+ "l09-ec52654e": {
+  "more": "Stop about half a vehicle length ahead of the lot and **about 1.5 metres from the kerb**. The vertical lot needs the bigger gap because the whole car has to swing through a quarter turn. About 0.5 m is too close for that swing, and 0.5 to 1 m is the starting gap for parallel parking. About 3 metres is far more than the handbook figure.",
+  "fig": "l09-vertical-parking",
+  "sec": 3
+ },
+ "l09-869e4cf2": {
+  "more": "After the mirror, signal and left blind-spot checks, **stop about half a vehicle length ahead of the lot**, about 1.5 metres from the kerb. You need to be ahead of the lot so that the car can swing in as you reverse. Stopping level with the lot leaves no room for that swing, and two vehicle lengths is much further than the handbook asks.",
+  "fig": "l09-vertical-parking",
+  "sec": 3
+ },
+ "l09-5af6851b": {
+  "more": "The handbook's reference point is **the corner of the kerb or lot lining up with your rear left tyre in the left side mirror**. At that moment you check the right-hand side for a passing vehicle {HB 64} and turn full lock to the left. Waiting until the corner lines up with the front bumper means you have reversed too far past the turning point. The rear kerb of the lot matters only at the end, when you stop before touching it.",
+  "fig": "",
+  "sec": 3
+ },
+ "l09-5d337c06": {
+  "more": "As you put on full left lock, **check the right-hand side for any passing vehicle** {HB 64}. The rear of your car goes into the lot, and the front swings out to the right, into the road. The left blind spot was checked earlier, before you pulled over, so a second look there misses the danger, which is on the right. The speedometer tells you nothing, because you are already at a crawl.",
+  "fig": "l09-front-swing",
+  "sec": 3
+ },
+ "l09-49f23c05": {
+  "more": "Hold full left lock until **the car is about parallel to the kerb, then straighten the wheel** and reverse in a straight line. Use both side mirrors to confirm the clearance from the kerb, and stop before the car touches the kerb at the rear. Straightening as soon as the rear wheels enter the lot is too early, because the car is still at an angle. Straightening only after stopping skips the final straight reverse.",
+  "fig": "l09-vertical-parking",
+  "sec": 3
+ },
+ "l09-dc00a68b": {
+  "more": "Between other parked vehicles the technique is the same, but your guide changes: **when the right corner of the parked car A appears in your left quarter-glass, turn full lock to the left** {HB 65}. That corner takes the place of the kerb corner. The quarter-glass is the small side window at the rear corner of the car. Judging from your front bumper is not the handbook's reference, and neither is waiting until car A disappears from your mirrors.",
+  "fig": "l09-vertical-between-cars",
+  "sec": 3
+ },
+ "l09-98b5c0ba": {
+  "more": "To move out, check for traffic on both sides, then **creep forward until your body is level with the front bumper of the vehicle on your left**, put on full left lock and drive out with care {HB 65}. Turning earlier, when the front wheels have just crossed the line, swings your side into that vehicle. Turning later, after the rear bumper has left the lot, makes a very wide turn, and the handbook says not to make a wide turn.",
+  "fig": "l09-vertical-between-cars",
+  "sec": 3
+ },
+ "l09-a7bac359": {
+  "more": "The directional change is the technique for **making the car face the opposite direction** {HB 66}. You reverse into a side opening on your right, then drive out turning left. Parking alongside the kerb is parallel parking, and moving from one lane to the next is a lane change. Memory hook: right in, left out. Vertical parking is left in, left out.",
+  "fig": "l09-directional-change",
+  "sec": 4
+ },
+ "l09-2a710c63": {
+  "more": "Look around, judge where to stop, and position the car **about in the centre of the lane, as far forward as possible** {HB 66}. Then check that it is safe and reverse slowly with the connecting-and-disconnecting clutch. Tucking in tight against the left kerb is not what the handbook asks for, and you do not start half-way into the opening: the whole point is to reverse into it.",
+  "fig": "l09-directional-change",
+  "sec": 4
+ },
+ "l09-0b278b30": {
+  "more": "Look over your right shoulder, and **once the kerb corner shows in the right rear window, put on full right lock** {HB 66}. At the same time check that the front left of the car has room to swing. The rear left tyre in the left mirror is the cue for vertical parking, on the left. Here the cue is at the rear, seen over your right shoulder, not at your front bumper. Memory hook: right in, left out.",
+  "fig": "l09-directional-change",
+  "sec": 4
+ },
+ "l09-eace5dd6": {
+  "more": "With the wheel turned right, the rear goes right and **the front swings out to the left**. That is the side that could hit the kerb, so the handbook tells you to check the front left for turning space {HB 66}. The rear left is moving away to the right, so it is not the danger. The front right is swinging away from the right, so that side is clear of the swing too.",
+  "fig": "l09-directional-change",
+  "sec": 4
+ },
+ "l09-6df1d63d": {
+  "more": "After stopping just before the rear kerb, drive forward until **the steering wheel is in line with the kerb, then turn full lock to the left** and move slowly out of the opening {HB 66}. When the car is almost parallel to the kerb, straighten up. Turning as soon as the car moves brings its side into the kerb. Waiting until the rear wheels have left the opening is too late and makes a wide exit.",
+  "fig": "l09-directional-change",
+  "sec": 4
+ },
+ "l09-606a393e": {
+  "more": "After the safety checks, stop a short distance ahead of the lot, **parallel to the kerb and 0.5 to 1 metre from it**. About 1.5 metres is the starting gap for vertical parking, which needs more room because the whole car swings through a quarter turn. Two or three metres is far too wide for a parallel lot. The memory hook's numbers: 0.5 to 1 m to start, 0.5 m past the corner to turn, 45 degrees to straighten, 1 m when you leave.",
+  "fig": "l09-parallel-parking",
+  "sec": 5
+ },
+ "l09-f3251167": {
+  "more": "Reverse slowly, and **when the back bumper is about 0.5 metres past the corner of the kerb or lot, turn full lock to the left**. At the same moment check the right-hand side for passing vehicles, cyclists and pedestrians. The front bumper reaching the corner is the cue for full lock right, later on, and 45 degrees is where you straighten. Memory hook: left at the corner, straight at 45 degrees, right when the front bumper reaches the corner.",
+  "fig": "l09-parallel-parking",
+  "sec": 5
+ },
+ "l09-8fd2972b": {
+  "more": "After full lock left, **straighten the wheel when the car is at 45 degrees to the kerb** and keep reversing in a straight line. If you cannot judge the angle, the alternative cue is the left side mirror aimed at the half-way point along the kerb of the lot. At 60 degrees the car has already turned too far, and 30 degrees is not the handbook figure. Memory hook: left at the corner, straight at 45 degrees, right at the front bumper.",
+  "fig": "l09-parallel-parking",
+  "sec": 5
+ },
+ "l09-01311a12": {
+  "more": "At 45 degrees, **straighten the wheel and keep reversing in a straight line**, so that the car slides back along that 45-degree line. Holding full lock left would turn the car far past 45 degrees. Full lock right has to wait until the car is half-way in and the front bumper is in line with the corner. Memory hook: left at the corner, straight at 45 degrees, right when the front bumper reaches the corner.",
+  "fig": "",
+  "sec": 5
+ },
+ "l09-c7b2e3ff": {
+  "more": "The handbook's alternative to judging 45 degrees is that **the left side mirror is aimed at the half-way point along the kerb of the lot**. At that point you straighten the wheel and reverse in a straight line. The cue uses the left mirror, on the kerb side, so the right side mirror is the wrong one. The rear-view mirror showing the rear kerb does not tell you the angle at all.",
+  "fig": "",
+  "sec": 5
+ },
+ "l09-7452d004": {
+  "more": "**When the car is half-way in and the front bumper is in line with the corner, turn full lock to the right.** This brings the front of the car into the lot. The back bumper just past the corner is the earlier cue, for full lock left. Once the car is almost parallel and near the rear kerb, you are turning the wheel quickly back to the left and stopping. Memory hook: left, straight, right.",
+  "fig": "l09-parallel-parking",
+  "sec": 5
+ },
+ "l09-ad58abf4": {
+  "more": "After stopping before the rear kerb, **straighten the wheel while driving forward and stop in the centre of the lot**. Touching the rear kerb is exactly what you avoid: you stop before it, then move forward. Ending up as close to the front kerb as possible is not the target either. The centre of the lot is where the handbook's parking steps finish.",
+  "fig": "l09-parallel-parking",
+  "sec": 5
+ },
+ "l09-906d2cba": {
+  "more": "Moving out of a parallel lot takes three moves: forward steering right, reverse on full left lock, then forward steering right again. As the front bumper clears the front kerb, straighten the wheel and **keep 1 metre from the kerb as you drive out**. Do not make too wide a turn: 2 metres is too wide. And 0.5 metres belongs to parking in, as the distance past the corner before full lock left.",
+  "fig": "l09-parallel-out",
+  "sec": 5
+ },
+ "l09-381f0ed6": {
+  "more": "**The rear wheels cut in.** Turning left, the rear left wheel runs closer to the kerb than the front left wheel, and turning right, the rear right wheel runs closer than the front right {HB 71}. The front wheels steer and the rear wheels just follow, on a tighter line, like a suitcase pulled round a corner. So the two wheels never follow the same path, and it is the rear one, not the front, that runs closer.",
+  "fig": "l09-rear-cut-in",
+  "sec": 6
+ },
+ "l09-21a7e45f": {
+  "more": "Before a left bend, **position the car more to the right** {HB 71}. The rear left wheel always cuts in closer to the kerb than the front left wheel, so starting on the right gives it room to cut in without touching the inside kerb. You chose \"more to the left\" before. Starting on the left puts the rear left wheel onto the kerb, and hugging the inside kerb is worse still. Memory hook: go to the opposite side. Left bend, keep right. Right bend, keep left.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-9134b658": {
+  "more": "Before a right bend, **position the car more to the left** {HB 72}. Turning right, the rear right wheel runs closer to the kerb than the front right wheel, so starting on the left gives it room to cut in. Starting more to the right puts that rear wheel onto the inside kerb, and mounting the kerb is exactly what the positioning is meant to prevent. Memory hook: left bend, keep right. Right bend, keep left.",
+  "fig": "l09-rear-cut-in",
+  "sec": 6
+ },
+ "l09-004af6a7": {
+  "more": "**Turn too early and the rear wheel is obstructed** {HB 73}. The rear wheels always cut inside the front wheels, so if you turn early they reach the inside kerb first. You chose \"the front wheel will be obstructed\" before, but that happens when you turn too late. Turning early does not lock the steering. The fix for both is the same: reverse to your original position and take the turn again. Memory hook: EARly and rEAR share the same three letters, which leaves late for the front.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-0f8a229a": {
+  "more": "**Turn too late and the front wheel is obstructed** {HB 73}, because the front of the car runs out of road. Turning too early is the opposite case, where the rear wheel cuts in and is obstructed. Too late is a mistake just like too early, not a smoother way round. The fix for either is to reverse to your original position and repeat the turn. Memory hook: EARly blocks the rEAR, which leaves late for the front.",
+  "fig": "l09-early-late",
+  "sec": 6
+ },
+ "l09-5713dce3": {
+  "more": "The handbook's fix is to **reverse to your original position and repeat the turn** {HB 73}. Reverse slowly, looking through the rear windscreen for a complete view, keep the shape of the road in mind, and glance to the front now and then to check that you have room to move forward. Driving over the kerb on full lock is what you are trying to avoid, and steering alone cannot clear the kerb.",
+  "fig": "l09-early-late",
+  "sec": 6
+ },
+ "l09-271678b1": {
+  "more": "The on-and-off clutch is used **on a narrow, winding path**: pressing and releasing the clutch repeatedly makes the car creep at very low speed {HB 74}. You picked \"while descending a slope\" twice before. On a descent the clutch stays up, in a low gear, so that the engine brake holds the car, and pressing the clutch would remove the engine brake [[L:l08]]. At cruising speed in 5th the clutch is left alone. The half-clutch at the biting point belongs to moving off uphill.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-b908c999": {
+  "more": "To keep the speed low in a narrow course, **shift down to 2nd or 1st gear** and use the connecting-and-disconnecting clutch technique {HB 74}. 3rd or 4th gear is too high for crawling speed. Neutral with the footbrake gives you no drive and no control. Before you enter, take a good look at the whole course and picture the path your car will take.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-5bfb9a2b": {
+  "more": "Vertical parking means reversing into a lot at right angles to the road, and the circuit layout {HB 116} calls that lot the **perpendicular parking lot**. Vertical and perpendicular parking are the same thing. In the parallel parking lot the car ends up alongside the kerb, which is a different manoeuvre. The S-shaped course is a narrow course, not a parking lot at all.",
+  "fig": "",
+  "sec": 7
+ },
+ "l09-768d81c0": {
+  "more": "The narrow courses are **the crank-shaped course and the S-shaped course**: tight lanes with a kerb on each side, taken with the narrow-course rules. The circuit has five parts {HB 116}. The other three are the parallel parking lot, the perpendicular parking lot and the directional change lot, and none of those is a narrow course.",
+  "fig": "l09-circuit",
+  "sec": 7
+ },
+ "l09-2a061411": {
+  "more": "Turning the car round to face the opposite direction is the **directional change**, done in the directional change lot of the circuit {HB 116}. You reverse into a side opening on your right, then drive out turning left. You drive through the crank-shaped course: you do not turn round in it. The parallel parking lot is for parking alongside the kerb. Memory hook: right in, left out.",
+  "fig": "l09-circuit",
+  "sec": 7
+ },
+ "l09-2060408c": {
+  "more": "**Before you enter, take a good look at the whole course and picture the path your car will take** {HB 74}. Then take it slowly, in 2nd or 1st gear with the on-and-off clutch. Building up speed first is the wrong instinct, because narrow courses are taken at very low speed, and 3rd gear is too high. Knowing where your wheels will go is what keeps the car on course in the bends.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-d4d32a30": {
+  "more": "Perpendicular means **at right angles**. Vertical parking is reversing into a lot that is at right angles to the road, and the circuit layout calls that lot a perpendicular parking lot. A car parked parallel to the kerb, with its side alongside it, is in a parallel parking lot. 45 degrees is only a passing stage in parallel parking, where you straighten the wheel on the way in.",
+  "fig": "l09-circuit",
+  "sec": 7
+ },
+ "l09-e4b8646b": {
+  "more": "To creep along a narrow, winding path, use **the on-and-off clutch technique in a low gear**: press and release the clutch repeatedly so that the engine drives the wheels only in short bursts, in 2nd or 1st {HB 74}. The engine brake with the clutch up is for descents, and 4th gear is far too high for creeping. Free-wheeling in neutral gives you no control over the speed at all. Keep the three apart: narrow path, on-and-off clutch. Uphill start, half-clutch. Descent, engine brake with the clutch up.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-63ad9c16": {
+  "more": "A blocked **rear wheel means you turned too early** {HB 73}. The rear wheels always cut inside the front wheels, so an early turn brings the rear wheel onto the inside kerb first. Turning too late is the opposite case: the front wheel is obstructed. Speed is not what puts the rear wheel on the kerb. The fix is the same either way: stop, reverse to your original position, reposition and take the bend again. Memory hook: EARly blocks the rEAR.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-6ad769f7": {
+  "more": "Starting more to the left is correct **before a right bend** {HB 72}. Turning right, the rear right wheel cuts in closer to the kerb than the front right, so starting on the left gives it room. For a left bend it is the mirror image: start more to the right {HB 71}. So the side always depends on which way the bend goes. Memory hook: go to the opposite side. Left bend, keep right. Right bend, keep left.",
+  "fig": "l09-rear-cut-in",
+  "sec": 6
+ },
+ "l09-5eeb060e": {
+  "more": "When something hides everything behind you, **ask someone to guide you**. Seeking help when your view is blocked is the practice bank's marked answer, and the Basic Theory handbook also says to get help if your view to the rear is restricted. Waiting in the car until the van drives away does not give you a view, and the van may be there for hours. Reversing quickly to get it over with breaks the basic rule: always reverse very slowly {HB 63}.",
+  "fig": "",
+  "sec": 2
+ },
+ "l09-cf468897": {
+  "more": "Reversing round a corner, **a narrow gap from the kerb at the start gives a wide gap at the end** {HB 62}. A wide gap at the start gives a narrow one. The car does not end up touching the kerb, because the handbook says the resulting gap will be wide. Memory hook: the gap flips. Start wide, finish narrow. Start narrow, finish wide.",
+  "fig": "l09-reverse-corner",
+  "sec": 2
+ },
+ "l09-1d14131d": {
+  "more": "To reverse into a tight opening **you need to know where all the wheels are**, so picture all four from the driver's seat {HB 63}. The front bumper alone is not enough: all the wheels matter, the rear ones most of all. Engine speed tells you nothing about where the car is either. Begin in a straight line, then practise set courses with poles until you know how the steering and the car's path are related.",
+  "fig": "",
+  "sec": 2
+ },
+ "l09-a8f7c526": {
+  "more": "A good drill is to **reverse from a slanted position and get the car straight in as short a distance as possible** {HB 62}. It teaches how the steering and the car's path are related. Reversing fast in a straight line breaks the basic rule, because reversing is always done very slowly. One hand on the wheel while watching the rear-view mirror is wrong too: the handbook says not to rely on the rear-view mirror.",
+  "fig": "",
+  "sec": 2
+ },
+ "l09-3c1fc2ed": {
+  "more": "**Begin in a straight line**, because that lets you spot mistracking early and correct it {HB 62}. Mistracking is the car wandering off the straight line you meant it to follow. Then practise set courses, with poles, until you know how the steering and the car's path are related. Steering is needed in reverse, and it is harder than going forward. Reversing round a corner is allowed: it simply comes later in your practice.",
+  "fig": "",
+  "sec": 2
+ },
+ "l09-d67fefb5": {
+  "more": "The handbook says **do not make a wide turn** when moving out of a vertical lot {HB 65}, so the advice to turn as wide as you can is the false one. The rest of the drill is true. Check for traffic on both sides first, creep forward until your body is level with the front bumper of the vehicle on your left, then put on full left lock and drive out with care.",
+  "fig": "l09-vertical-between-cars",
+  "sec": 3
+ },
+ "l09-62d66c02": {
+  "more": "Reversing into a parallel lot, the order is **full lock left, straight, full lock right**. Turn left when the back bumper is about 0.5 metres past the corner, straighten at 45 degrees, and turn right when the car is half-way in with the front bumper in line with the corner. Starting with full lock right would steer the rear of the car away from the kerb, and the straight reverse always comes between the two locks. Memory hook: left, straight, right.",
+  "fig": "l09-parallel-parking",
+  "sec": 5
+ },
+ "l09-aaef39cb": {
+  "more": "Along the roadside between parked vehicles you park the same way, treating **the back bumper of the vehicle in front (X) as the corner of the front kerb** {HB 69}, and using the front bumper of the vehicle behind (Y) as your guide. So the vehicle in front marks the front end of your space, not its middle. The rear limit is the vehicle behind you, not the one in front.",
+  "fig": "",
+  "sec": 5
+ },
+ "l09-1f57efa2": {
+  "more": "At a sharp bend the body of the car seems to stick out well outside the course when you look from the driver's seat. **As long as you know where the front wheels are and can picture the path, the car stays on course** {HB 72}. Steering away until the body looks inside would send the wheels off the course on the other side. Speeding up is wrong too, because narrow courses are taken at very low speed.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-d36e811a": {
+  "more": "When you reverse to correct a bad turn, look through the rear windscreen for a complete view and keep the shape of the road in mind, but **glance to the front from time to time to check that you have enough space to move forward** {HB 73}. Once there is room, you can take the turn again. Your speed is a crawl, so the glance is not for the speedometer, and the gear does not change while you reverse.",
+  "fig": "",
+  "sec": 6
+ },
+ "l09-320a36f6": {
+  "more": "**Vertical parking starts about 1.5 m from the kerb**, half a vehicle length ahead of the lot. The vertical lot needs the bigger gap because the whole car has to swing through a quarter turn. Parallel parking starts 0.5 to 1 m from the kerb, and when driving out of a parallel lot you keep 1 m from the kerb. Mixing up the two starting gaps is the trap the lesson warns about.",
+  "fig": "l09-vertical-parking",
+  "sec": 3
+ }
+}

@@ -1,0 +1,397 @@
+{
+ "l04-cab627be": {
+  "more": "You judge your speed from **three things**: the sound of the engine, the scenery moving past, and an occasional glance at the speedometer {HB 29}. The position of the gear lever is not one of them, because the lever tells you which gear you are in, not how fast you are going. Knowing your speed is what lets you pick the right gear.",
+  "fig": "",
+  "sec": 2
+ },
+ "l04-c386547c": {
+  "more": "Use the speedometer with **an occasional glance** {HB 29}. It is one of three clues to your speed, with the sound of the engine and the scenery moving past, and those two do most of the work. Watching it continuously while changing gear is wrong: your eyes belong on the road. Ignoring it altogether is wrong too, because the handbook includes the occasional glance.",
+  "fig": "",
+  "sec": 2
+ },
+ "l04-384d3a1f": {
+  "more": "**1st gear** is for moving off from rest, for steep slopes and for very slow driving {HB 8}. It has the lowest speed range, about 10 to 20 km/h, and the most pull. 2nd gear is the tempting answer, but it is for low speeds once the car is already rolling, and for sharp corners. 3rd gear is for bends and gentle slopes. Hook: 1st is the weightlifter, huge pull and no speed.",
+  "fig": "l01-gear-ranges",
+  "sec": 2
+ },
+ "l04-db15a2fb": {
+  "more": "The handbook gives **3rd gear for negotiating bends and driving on low-gradient slopes** {HB 8}. Its range is roughly 30 to 45 km/h. Moving off and steep slopes is the tempting wrong answer, but that describes 1st gear. Cruising above 70 km/h is 5th gear, the overdrive. Steeper or tighter work needs a lower gear: 2nd is for sharp corners and steep slopes.",
+  "fig": "l01-gear-ranges",
+  "sec": 2
+ },
+ "l04-7db1eb94": {
+  "more": "5th gear, the overdrive, is for cruising **above 70 km/h**, on cars that have it {HB 8}. 40 km/h is the tempting wrong figure: 40 km/h and upwards is the range of 4th gear. 50 is not the overdrive figure either, although the change-up chart does show the change into 5th at about 50 to 65 km/h {HB 29}. A question on what speed 5th is for wants above 70.",
+  "fig": "l01-gear-ranges",
+  "sec": 2
+ },
+ "l04-c5903f39": {
+  "more": "At 80 km/h you use **4th or 5th gear**. Both are cruising gears: 4th runs from 40 km/h upwards, and 5th is for cruising above 70 km/h, so 80 fits either {HB 8}. 2nd or 3rd is wrong, because those gears run out well below 80 km/h. 3rd covers only roughly 30 to 45 km/h, so 3rd alone is wrong too.",
+  "fig": "l01-gear-ranges",
+  "sec": 2
+ },
+ "l04-8dcc5097": {
+  "more": "**Low gear means high torque and low speed**: lots of pull, little speed. A higher gear is the opposite, lots of speed and little pull, so the reversed answer describes a higher gear. No gear gives both, which is why a car has several. Hook: 1st is the weightlifter, huge pull and no speed; 5th is the sprinter, all speed and no pull.",
+  "fig": "",
+  "sec": 2
+ },
+ "l04-f6a0ed5c": {
+  "more": "**1st gear gives the most pulling power (torque).** That is why it is used for moving off from rest and for steep slopes {HB 8}. The lower the gear, the more the pull: 3rd has less than 1st or 2nd, and 5th has the least of all. Hook: 1st is the weightlifter, huge pull and no speed, and it also holds the car back the hardest.",
+  "fig": "",
+  "sec": 2
+ },
+ "l04-e66026b6": {
+  "more": "An engine knocking sound means **the car is going too slowly for the gear in use**. The speed has fallen below what 4th gear can handle, and the handbook's cure for a speed below the gear's range is to change down {HB 30}. Too fast for the gear is the tempting reversal, but the notes give the opposite. A released handbrake is simply normal when driving.",
+  "fig": "",
+  "sec": 2
+ },
+ "l04-f9e9821d": {
+  "more": "**Down quickly, up slowly.** Pressing the clutch down quickly cuts the engine off from the wheels cleanly, so the change takes no longer than it must. Letting it up slowly lets the engine pick the wheels up smoothly. A clutch let go suddenly is what makes a car jump and jerk {HB 27}. The tempting answer, quick both ways, gets the press right but the release wrong. In practice the clutch comes up half-way then slowly into 2nd, and in one smooth motion into 3rd and above.",
+  "fig": "l04-acg",
+  "sec": 3
+ },
+ "l04-c6320d10": {
+  "more": "The quick press is right; **the sudden release is wrong**. The rule is depress quickly and release slowly. Down quickly cuts the engine off cleanly. Up slowly lets the engine pick the wheels up smoothly, and a clutch let go suddenly is the handbook's cause of a car that jumps and jerks {HB 27}. Calling both movements correct misses the release. The handbook describes the release as half-way then slowly into 2nd, one smooth motion into 3rd and above, and gently when changing down.",
+  "fig": "l04-acg",
+  "sec": 3
+ },
+ "l04-b1aac4dd": {
+  "more": "The order is **ACG: release the Accelerator, depress the Clutch, engage the new Gear**. In the handbook the accelerator comes off at the same moment as the clutch goes down {HB 29}. Releasing the accelerator after the change is the tempting mistake: it should come off as the clutch goes down. Moving the lever before the clutch is down is wrong, because the clutch must be fully depressed while the lever moves {HB 8}.",
+  "fig": "",
+  "sec": 3
+ },
+ "l04-41c1144c": {
+  "more": "For every change, **the clutch goes down and the accelerator comes off at the same time** {HB 29}. The accelerator is released for a moment whenever the clutch is pressed to engage a gear {HB 10}. Keeping the accelerator pressed while the clutch goes down is the tempting mistake. The brake has no part in changing up. Then the lever moves to 3rd and the clutch comes up in one continuous motion.",
+  "fig": "l04-acg",
+  "sec": 3
+ },
+ "l04-6966fbe2": {
+  "more": "In 1st gear you accelerate evenly to **about 15–20 km/h**, then change to 2nd {HB 29}. The three change-up speeds come as pairs five apart: 15–20 for 1st, 30–35 for 2nd, 40–45 for 3rd. The distractors are the neighbouring pairs, so 30–35 here is the change-up speed for 2nd gear. 5–10 km/h is barely above walking speed.",
+  "fig": "",
+  "sec": 3
+ },
+ "l04-c3a7885f": {
+  "more": "In 2nd gear you accelerate evenly to **about 30–35 km/h**, then change to 3rd {HB 29}. The change-up speeds are 15–20, 30–35 and 40–45, and the distractors are the neighbours: 40–45 is the figure for 3rd gear. 20–25 is not the handbook's figure for 2nd. Notice the gaps: 15 between the first two pairs, only 10 between the next two.",
+  "fig": "l04-gear-speed-chart",
+  "sec": 3
+ },
+ "l04-174d6237": {
+  "more": "In 3rd gear you accelerate evenly to **about 40–45 km/h**, then change to 4th {HB 29}. The pairs run 15–20, 30–35, 40–45. 30–35 is the tempting neighbour, but that is the figure for 2nd gear. 50–55 is not the handbook's figure for 3rd. From 3rd upwards the clutch comes up in one continuous motion while you press the accelerator.",
+  "fig": "l04-gear-speed-chart",
+  "sec": 3
+ },
+ "l04-35e9262e": {
+  "more": "Into 3rd, the clutch is released **continuously, in one motion**, while you press the accelerator {HB 29}. The same goes for 4th and 5th. The half-way pause belongs to the lower gears: half-way then further into 1st, half-way then slowly into 2nd. A sudden release is never right, because it makes the car jerk. After the change, accelerate evenly to about 40–45 km/h.",
+  "fig": "",
+  "sec": 3
+ },
+ "l04-e1b506f2": {
+  "more": "The clutch comes up **half-way, then slowly the rest** on the change from 1st to 2nd {HB 29}. From 3rd upwards it is released in one continuous motion, so 3rd to 4th and 4th to 5th are wrong: both follow the 3rd gear procedure. After the change into 2nd you accelerate evenly to about 30–35 km/h.",
+  "fig": "",
+  "sec": 3
+ },
+ "l04-dbc35c25": {
+  "more": "After the last change your left foot has nothing more to do, so it **rests on the floorboard**, not on the clutch pedal {HB 12}. It is the same rule as after any use of the clutch: the foot goes back on the floorboard immediately. Staying lightly on the pedal, ready for the next change, is the tempting answer, but a foot resting on the pedal is not the rule. Covering the brake is wrong too, because the brake belongs to the right foot.",
+  "fig": "l03-clutch-foot",
+  "sec": 3
+ },
+ "l04-fcc5a1f4": {
+  "more": "At about 32 km/h in 2nd you are inside **the 30–35 km/h change-up band for 2nd gear**, so you change up to 3rd {HB 29}. Staying in 2nd until 45 km/h is wrong: 40–45 km/h is where 3rd gear hands over to 4th. Changing down to 1st makes no sense, since 1st gear runs out at 15–20 km/h. The amber bands in the chart mark the change-up speeds.",
+  "fig": "",
+  "sec": 3
+ },
+ "l04-9d4ea146": {
+  "more": "While you change gear, **keep your eyes on the road ahead**. Your hand finds the lever and your feet find the pedals by feel. Learners are tempted to look down at the lever, the pedals and their feet, but it is dangerous to take your eyes off the road even for a moment, and the habit is hard to correct once formed {HB 29}. Only an occasional glance at the speedometer is needed, never a stare throughout the change.",
+  "fig": "",
+  "sec": 4
+ },
+ "l04-974c81b1": {
+  "more": "The handbook's reason is plain: **it is dangerous to take your eyes off the road, even for a moment** {HB 29}. It adds that once the habit of looking down forms, it is hard to correct. Changing gear keeps your hand and both feet busy, which is why learners are tempted. A slower or less accurate change is not the concern, and where you look has no effect on the clutch.",
+  "fig": "",
+  "sec": 4
+ },
+ "l04-fc7ab897": {
+  "more": "The false statement is the one that excuses a quick look. The handbook says **it is dangerous to take your eyes off the road, even for a moment** {HB 29}, and makes no exception for learners. Gear changing does keep your hand and feet busy, and looking down is a habit that is hard to correct once it forms: both of those statements are true.",
+  "fig": "",
+  "sec": 4
+ },
+ "l04-a24e3cc1": {
+  "more": "If traffic will not let you reach the speed for the next gear, **control the accelerator, adjust your speed to the traffic, and change up when conditions permit** {HB 30}. Changing up anyway is the tempting mistake: a gear that is too high for the speed leaves the engine labouring. Moving closer to the vehicle in front is unsafe and does not help. Stuck behind a slow lorry in 2nd, you stay in 2nd and take 3rd when the road opens up.",
+  "fig": "",
+  "sec": 4
+ },
+ "l04-e2a1c57a": {
+  "more": "Change down **when your speed falls below the speed range** of the gear you are in {HB 30}. Normally you go to the next lower gear, 4th to 3rd or 3rd to 2nd. Lifting off the accelerator does not by itself call for a lower gear. Waiting until the car has stopped is wrong too: changing down is done while the car is still moving. An engine knocking sound is the signal that the speed is too low for the gear.",
+  "fig": "",
+  "sec": 5
+ },
+ "l04-06b73c5e": {
+  "more": "Changing down starts like changing up: **release the accelerator and, at the same time, press the clutch** {HB 30}. Step 2 is moving the lever to the next lower gear, and step 3 is releasing the clutch gently while pressing the accelerator to suit the speed. Moving the lever first is wrong, because it cannot move until the clutch is down. Pressing the accelerator with the clutch is wrong too: the accelerator comes off.",
+  "fig": "l04-acg",
+  "sec": 5
+ },
+ "l04-aa03b60c": {
+  "more": "After selecting the lower gear, **release the clutch gently while pressing the accelerator to suit the speed of the car** {HB 30}. A gentle release avoids a jolt. A sudden release with your foot off the accelerator is the tempting wrong answer: in a lower gear it gives a sharp jolt. Keeping the clutch down until the car stops is wrong as well, because that means free-wheeling.",
+  "fig": "",
+  "sec": 5
+ },
+ "l04-23ca2b4d": {
+  "more": "If the car is slowing almost to a stop, the handbook says **engage 1st gear** {HB 30}. 1st has the lowest speed range and the most pull, so it is the gear that fits a car that is barely moving. 3rd is far too high for that speed. Staying in 4th is wrong too: 4th has no pull at that speed and the engine would stall.",
+  "fig": "",
+  "sec": 5
+ },
+ "l04-e6db3319": {
+  "more": "When your speed drops drastically, the next lower gear may not have the power to keep the car going smoothly, so you **skip a gear** {HB 30}. The handbook's example from 4th is straight to 2nd. 5th is changing up, the opposite of what is needed. Neutral leaves the car free-wheeling with no drive. Say you were at 55 km/h in 4th and drop to 20: 3rd is still too high, so 2nd is the gear that fits.",
+  "fig": "",
+  "sec": 5
+ },
+ "l04-d211b9e5": {
+  "more": "The handbook's two skip examples are **4th to 2nd, and 3rd to 1st** {HB 30}. You skip a gear when the speed has dropped drastically, because the next lower gear may not have enough power to keep the car going smoothly. 4th is a higher gear, with even less power at low speed. Reverse is only for moving backwards.",
+  "fig": "",
+  "sec": 5
+ },
+ "l04-bba21360": {
+  "more": "A gear only pulls well inside its own speed range. If your speed has dropped drastically, **the next lower gear may not have enough power** to keep the car going smoothly {HB 30}, so you skip to the one that fits: 4th to 2nd, or 3rd to 1st. Clutch wear is not the reason given. The gearbox can select the next lower gear; that gear would simply be too high for the new speed.",
+  "fig": "",
+  "sec": 5
+ },
+ "l04-0f72ef5e": {
+  "more": "For a bend, the change to a lower gear is made **on the approach, before you enter it** {HB 35}. Speed and gear are sorted out before the steering begins. Changing half-way round is the tempting mistake: pressing the clutch in the bend takes away the engine's hold on the wheels. After the bend you change up, not down. Bends are covered fully in [[L:l05]].",
+  "fig": "",
+  "sec": 5
+ },
+ "l04-2d33085c": {
+  "more": "You do **not react instantly** to what you see: you first have to analyse it and decide what to do {HB 30}. Seeing is only the first of three steps, perceive, decide, react, and all three take time. A built-in delay in the brake pedal is the tempting wrong idea, but the delay is in the driver, not the pedal. The engine brake has nothing to do with reaction.",
+  "fig": "start-chain",
+  "sec": 6
+ },
+ "l04-269929a4": {
+  "more": "The order is **perceive, decide, react**: you see it, choose what to do, then act {HB 30}. You cannot react to something you have not yet noticed, and deciding comes after perceiving. Hook: PDR. All three take time, and at speed time is distance, so keep your speed at a level that leaves enough time for each step as the traffic changes.",
+  "fig": "start-chain",
+  "sec": 6
+ },
+ "l04-17291f33": {
+  "more": "Always keep **your speed** at a level that gives you enough time to perceive, decide and react as the traffic changes {HB 30}. All three steps take time, and at speed time is distance. The only thing you control is the speed, so that is the thing you adjust. The seat is set before you drive. Headlights help you see, but the handbook's answer here is speed.",
+  "fig": "",
+  "sec": 6
+ },
+ "l04-d2f9e405": {
+  "more": "In the handbook's pedestrian example, the first analysis is that something is ahead but you cannot tell what. Your first action is to **release the accelerator** {HB 30-31}, so you begin to lose speed while you work it out. Braking as hard as you can is the over-reaction, since nothing yet calls for an emergency stop. Keeping your speed until you can identify it uses up the time you need to decide.",
+  "fig": "l04-perceive",
+  "sec": 6
+ },
+ "l04-9235a15e": {
+  "more": "At the second analysis it appears to be a pedestrian who may cross, so you had better slow down: **place your right foot on the brake pedal** {HB 30-31}. You are now ready to slow down or stop. Sounding the horn and holding your speed is wrong, because the example has you preparing to brake, not warning and pressing on. Changing up to pass quickly is the reckless choice.",
+  "fig": "l04-perceive",
+  "sec": 6
+ },
+ "l04-ea6b7ed3": {
+  "more": "At the third analysis the pedestrian is crossing. You **give way and reduce your speed further**, and if necessary stop or change course, taking care not to frighten him or her {HB 30-31}. Flashing your headlights so that the pedestrian hurries is wrong, because it would frighten the pedestrian. Steering round in front without slowing is wrong too: you give way and slow down first.",
+  "fig": "l04-perceive",
+  "sec": 6
+ },
+ "l04-087cb741": {
+  "more": "In the handbook, **top gear means 4th or 5th** {HB 31}. Those are the cruising gears: 4th from 40 km/h upwards and 5th above 70 km/h. 1st is the lowest gear, the opposite end of the range. Any gear above 2nd is too loose, because 3rd is for bends and gentle slopes, and the handbook names only 4th or 5th.",
+  "fig": "",
+  "sec": 7
+ },
+ "l04-44e4137b": {
+  "more": "To stop smoothly from top gear, first **look ahead for a safe place to stop** {HB 31}. Then check the rear-view mirror, signal, check your blind spot, and pull over when it is safe. Signalling left at once is the tempting answer, but the signal comes after the mirror check. The clutch comes at the very end, when the car is about to stop.",
+  "fig": "l04-stop-top-gear",
+  "sec": 7
+ },
+ "l04-0aa57f66": {
+  "more": "After the mirror and the signal you **check your blind spot**, and only when it is safe do you pull over {HB 31}. The full order is look ahead for a safe place, mirror, signal, blind spot, pull over, then brake firmly at first and lighter near the stop. Pulling over at once is wrong because the blind spot has not been checked. There is no reason to change up when stopping.",
+  "fig": "l04-stop-top-gear",
+  "sec": 7
+ },
+ "l04-e7ef3e59": {
+  "more": "**Correct braking is early and hard, then the pressure is reduced gradually** {HB 32}. The car loses most of its speed early and settles gently. Late and hard, then increasing further, is the incorrect method in the handbook's table. Both methods press hard, so hard does not separate them: what does is early against late at the start, and reduce against increase at the end. Late and light will not stop the car in time.",
+  "fig": "",
+  "sec": 7
+ },
+ "l04-2a3e7585": {
+  "more": "Brake so that the pressure is **greater at the start and lighter as the car nears its stopping place** {HB 31}. The brake pedal is described the same way: firm in the initial stage, then gradually reducing {HB 10}. Greater at the end is the tempting wrong answer, but building pressure to the end is the incorrect method. The same throughout is wrong too, because the handbook asks for firm first and less later.",
+  "fig": "l04-braking-curve",
+  "sec": 7
+ },
+ "l04-50a81b3e": {
+  "more": "Incorrect braking is **late, hard, then increase the pressure further** {HB 32}, so pressing harder as you approach the stop is its final step. Both the correct and the incorrect method press hard, which is why a wrong option often reads well until its last words. Depressing the pedal early is the first step of the correct method, and reducing the pressure gradually is its final step.",
+  "fig": "",
+  "sec": 7
+ },
+ "l04-d489f11d": {
+  "more": "**Brake fade happens when the brakes overheat** {HB 83}. Hot brakes lose their grip. That is why the footbrake used alone over a long downhill stretch is a problem, and why the engine brake helps: with it, the brake linings will not fade. Cold brakes are not the problem. Pressing the clutch too late stalls the engine; it has nothing to do with brake fade.",
+  "fig": "l08-brake-fade",
+  "sec": 7
+ },
+ "l04-4739852f": {
+  "more": "Your FTE notes say **ABS is effective only when you brake firmly**. That is the answer in the FTE question bank. The Final Theory handbook itself does not discuss ABS, so this one comes from the notes, not the handbook. Very light braking does not bring ABS into play. Pressing the clutch before the brake is wrong as well, because the clutch has nothing to do with ABS.",
+  "fig": "",
+  "sec": 7
+ },
+ "l04-3e8adb8c": {
+  "more": "The handbook's list of controls gives **the accelerator for regulating speed** and the brake pedal for reducing speed or stopping {HB 5}. One line in your notes says the brake pedal regulates speed, but the handbook says otherwise, so the FTT answer is the accelerator. The clutch is wrong: it transmits or disconnects engine power. The handbrake keeps the vehicle stationary.",
+  "fig": "l01-controls",
+  "sec": 2
+ },
+ "l04-2cd88d65": {
+  "more": "The engine brake is the braking effect you get when **you take your foot off the accelerator while moving in gear** {HB 32}. The engine revolutions fall and hold the wheels back. Pressing the clutch is the tempting wrong answer, but that removes the effect, because the engine is cut off from the wheels. The handbrake is not for slowing a moving car except in an emergency such as a failed footbrake.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l04-0393580c": {
+  "more": "When you lift off the accelerator in gear, **the engine revolutions fall**, and this produces a braking effect on the wheels: the engine brake {HB 32}. Releasing the accelerator cuts the fuel supply, so the revolutions cannot rise. They do not stay the same either, because the accelerator controls the engine speed and releasing it changes it.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l04-7407e053": {
+  "more": "The engine brake is **no longer effective when the clutch pedal is depressed** {HB 33}. The engine is cut off from the wheels, so it cannot hold them back. This single fact sits behind several FTT questions: braking is more effective with the gear engaged, free-wheeling is wrong because there is no engine braking, and the on-and-off clutch is not for a downhill slope ([[L:l03]]). A lower gear makes the engine brake stronger, and the footbrake works with it rather than cancelling it.",
+  "fig": "",
+  "sec": 8
+ },
+ "l04-09a510ea": {
+  "more": "Braking is more effective **with the gear engaged** {HB 33}. It is the first advantage in the handbook's list: the engine brake and the footbrake work together. With the clutch depressed, picked twice before, the engine brake is switched off and the footbrake is on its own. Pressing the clutch does not help the brakes; it takes help away. Neutral is wrong for the same reason, because it also cuts off the engine brake.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l04-ec9ced5a": {
+  "more": "His braking is **less effective**. Pressing the clutch has cut off the engine brake, so only the footbrake is slowing the car {HB 33}. The engine brake is meant to work together with the footbrake, and more effective braking is its first listed advantage. More effective is the tempting wrong answer, but cutting the engine off takes its help away. Exactly the same is wrong too: he has thrown away the engine's share of the braking.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l04-7808972a": {
+  "more": "One of the engine brake's three listed advantages is that **the vehicle is unlikely to skid when braking** {HB 33}. The rest of the list is more effective braking together with the footbrake, and brake linings that will not fade on a long steep slope. Keeping the clutch down is no advantage, because it removes the engine brake. The footbrake is still needed: the engine brake works with it, not instead of it.",
+  "fig": "",
+  "sec": 8
+ },
+ "l04-b717d932": {
+  "more": "Down a long steep slope the engine brake means **the brake linings will not fade** {HB 33}. The footbrake used alone over a long downhill stretch will overheat and fade {HB 83}, and hot brakes lose their grip. The answer picked before, that the engine is more durable than the brake linings, misses the point: it is about heat in the brakes, not which part lasts longer. Going down faster is wrong too, because the aim is to control the speed. Full slope rules are in [[L:l08]].",
+  "fig": "l08-brake-fade",
+  "sec": 8
+ },
+ "l04-3ec7c9c5": {
+  "more": "The engine brake's **three advantages** are more effective braking together with the footbrake, a vehicle unlikely to skid when braking, and brake linings that will not fade on a long steep slope {HB 33}. Shortening a gear change is not among them: the engine brake has nothing to do with how fast you change gear. More effective braking and linings that do not fade are both on the list, which is why they are wrong here.",
+  "fig": "",
+  "sec": 8
+ },
+ "l04-e19894e3": {
+  "more": "In the brake-failure drill you change down quickly to a lower gear, preferably 2nd, and **release the clutch** so that the engine brake slows the car {HB 106}. No clutch up, no engine brake. Keeping the clutch fully depressed is the tempting mistake: with the clutch down there is no engine brake. Shifting into neutral is wrong as well, because it cuts the engine off from the wheels. More in [[L:l14]].",
+  "fig": "l14-brake-failure",
+  "sec": 8
+ },
+ "l04-0da36956": {
+  "more": "**The lower the gear, the more effective the engine brake** {HB 33}. 1st holds the car back hardest and 5th hardly at all. Hook: 1st is the weightlifter, and the weightlifter also holds the car back the hardest. The higher-gear answer is the reverse. The gear does make a difference: the effect changes with every gear, which is why you pick a low gear to control your speed going downhill.",
+  "fig": "",
+  "sec": 9
+ },
+ "l04-713af05a": {
+  "more": "3rd gear gives a **weaker** engine brake than 2nd, because the lower the gear, the more effective the engine brake {HB 33}. 3rd is the higher gear, so it holds the car back less. Stronger is the tempting reversal. They are not the same either, since each gear gives a different amount. Read the stem for less or more before you look at the options.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 9
+ },
+ "l04-8a80bce1": {
+  "more": "Page 33 gives **3rd gear for a gradual slope** {HB 33}, 2nd for a steep slope, and 1st with the footbrake for a short and steep slope. A gentle slope needs only a moderate engine brake. 1st is the tempting wrong choice, but with the footbrake it is for a short steep slope. 5th gives almost no engine brake. Page 83 gives pairs instead, 3rd or 2nd on a low hill, but the idea is the same: the steeper the slope, the lower the gear.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 9
+ },
+ "l04-f0c62ab4": {
+  "more": "Page 33 gives **2nd gear for a steep slope** {HB 33}: steeper slope, lower gear. 3rd is the tempting neighbour, but that is for a gradual slope. 4th gives little engine brake. For a slope that is short as well as steep, the handbook goes lower still, to 1st gear together with the footbrake. Page 83 gives 2nd or 1st on a steep hill, which agrees.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 9
+ },
+ "l04-ca5b71c2": {
+  "more": "On a short and steep slope, use **1st gear together with the footbrake** {HB 33}. That gives the strongest engine brake, with the footbrake helping. 1st gear with the clutch held down is the trap: with the clutch down the engine brake is lost, so the low gear does nothing. 3rd gear with no footbrake is for a gradual slope. The steeper the slope, the lower the gear.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 9
+ },
+ "l04-9236f61a": {
+  "more": "Of these gears, **2nd needs the least effort on the brake pedal**, because it has the strongest engine brake to help you. The lower the gear, the more effective the engine brake {HB 33}. 3rd gives less engine brake than 2nd, and 4th gives less still, so the footbrake has to work harder in both. Read the stem for least or most before you look at the options.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 9
+ },
+ "l04-d599ef02": {
+  "more": "**4th gear needs the most effort on the brake pedal.** A high gear gives little engine brake, so the footbrake does nearly all the work {HB 33}. 2nd gives a strong engine brake and 1st the strongest of all, so both need less effort. The practice bank turns the engine brake rule into braking effort: less in 2nd, more in 4th. Read the stem for most or least first.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 9
+ },
+ "l04-c0cdeeeb": {
+  "more": "Going down a slope in a low gear, braking is assisted by **the front and rear brakes and the engine brake**. Hook: FRE, the footbrake on all the wheels plus the engine. The engine brake only is wrong, because the footbrake is still used when necessary. The handbrake and the clutch is the trap: the handbrake holds a stationary car and plays no part in normal braking on the move, and pressing the clutch removes the engine brake.",
+  "fig": "",
+  "sec": 9
+ },
+ "l04-63d0efc9": {
+  "more": "**Quickly down, slowly up.** Down quickly cuts the engine off cleanly, so the change takes no longer than it must. Up slowly lets the engine pick the wheels up smoothly. A quick release is the tempting answer, but a clutch let go suddenly is the handbook's cause of a car that jumps and jerks {HB 27}. A slow press is wrong too: it drags the change out. The exact phrase is the question bank's summary; the handbook itself describes the slow, smooth release.",
+  "fig": "l04-acg",
+  "sec": 3
+ },
+ "l04-c302c76c": {
+  "more": "Braking is **more effective with a gear engaged** than with the clutch depressed {HB 33}, because the engine brake helps the footbrake only while the clutch is up. That is the first of the engine brake's three advantages. With the clutch depressed, the engine's share of the braking is gone and the footbrake works alone. Neutral cuts off the engine brake as well, so braking in neutral is not equally effective.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l04-4789e845": {
+  "more": "Pressing the clutch has **switched off the engine brake** {HB 33}. With the clutch down the car is free-wheeling and will gather speed, which is exactly what you do not want downhill. The gear lever position does not matter once the clutch is down, so having 2nd selected changes nothing. Pressing the clutch can never make the engine brake stronger. Downhill the clutch stays up so that the low gear can hold the car back.",
+  "fig": "l04-clutch-link",
+  "sec": 8
+ },
+ "l04-6a8b6b8e": {
+  "more": "The three clues are **the sound of the engine, the scenery moving past, and an occasional glance at the speedometer** {HB 29}. Knowing your speed is what lets you choose the right gear. The vibration of the gear lever is not one of the three. The speed of the car behind is wrong too: another car's speed tells you nothing reliable about your own.",
+  "fig": "",
+  "sec": 2
+ },
+ "l04-c68efdfc": {
+  "more": "The change-up speeds are **1st to about 15–20 km/h, 2nd to about 30–35, and 3rd to about 40–45** {HB 29}. So only 2nd matches 30–35. The distractors attach the same 30–35 to the neighbouring gears: 1st is taken only to about 15–20, and 3rd on to about 40–45. Each pair is five apart, with a gap of 15 between the first two and only 10 between the next two.",
+  "fig": "l04-gear-speed-chart",
+  "sec": 3
+ },
+ "l04-55897625": {
+  "more": "**2nd gear covers roughly 15 to 35 km/h** {HB 8}. It is used for low speeds, sharp corners and steep slopes. 1st is the tempting neighbour, but it covers roughly 10 to 20 km/h. 4th starts at about 40 km/h. Do not mix this range up with the change-up speed for 2nd, which is about 30–35 km/h.",
+  "fig": "l01-gear-ranges",
+  "sec": 2
+ },
+ "l04-3080c425": {
+  "more": "Normally you change down to **the next lower gear** when your speed falls below the range of the gear you are in {HB 30}. 4th runs from 40 km/h upwards, so at 38 km/h it no longer fits, and 38 is inside 3rd gear's range of roughly 30 to 45. 1st is for a car that has almost stopped. 5th is for cruising above 70 km/h, the wrong direction entirely.",
+  "fig": "l01-gear-ranges",
+  "sec": 5
+ },
+ "l04-bc8488e9": {
+  "more": "The handbook tells you to **engage 1st gear when the car is slowing down almost to a stop** {HB 30}. A green light alone does not call for 1st gear. A drop in cruising speed from 80 to 70 km/h needs no change, or at most 5th to 4th. For ordinary drops in speed you go to the next lower gear, or skip a gear if the speed has dropped drastically.",
+  "fig": "",
+  "sec": 5
+ },
+ "l04-16788660": {
+  "more": "The handbook says **it is dangerous to take your eyes off the road, even for a moment** {HB 29}, and that the habit of looking down is hard to correct once formed. No speed is given at which a glance becomes acceptable. Looking is not necessary for an accurate change either: the hand should find the lever by feel, while your eyes stay on the road.",
+  "fig": "",
+  "sec": 4
+ },
+ "l04-a6a5f300": {
+  "more": "Late, hard, then harder still is the handbook's **incorrect braking** {HB 32}. Correct braking is early and hard, then the pressure is reduced gradually. Both methods press hard, so the difference is early against late at the start, and reduce against increase at the end. Intermittent braking is something else: pressing and releasing two or three times.",
+  "fig": "l04-braking-curve",
+  "sec": 7
+ },
+ "l04-25935d93": {
+  "more": "You put your right foot on the brake pedal **at the second analysis**, when the object appears to be a pedestrian who may cross {HB 30-31}. At the first analysis you only release the accelerator, because you cannot yet tell what it is. Waiting until the pedestrian has crossed is far too late. At the third analysis, with the pedestrian crossing, you give way and slow down further.",
+  "fig": "l04-perceive",
+  "sec": 6
+ },
+ "l04-5f7b6477": {
+  "more": "Page 33 matches **a steep slope with 2nd gear** {HB 33}. The full set is gradual slope 3rd, steep slope 2nd, and short and steep slope 1st with the footbrake. So a gradual slope takes 3rd, not 1st, and a short and steep slope takes 1st with the footbrake, not 3rd. The rule behind all three: the steeper the slope, the lower the gear.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 9
+ },
+ "l04-6e77f0c2": {
+  "more": "Into 3rd the clutch comes up **continuously, in one motion**, and the same applies to 4th and 5th {HB 29}. The lower gears use a pause: into 1st it is released half-way, then further, and into 2nd half-way, then slowly. So neutral to 1st and 1st to 2nd are both wrong. After the change into 3rd, accelerate evenly to about 40–45 km/h.",
+  "fig": "",
+  "sec": 3
+ },
+ "l04-df07cc5e": {
+  "more": "**Changing down to a lower gear** makes the engine brake stronger, because the lower the gear, the more effective the engine brake {HB 33}. 1st holds the car back hardest, 5th hardly at all. Changing up does the opposite and weakens it. Pressing the clutch is the trap: it does not strengthen the engine brake but removes it, since the engine brake is no longer effective with the clutch pedal depressed.",
+  "fig": "l04-engine-brake-gears",
+  "sec": 9
+ },
+ "l04-295f53b9": {
+  "more": "When traffic will not let you go faster, **adjust your speed to the traffic and change up when conditions permit** {HB 30}, controlling the accelerator meanwhile. Changing up to 4th now is wrong: 4th starts at about 40 km/h, so at 35 km/h it is too high and the engine labours. Pressing the clutch and coasting along is free-wheeling, with no engine braking.",
+  "fig": "",
+  "sec": 4
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "l05-ddf2e6a9": {
+  "more": "As you approach a bend you **observe three things**: your speed and distance before entering it, the curvature of the bend, and the traffic ahead {HB 34}. Curvature means how tightly the road curves, and that decides the speed, gear and path you choose. The odometer only records distance travelled, and vehicles parked behind you play no part in the bend ahead. Memory hook: observe S C T, for Speed and distance, Curvature, Traffic.",
+  "fig": "",
+  "sec": 2
+ },
+ "l05-4f60a4f5": {
+  "more": "Once you have looked, you **decide three things**: a suitable speed and gear, the path you will take through the bend, and what you will do after it {HB 34}. The path matters because where the car sits in the lane changes how far round the bend you can see. A place to overtake is never part of the plan, since a bend is no place to overtake, and free-wheeling in a bend is dangerous. Memory hook: decide S P A, for Speed and gear, Path, After.",
+  "fig": "",
+  "sec": 2
+ },
+ "l05-dd21b307": {
+  "more": "On a gradual bend you **turn the wheel gradually without shifting the position of your hands**, then turn it back yourself to go straight {HB 6}. A gentle curve needs only one smooth turn, so there is no reason to move your grip. Crossing your hands is never recommended, and a gradual bend does not need it. Letting the wheel spring back by itself is also ruled out: you always return it yourself.",
+  "fig": "",
+  "sec": 2
+ },
+ "l05-6643f2f2": {
+  "more": "A sharp bend may need several turns of the wheel, and the handbook's reminder is **do not cross your hands** {HB 6}. Tightening your grip is not the mistake here: the wheel needs only a light grip on a straight road, but you may need a firmer one when cornering {HB 5}. Looking far ahead is also right, because it lets you adjust your grip and speed before you turn. After the bend, turn the wheel back quickly.",
+  "fig": "l01-steering-hands",
+  "sec": 2
+ },
+ "l05-6bda2bf0": {
+  "more": "After a sharp bend you **turn the wheel back quickly yourself** to resume a straight course {HB 6}. The handbook rules out letting go of the wheel and letting it spring back by itself, so the return is always your own steering. Braking does not straighten anything either: a wheel left turned simply keeps the car turning. A gradual bend works the same way, with the wheel turned back to go straight, just without the need to hurry.",
+  "fig": "",
+  "sec": 2
+ },
+ "l05-f8360249": {
+  "more": "In the handbook's list of gears, **2nd gear is the gear for sharp corners**, along with low speeds and steep slopes, while 3rd gear is the gear for bends {HB 8}. That matches the bend drills: a gradual bend usually needs 3rd, and a sharp bend 3rd or 2nd. Cruising on a clear road is done in the highest gear, and moving off from rest is the job of 1st gear.",
+  "fig": "l01-gear-ranges",
+  "sec": 2
+ },
+ "l05-04f63e93": {
+  "more": "While you turn the wheel, your **body stays in its normal driving position**. The handbook says not to move your body when you turn the wheel {HB 6}, and in a sharp bend a steady body is what lets you turn the wheel comfortably {HB 36}. Leaning towards either side of the bend shifts your view and your grip on the wheel, so the direction of the bend makes no difference: you keep still.",
+  "fig": "l05-gradual-bend",
+  "sec": 2
+ },
+ "l05-3764464a": {
+  "more": "On a gradual bend you **keep your position in your lane, preferably in the centre** {HB 35}. The handbook does not ask you to move across at all. The tempting answer, nearer the right of the lane, is the rule for a sharp left-hand bend, where you keep near the centre line so that you can see further round it. Close to the left edge belongs to the sharp right-hand bend. Keep the split clear: gradual means no special positioning, and sharp means move away from the inside of the bend.",
+  "fig": "l05-gradual-bend",
+  "sec": 3
+ },
+ "l05-7f684faa": {
+  "more": "At point b, in the bend, you **press the accelerator lightly** to hold a steady speed {HB 35}. All the slowing down was done at point a, before the bend, so there is nothing left for the brake to do. Coming off both pedals is the tempting mistake: with no drive the car slows and becomes less stable. Your notes put it simply: round the bend, keep a slight pressure on the accelerator so the speed stays steady.",
+  "fig": "",
+  "sec": 3
+ },
+ "l05-854ce19b": {
+  "more": "At point a of a gradual bend you take your foot off the accelerator and change to a **lower gear, usually 3rd** {HB 35}. In the handbook's list of gears, 3rd is the gear for bends. 1st is for moving off and very slow speeds, far too low for a gentle curve. 5th is a top gear and gives you no control of speed in the bend. A sharp bend may need one gear lower: 3rd or 2nd.",
+  "fig": "l05-gradual-bend",
+  "sec": 3
+ },
+ "l05-9fcf2b50": {
+  "more": "The gear change is done **before you enter the bend**, at point a, together with taking your foot off the accelerator {HB 35}. Changing gear halfway round means the clutch is down while you are turning, and with the clutch down the car free-wheels and loses the engine brake. After the bend you change up, not down. Your notes say it in one line: when you see a bend, change to a lower gear.",
+  "fig": "l05-gradual-bend",
+  "sec": 3
+ },
+ "l05-f1c15753": {
+  "more": "At point c, if the traffic allows, you **accelerate quickly as the steering wheel is returning** to its original position, then change to a higher gear {HB 35}. Power goes back on as the wheel unwinds, not before. Speeding up as soon as you enter the bend pushes the car outwards. Changing up first is the wrong order: you accelerate, then change up. For a sharp bend you wait a little longer, until the front wheels are straight.",
+  "fig": "l05-gradual-bend",
+  "sec": 3
+ },
+ "l05-ee2f558b": {
+  "more": "After accelerating out at point c, you **change to a higher gear** {HB 35}. The order is accelerate first, then change up. The lower gear was chosen for the bend itself, so going down again now would be backwards. Shifting to neutral and coasting is worse still: with neutral engaged the car is very hard to control. At point c you also look far ahead to read the traffic before you speed up.",
+  "fig": "l05-gradual-bend",
+  "sec": 3
+ },
+ "l05-17ff8d58": {
+  "more": "As you leave a bend at point c, you **look far ahead** {HB 35}. That lets you read the traffic before you decide whether it is safe to accelerate and change up. Looking at the kerb beside the car hides what is coming up, and you never look down at the gear lever or other controls while driving. Looking far ahead helps before the bend too, so that you can adjust your grip and speed before you turn {HB 6}.",
+  "fig": "l05-gradual-bend",
+  "sec": 3
+ },
+ "l05-c6c926c6": {
+  "more": "On a sharp right-hand bend you **keep close to the left** to widen your field of vision {HB 36}. The inside of a right-hand bend is on your right, so moving left takes you away from it and lets you see further round. Near the centre line is the position for a sharp left-hand bend. Crossing the centre line is never right, because it puts you in the path of oncoming traffic. Memory hook: away from the inside.",
+  "fig": "",
+  "sec": 4
+ },
+ "l05-ca476e4c": {
+  "more": "On a sharp left-hand bend you **keep near the centre line**, still inside your own lane {HB 36}. The inside of a left-hand bend is on your left, so moving towards the centre line takes you away from it and you see further round. Close to the left kerb is the sharp right-hand bend position. Crossing to the right of the centre line puts you in the oncoming lane, which a bend never allows. Memory hook: away from the inside.",
+  "fig": "l05-sharp-bend-view",
+  "sec": 4
+ },
+ "l05-7b9c9dd1": {
+  "more": "You keep close to the left on a sharp right-hand bend **to increase your field of vision** {HB 36}. From the left side of your lane you move away from the inside of the bend and can see further round it. It does not shorten your path: keeping left makes the path longer, and the reason is the view. Nor is it to let others overtake, since nobody should overtake at a sharp bend.",
+  "fig": "l05-sharp-bend-view",
+  "sec": 4
+ },
+ "l05-1fad3037": {
+  "more": "At point b of a sharp bend the handbook says **do not brake at this stage** {HB 36}. Any braking belongs at point a, on the approach, when you are still too fast after releasing the accelerator. In the bend you press the accelerator lightly to hold a steady speed, and keep your body steady so that you can turn the wheel comfortably. Both of those are things you should do, which is why braking is the odd one out.",
+  "fig": "",
+  "sec": 4
+ },
+ "l05-e23437fe": {
+  "more": "At point a of a sharp bend, if you are still too fast after releasing the accelerator, you **press the brake before the bend** and change down to 3rd or 2nd {HB 36}. All slowing is finished on the approach, because once you are in the bend there is no braking. Pressing the clutch to coast round is the tempting shortcut, but coasting removes the engine brake and you lose control of the speed.",
+  "fig": "l05-sharp-bend",
+  "sec": 4
+ },
+ "l05-046ed487": {
+  "more": "For a sharp bend the handbook says to change down to **3rd or 2nd gear** at point a {HB 36}. A sharp bend may need one gear lower than a gradual bend, where 3rd is usual. In the list of gears, 2nd is the gear for sharp corners {HB 8}. 4th and 5th are top gears for cruising, and neutral leaves you with no control over the car's speed.",
+  "fig": "l05-sharp-bend",
+  "sec": 4
+ },
+ "l05-143a9a79": {
+  "more": "Leaving a sharp bend at point c, you look far ahead and, if the traffic allows, **accelerate quickly when the front wheels are straight**, then change up {HB 36}. Straight wheels first, then power. Extra speed at the tightest point of the bend pushes the car outwards, and through the bend itself you hold a steady speed. Compare the gradual bend, where you accelerate a little earlier, as the steering wheel is returning.",
+  "fig": "l05-sharp-bend",
+  "sec": 4
+ },
+ "l05-aab4ad3b": {
+  "more": "Going round a bend is **not a time to press the clutch**. With the clutch down the engine is cut off from the wheels, so the car free-wheels and the engine brake stops working. The handbook calls free-wheeling especially dangerous when cornering at high speed {HB 27}. That is why the gear change is finished at point a, before the bend. Changing gear and stopping are normal clutch jobs: you must press it to change gear, and you press it just before the car stops so that the engine does not stall. See [[L:l03]] for the clutch.",
+  "fig": "l04-clutch-link",
+  "sec": 4
+ },
+ "l05-73a93813": {
+  "more": "The on-and-off clutch technique is for a **narrow, winding path**. It is a crawling-speed technique from the narrow courses: you select 2nd or 1st gear and connect and disconnect the clutch to keep the speed very low {HB 74}. The tempting answer, descending a slope, is the opposite case: on the way down you never free-wheel, and the engine brake does the work with the clutch up. On an open road, and on an ordinary bend taken at driving speed, the clutch stays fully up. See [[L:l09]] for the narrow courses.",
+  "fig": "",
+  "sec": 4
+ },
+ "l05-716bab7f": {
+  "more": "On the approach to a bend where you cannot see well, the handbook says to **use your high beam** {HB 79}. It attracts the attention of other road users and warns them that you are coming. Hazard warning lights are not the handbook's advice for a bend, and sounding the horn all the way round is not either. If a vehicle then comes towards you on the bend, dip your headlights so that you do not dazzle its driver {HB 78}.",
+  "fig": "l11-dip-high",
+  "sec": 4
+ },
+ "l05-13e6c5d9": {
+  "more": "At night, approaching a sharp left bend, the official practice set marks **flashing your headlights** to warn other road users. Your notes agree, and both handbooks say to use high beam when approaching a bend where visibility is poor {HB 79}. At night the danger is that nobody round the bend knows you are coming, and your light shows round it before you do. Keeping more to the right is marked wrong for this night question: near the centre line answers where to place the car. Side lights warn nobody.",
+  "fig": "l11-dip-high",
+  "sec": 4
+ },
+ "l05-fe3a1a75": {
+  "more": "The force that pushes a car out of its path in a bend or sharp corner is **centrifugal force** {HB 80}. It acts on every vehicle that goes round a bend, and it pushes outwards. Gravity is the tempting distractor, but gravity pulls the car down onto the road, not sideways. Friction is the grip of the tyres, which works against the push. The cure for centrifugal force is to reduce your speed for the bend.",
+  "fig": "l05-centrifugal",
+  "sec": 5
+ },
+ "l05-ae97087a": {
+  "more": "Centrifugal force pushes the car **outwards, towards the outside of the bend** {HB 80}. That is why a car taken round a bend too fast runs wide, away from the path you intended. It never pulls you inwards, and the push is sideways, not backwards against your direction of travel. Your notes put it in one line: centrifugal force pushes the vehicle outwards. Picture a full bowl of soup slopping towards the outside wall when you rush a corner.",
+  "fig": "",
+  "sec": 5
+ },
+ "l05-50627e31": {
+  "more": "**The faster you go, the stronger the push** of centrifugal force {HB 80}. That is why you reduce speed for a bend, and why speeding up in a bend makes it harder to keep to your intended path. Going round more slowly is what reduces the push, and a more gradual bend gives a weaker push, not a stronger one. Speed is one of the two things that decide it, the other being how sharp the curve is.",
+  "fig": "l05-centrifugal",
+  "sec": 5
+ },
+ "l05-5a1aa023": {
+  "more": "**The sharper the curve, the stronger the push** {HB 80}. At the same speed, the car is pushed out of its path more in the sharper bend. The handbook names two things that make centrifugal force greater: more speed and a sharper bend. So it is wrong to think only speed matters. The chart shows the same idea, because a smaller turning radius, which means a sharper bend, has a lower appropriate speed.",
+  "fig": "l05-centrifugal",
+  "sec": 5
+ },
+ "l05-6ebdb6d1": {
+  "more": "You reduce the effect of centrifugal force by **reducing your speed** for the bend {HB 80}. Speed is the part you control: the faster you go, the stronger the push. Accelerating hard through the bend does the opposite and makes the push stronger. Pressing the clutch in the bend does not help either, because it only makes the car free-wheel. Arrive slowly, like carrying a full bowl of soup round a corner.",
+  "fig": "l05-centrifugal",
+  "sec": 5
+ },
+ "l05-000881c9": {
+  "more": "In the handbook's chart, a bend with a **30 m turning radius has an appropriate speed of 30 km/h** and a dangerous speed of 40 km/h {HB 80}. The tempting wrong answer is the dangerous speed for that same radius. You do not need every number: remember that a smaller radius means a lower speed, and that from 10 m to 50 m the dangerous speed is only 10 km/h above the appropriate one.",
+  "fig": "",
+  "sec": 5
+ },
+ "l05-7621759d": {
+  "more": "On the chart, a very sharp bend with a **10 m turning radius becomes dangerous at 25 km/h**, while the appropriate speed is 15 km/h {HB 80}. The tempting 15 km/h is the appropriate speed, not the dangerous one, and 35 km/h is the dangerous speed for a 20 m radius. From 10 m to 50 m the dangerous speed is only 10 km/h above the appropriate one, so a small amount of extra speed turns a safe bend into a dangerous one.",
+  "fig": "",
+  "sec": 5
+ },
+ "l05-3bc0efb3": {
+  "more": "As the turning radius gets smaller, the **appropriate speed gets lower** {HB 80}. A small radius means a sharp bend, and the sharper the curve, the stronger the push of centrifugal force. The chart runs from 15 km/h for a 10 m radius up to 50 km/h for a 100 m radius. Higher speeds belong to gentle bends with a large radius, and the speed never stays the same, because every radius has its own figure.",
+  "fig": "l05-centrifugal",
+  "sec": 5
+ },
+ "l05-5055a586": {
+  "more": "The handbook calls **judging the speed and distance of vehicles coming up from behind** the hardest part of changing lanes {HB 37}. That is why you confirm the situation with regular glances at the inside mirror and the wing mirror. Turning the wheel is not the hard part, because a lane change needs only gentle steering, and it does not normally need a gear change. Memory hook: M S B, for Mirrors, Signal, Blind spot.",
+  "fig": "l05-lane-change",
+  "sec": 6
+ },
+ "l05-6ad66989": {
+  "more": "At point a of a lane change you **check your mirrors, signal, then check your blind spots** {HB 37}. You look first, then tell the others, then look over your shoulder at the area no mirror shows. You must look before you signal and long before you steer, which comes only at point c. Signalling after you have already moved warns nobody. Memory hook: M S B, Mirrors, Signal, Blind spot, in that order every time you move sideways.",
+  "fig": "l05-lane-change",
+  "sec": 6
+ },
+ "l05-2b9ef7df": {
+  "more": "At point b you **adjust your speed** to the traffic behind you {HB 37}. You may have to slow down or speed up, depending on the traffic behind you, so that you can fit into the gap safely. The signal is not cancelled here: that is point d, after the move is finished. Steering across comes at point c, and it is gentle, never sharp. The four points run look and signal, adjust speed, move across, finish.",
+  "fig": "",
+  "sec": 6
+ },
+ "l05-72bf463f": {
+  "more": "To fit into a gap you **may have to slow down or speed up**, depending on the traffic behind you {HB 37}. This is point b of the lane change. Always speeding up is wrong, because sometimes the safe move is to slow down and slot in behind. Your notes stress the same thing: you may have to slow down to change lane safely. Stopping to wait for an empty lane is dangerous in a moving lane.",
+  "fig": "l05-lane-change",
+  "sec": 6
+ },
+ "l05-a0e637d3": {
+  "more": "At point c, when it is safe, you **accelerate smoothly and steer gently** into the lane, without interrupting the flow of traffic {HB 37}. A sharp swerve to finish quickly is exactly what reckless lane changing looks like, and changing lanes recklessly is an offence {HB 38}. Braking as you cross is wrong too, because it interrupts the flow of the traffic behind you.",
+  "fig": "l05-lane-change",
+  "sec": 6
+ },
+ "l05-f375636a": {
+  "more": "Once you are fully in the new lane, at point d, you **cancel your signal and return to your normal speed** {HB 37}. A signal left on confuses the drivers around you. If you want another lane after this one, that is a separate manoeuvre with its own mirrors, signal and blind-spot check. You do not slide straight across into the next lane.",
+  "fig": "l05-lane-change",
+  "sec": 6
+ },
+ "l05-9e38fd3c": {
+  "more": "You check a blind spot by **turning your head to look over your shoulder** {HB 22}. The blind spots are the areas on your left and right that the mirrors cannot show, so no amount of looking in a mirror covers them. That rules out both looking longer in the inside mirror and leaning forward to the wing mirror. You make this check before changing lane, overtaking and turning.",
+  "fig": "l02-blind-spots",
+  "sec": 6
+ },
+ "l05-5e748ebd": {
+  "more": "The Basic Theory handbook says to signal for **at least 3 seconds** before you move, and your FTE notes repeat it for changing lanes and for overtaking. That gives other road users time to react before you start to move across. Any other figure is not the minimum taught. The signal is part of point a of the lane change: mirrors, signal, blind spot. See [[L:l10]] for all the numbers.",
+  "fig": "",
+  "sec": 6
+ },
+ "l05-13bc7c7b": {
+  "more": "On a road with two lanes, **the right lane is for overtaking and turning right**, and the left lane is for normal driving {HB 39}. Normal driving is the tempting answer, but that belongs in the left lane. Slower vehicles keep to the left as well. The right lane is not a place to cruise: you keep well to the left unless you are overtaking, turning right, or your path is obstructed.",
+  "fig": "l05-lane-use",
+  "sec": 7
+ },
+ "l05-5356d4ce": {
+  "more": "On a road with three lanes, **the centre lane is for faster vehicles**, the left lane for slower vehicles, and the right lane for overtaking and turning right {HB 39}. The centre lane is where you get past slower traffic in the left lane. Slower vehicles is the tempting swap, but they use the left lane, and turning right is done from the right lane. If a question says the road ahead is clear, the answer changes to the left lane.",
+  "fig": "",
+  "sec": 7
+ },
+ "l05-9d65fa89": {
+  "more": "As the slowest vehicle on a three-lane road you use **the left lane**, which is the lane for slower vehicles {HB 39}. The centre lane is for faster vehicles getting past slower traffic, and the right lane is only for overtaking and turning right. The handbook's expressway page says the same thing: slower vehicles keep left and do not hog the centre lanes {HB 102}.",
+  "fig": "l05-lane-use",
+  "sec": 7
+ },
+ "l05-42e54a3f": {
+  "more": "With the road ahead empty, you **keep left**, even at 80 km/h. The official practice sets mark the left lane here and mark the middle lane wrong. The Final Theory handbook labels the centre lane for faster vehicles {HB 39}, but the Basic Theory handbook adds the condition: you stay there only when slower vehicles are using the left lane. With nobody to pass, keep left. The right lane is for overtaking and turning right, not a fast lane for cruising.",
+  "fig": "l16-three-lane",
+  "sec": 7
+ },
+ "l05-b8c97100": {
+  "more": "On two-way streets and dual carriageways you **keep well to the left**, unless your path is obstructed by road works, parked vehicles and the like {HB 38}. Hugging the centre line brings you close to oncoming traffic, and drifting into the oncoming lane is dangerous. Driving astride the line puts half your car in that lane. Orderly driving keeps the traffic flowing smoothly.",
+  "fig": "l05-keep-left",
+  "sec": 7
+ },
+ "l05-0cf9e0e1": {
+  "more": "You may cross the centre line when your **path is obstructed by road works, parked vehicles and the like**, and only after making sure your intended path is safe and clear {HB 38}. An empty road ahead is not a reason, because the handbook says not to cross the centre dividing line unnecessarily. A better view round a bend is not one either: on a sharp left-hand bend you may move near the line, never across it.",
+  "fig": "l05-keep-left",
+  "sec": 7
+ },
+ "l05-b992258f": {
+  "more": "Before you leave your lane to pass an obstruction, you must **make sure your intended path is safe and clear** {HB 38}. A parked lorry gives you a reason to move right, but it gives you no right to the other lane. Sounding the horn does not make that lane clear, and you cannot expect oncoming traffic to give way: you are the one leaving your lane, so you wait. Check first, then move.",
+  "fig": "",
+  "sec": 7
+ },
+ "l05-59d360a1": {
+  "more": "The handbook says plainly that **changing lanes recklessly is an offence** {HB 38}. It also warns that drifting into the lane of oncoming traffic is dangerous, and asks you not to change lanes or cross the centre line unnecessarily. Keeping to the left lane on a two-lane road is exactly where you should be. Moving right to pass road works after checking is allowed, because your path is obstructed.",
+  "fig": "",
+  "sec": 7
+ },
+ "l05-52188a0a": {
+  "more": "If you miss your turn, **carry on and leave by the next turn** {HB 39}. The handbook rules out the three panic moves: stopping suddenly, reversing, and swerving sharply into the lane you wanted. Reversing in traffic is dangerous, and a sharp swerve endangers everyone around you. Planning your route and choosing the appropriate lane early is what keeps you from missing the turn in the first place.",
+  "fig": "l13-exit-late",
+  "sec": 7
+ },
+ "l05-b54c16e3": {
+  "more": "**Plan your route, choose the appropriate lane and stay in it** as far as possible {HB 39}. Orderly driving keeps the traffic flowing smoothly. Straddling two lanes to keep your options open is ruled out by the handbook. Changing lanes often to keep your speed up is the other wrong habit: the handbook says not to change lanes unnecessarily, and changing lanes recklessly is an offence.",
+  "fig": "l15-lane-discipline",
+  "sec": 7
+ },
+ "l05-4a24c0b6": {
+  "more": "You slow down **before you enter the bend**, on the approach at point a. That is when the foot comes off the accelerator, the brake is used if you are still too fast, and the gear goes down {HB 36}. In the middle of the bend you hold a steady speed with a light accelerator and do not brake. After the bend you accelerate. Arriving slowly is the cure for centrifugal force, which grows with speed.",
+  "fig": "l05-sharp-bend",
+  "sec": 4
+ },
+ "l05-54689d44": {
+  "more": "Through the bend you **keep a steady speed with a light accelerator**. That is point b for both a gradual and a sharp bend {HB 35}. Increasing speed all the way round makes it hard to keep to your intended path, because more speed means a stronger outward push. Reducing speed with the footbrake is wrong too: the slowing is done before the bend, and in a sharp bend the handbook says not to brake at this stage.",
+  "fig": "l05-gradual-bend",
+  "sec": 3
+ },
+ "l05-3e07cc57": {
+  "more": "On a gradual bend you **keep your position in your lane, preferably in the centre** {HB 35}, so moving to the right of your lane for a better view is the false statement. That move belongs to a different kind of bend, the sharp left-hand bend, where you keep near the centre line to see further round. Two things are true for a gradual bend: you ease off the accelerator at point a, before the bend, and you do not shift your body as you turn the wheel.",
+  "fig": "l05-gradual-bend",
+  "sec": 3
+ },
+ "l05-3c274969": {
+  "more": "On a sharp left-hand bend the teal car keeps **near the centre line**, still inside its own lane {HB 36}. The inside of a left-hand bend is on your left, so moving away from it lets you see further round. The white outline close to the left kerb shows the tempting wrong position: its view round the corner is shorter. Over the centre line is never right, because the car must stay in its own lane.",
+  "fig": "",
+  "sec": 4
+ },
+ "l05-f46f867d": {
+  "more": "If you speed up in a bend, keeping to your intended path becomes **harder**. The faster you go, the stronger the push of centrifugal force, which tends to push the car out of its path {HB 80}. Speed is one of the two things that decide the size of the push, the other being how sharp the curve is, so extra speed never helps the car hold its line. That is why you slow down before the bend.",
+  "fig": "l05-centrifugal",
+  "sec": 5
+ },
+ "l05-5fd730b2": {
+  "more": "Pressing the clutch too soon makes the car free-wheel, and the handbook calls this **especially dangerous when stopping or cornering at high speed** {HB 27}. With the clutch down the engine is cut off from the wheels, so the engine brake stops working and the car rolls freely. That is why the gear change for a bend is finished at point a, and the clutch stays up through the bend. Moving off from rest is not the danger, since at rest the clutch is supposed to be down, and a parked car with the engine off is not moving at all. See [[L:l03]] for the clutch.",
+  "fig": "l04-clutch-link",
+  "sec": 4
+ },
+ "l05-ad9c00aa": {
+  "more": "On the handbook's chart, a bend with a **50 m turning radius becomes dangerous at 50 km/h**, and its appropriate speed is 40 km/h {HB 80}. The tempting 40 km/h is the appropriate speed for that radius, and 70 km/h is the dangerous speed for a gentle 100 m bend. The pattern to remember: from 10 m to 50 m the dangerous speed is only 10 km/h above the appropriate one.",
+  "fig": "",
+  "sec": 5
+ },
+ "l05-efd1c0ff": {
+  "more": "The extra step of braking if you are still too fast belongs to point a of the **sharp bend** {HB 36}. For a gradual bend the handbook lists only foot off the accelerator and a lower gear, usually 3rd {HB 35}. A sharp bend may need the brake as well as a lower gear, 3rd or 2nd. In both kinds of bend the slowing is finished before you enter, and there is no braking inside the bend.",
+  "fig": "l05-sharp-bend",
+  "sec": 4
+ },
+ "l05-5e6040f6": {
+  "more": "When a motorcyclist is coming the other way round a bend, **keep further to your left** and give plenty of room {HB 99}. The rider may glide into your path. Moving closer to the centre line takes away the room the rider may need. Flashing your lights and holding your line is also wrong: you make room, you do not insist on your position.",
+  "fig": "l12-motorcyclists",
+  "sec": 4
+ },
+ "l05-04c6db93": {
+  "more": "At point d, the last step, you **cancel the signal and return to your normal speed** {HB 37}. The move is finished. Checking the blind spot was done at point a, before you moved, together with the mirrors and the signal. Signalling your intention also comes at the start, never at the end. The four points run look and signal, adjust your speed, move across, then finish.",
+  "fig": "",
+  "sec": 6
+ },
+ "l05-68b20379": {
+  "more": "Steering into the new lane is **point c**, not point a. Step a is all looking and signalling: check your mirrors, signal, then check your blind spots {HB 37}. Point b is adjusting your speed to the traffic behind, and only at c, when it is safe, do you accelerate smoothly and steer gently across. Checking the mirrors is the first thing at a, and the blind-spot check is the last. Memory hook: M S B.",
+  "fig": "l05-lane-change",
+  "sec": 6
+ },
+ "l05-c73f4b46": {
+  "more": "On a three-lane road you turn right from **the right lane**, which is for overtaking and turning right {HB 39}. The centre lane is for faster vehicles going ahead, and the left lane is for slower vehicles. Planning your route lets you choose the appropriate lane in good time and then stay in it, instead of changing lanes suddenly at the last moment.",
+  "fig": "l05-lane-use",
+  "sec": 7
+ },
+ "l05-543607b2": {
+  "more": "You keep well to the left on two-way streets and dual carriageways **unless your path is obstructed** by road works, parked vehicles and the like {HB 38}. Even then you move across only after making sure your intended path is safe and clear. Being in a hurry is never a reason to leave the left, and a rough surface is not the handbook's exception either. The exception is an obstructed path.",
+  "fig": "l05-keep-left",
+  "sec": 7
+ },
+ "l05-08856204": {
+  "more": "Driving with the car across two lanes at once is called **straddling**, and the handbook tells you not to do it {HB 39}. You plan your route, choose the appropriate lane and stay in your own lane as far as possible. Lane discipline means the opposite of straddling: one lane at a time. Drifting is not allowed in slow traffic either, since drifting between lanes is dangerous at any speed.",
+  "fig": "l15-lane-discipline",
+  "sec": 7
+ }
+}

@@ -110,8 +110,11 @@ def parse_front(text):
 
 LESSONS = []
 CHECK_ONLY = None
+EXPORT = None  # python3 build.py --export file.json : also write every question as plain JSON
 if len(sys.argv) >= 3 and sys.argv[1] == "--check":
     CHECK_ONLY = os.path.abspath(sys.argv[2])
+if len(sys.argv) >= 3 and sys.argv[1] == "--export":
+    EXPORT = os.path.abspath(sys.argv[2])
 
 for _idx, _key in enumerate(LESSON_ORDER):
     _lp = os.path.join(SRC, "lessons", f"{_key}.md")
@@ -207,13 +210,27 @@ def fig_svg(name, prefix):
 
 # ---------------------------------------------------------------- MCQs
 QBANK = {}
+QFIGNAME = {}  # question id -> name of its own figure (for --export)
+
+# Long explanations shown after a question is answered: src/explain/<key>.json,
+# {question id: {"more": text, "fig": figure name or "", "sec": section number}}
+EXPL_DIR = os.path.join(SRC, "explain")
+EXPL = {}
+if os.path.isdir(EXPL_DIR):
+    for _fn in sorted(os.listdir(EXPL_DIR)):
+        if _fn.endswith(".json"):
+            try:
+                EXPL.update(json.loads(read(os.path.join(EXPL_DIR, _fn))))
+            except ValueError as _e:
+                die(f"src/explain/{_fn}: {_e}")
+XFIG_USED = set()  # figures shown only inside explanations (written once to assets/figs.js)
 
 
 def qid_for(key, text):
     return f"{key}-" + hashlib.sha1(text.encode()).hexdigest()[:8]
 
 
-def parse_questions(lines, lesson):
+def parse_questions(lines, lesson, sec=0):
     qs, cur = [], None
     for ln in lines:
         ln = ln.rstrip()
@@ -269,6 +286,20 @@ def parse_questions(lines, lesson):
         }
         if q["fig"]:
             entry["fig"] = fig_svg(q["fig"], "q" + qid)
+            QFIGNAME[qid] = q["fig"]
+        entry["sec"] = sec
+        x = EXPL.get(qid)
+        if x:
+            if x.get("more"):
+                entry["more"] = inline(x["more"])
+            xf = (x.get("fig") or "").strip()
+            if xf and xf != q["fig"]:
+                if not os.path.exists(os.path.join(FIG_DIR, xf + ".svg")):
+                    die(f"src/explain: question {qid} names figure {xf!r}, which is not in src/figs")
+                entry["xfig"] = xf
+                XFIG_USED.add(xf)
+            if x.get("sec"):
+                entry["sec"] = int(x["sec"])
         QBANK[qid] = entry
         ids.append(qid)
     return ids
@@ -542,7 +573,7 @@ class LessonRenderer:
                 f'<div class="pic-body">{svg}</div>{extra}</figure>')
 
     def quiz(self, kind, title, lines):
-        ids = parse_questions(lines, self.l)
+        ids = parse_questions(lines, self.l, self.sec_count if kind == "quiz" else 0)
         if not ids:
             die(f"Lesson {self.key}: empty :::{kind}")
         self.qcount += len(ids)
@@ -650,6 +681,7 @@ def page(title, body, active="", desc=""):
 {body}
 <footer class="foot"><div>Personal study notes built from the official handbook (<i>Final Theory of Driving</i>, Traffic Police) and your FTE notes, written in plain words with original diagrams and questions. Always check the latest handbook before the test. Progress is saved in this browser only.</div></footer>
 <script src="assets/questions.js?v={ASSET_V}"></script>
+<script src="assets/figs.js?v={ASSET_V}"></script>
 <script src="assets/app.js?v={ASSET_V}"></script>
 </body>
 </html>
@@ -706,6 +738,7 @@ def build_lessons():
 </div>"""
         pages[l["file"]] = page(f"{l['code']}. {strip_md(l['title'])} · {SITE_TITLE}", body, "lessons", strip_md(l.get("big", "")))
         l["qcount"], l["mins"], l["flows"], l["figs"] = r.qcount, mins, r.flow_count, r.fig_count
+        l["secs"] = [t for _, t in r.sections]
     return pages
 
 
@@ -825,10 +858,10 @@ def build_mock():
     body = f"""<main class="lesson solo">
 <div class="kicker">TEST CONDITIONS</div>
 <h1>Mock test</h1>
-<p>Like the real FTT: <strong>{MOCK_N} questions, {MOCK_MIN} minutes, {MOCK_PASS} or more to pass</strong>. Questions are drawn at random from every lesson. There is no feedback until you finish; then you see your score, a breakdown by topic and the explanation for every question you missed.</p>
+<p>The real FTT is <strong>{MOCK_N} questions in {MOCK_MIN} minutes, {MOCK_PASS} or more to pass</strong>. Pick the lessons you want (one lesson, a few, or all of them) and how many questions. You can see right or wrong straight after each answer, with a full explanation and a picture where one helps, or keep the marking to the end like the real test. Shorter tests keep one minute per question and the same pass rate.</p>
 <div id="mock" data-n="{MOCK_N}" data-min="{MOCK_MIN}" data-pass="{MOCK_PASS}"><noscript>Turn on JavaScript to take the mock test.</noscript></div>
 </main>"""
-    return page(f"Mock test · {SITE_TITLE}", body, "mock", "A timed 50-question mock Final Theory Test.")
+    return page(f"Mock test · {SITE_TITLE}", body, "mock", "A timed mock Final Theory Test, by lesson or across all lessons.")
 
 
 def answer_balance():
@@ -878,6 +911,7 @@ def main():
         for fn in sorted(os.listdir(FIG_DIR)):
             with open(os.path.join(FIG_DIR, fn), "rb") as fh:
                 h.update(fh.read())
+    h.update(json.dumps(EXPL, sort_keys=True).encode())
     ASSET_V = h.hexdigest()[:8]
     pages = build_lessons()
     pages["index.html"] = build_index()
@@ -889,12 +923,30 @@ def main():
         with open(os.path.join(ROOT, name), "w", encoding="utf-8") as f:
             f.write(content)
     balance_answers()
-    meta = {l["num"]: {"title": strip_md(l["title"]), "short": l["short"], "file": l["file"], "code": l["code"]} for l in LESSONS}
+    by_num = {l["num"]: l for l in LESSONS}
+    for q in QBANK.values():
+        secs = by_num[q["lesson"]]["secs"]
+        if q["sec"] > len(secs):
+            die(f"question {q['id']}: section {q['sec']} does not exist in {by_num[q['lesson']]['key']}.md")
+        if q["sec"] and secs[q["sec"] - 1].lower().startswith("end-of-lesson"):
+            q["sec"] = 0  # no point sending the reader to the test itself
+    if EXPORT:
+        out = [dict(q, fig=QFIGNAME.get(q["id"], ""), key=by_num[q["lesson"]]["key"]) for q in QBANK.values()]
+        with open(EXPORT, "w", encoding="utf-8") as f:
+            json.dump({"questions": out, "lessons": {l["key"]: l["secs"] for l in LESSONS},
+                       "figs": [{"lesson": k, "name": n, "title": strip_md(t), "caption": re.sub(r"<[^>]+>", "", c).strip()} for k, _, n, t, c in FIGS]},
+                      f, ensure_ascii=False, indent=1)
+        print(f"Exported {len(out)} questions to {EXPORT}")
+    meta = {l["num"]: {"title": strip_md(l["title"]), "short": l["short"], "file": l["file"], "code": l["code"], "secs": l["secs"]} for l in LESSONS}
     with open(os.path.join(ROOT, "assets", "questions.js"), "w", encoding="utf-8") as f:
         f.write("window.QBANK=" + json.dumps(QBANK, ensure_ascii=False) + ";\n")
         f.write("window.LESSONS=" + json.dumps(meta, ensure_ascii=False) + ";\n")
+    with open(os.path.join(ROOT, "assets", "figs.js"), "w", encoding="utf-8") as f:
+        f.write("window.QFIGS=" + json.dumps({n: fig_svg(n, "xQx") for n in sorted(XFIG_USED)}, ensure_ascii=False) + ";\n")
     unused = sorted(fn[:-4] for fn in os.listdir(FIG_DIR) if fn.endswith(".svg") and fn[:-4] not in FIG_USED) if os.path.isdir(FIG_DIR) else []
     weak = sum(1 for q in QBANK.values() if q.get("weak"))
+    nmore = sum(1 for q in QBANK.values() if q.get("more"))
+    print(f"Long explanations: {nmore} of {len(QBANK)} questions, {sum(1 for q in QBANK.values() if q.get('xfig'))} with an extra picture.")
     print(f"Built {len(pages)} pages, {len(QBANK)} questions ({weak} flagged weak spots), {len(FIGS)} pictures, {len(FLOWS)} flowcharts.")
     for l in LESSONS:
         print(f"  {l['code']:>3}: {l['qcount']:>3} questions, {l['figs']:>2} pictures, {l['flows']:>2} flowcharts, ~{l['mins']} min  {strip_md(l['title'])}")

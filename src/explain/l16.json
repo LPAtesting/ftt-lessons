@@ -1,0 +1,442 @@
+{
+ "l16-f938b357": {
+  "more": "The official practice sets mark the **two-second rule** for a safe gap on a good, dry road. The 2026 handbook teaches three seconds {HB 86}, but three is not offered here, so two is the answer the question is plainly looking for. One second leaves no time to react and brake, and half a second is tailgating. Memory hook: read the options before you answer. If three seconds is there, take it. If only two seconds is there, take that.",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-691b7faf": {
+  "more": "When both are offered, take the **three-second rule**. It is the figure the 2026 handbook teaches {HB 86}. The practice sets still mark the older two-second answer, so two is the pick only when three is missing. Each question has one marked answer, so both cannot be right, and the order of the options tells you nothing. Memory hook: read the options before you answer. If three seconds is there, take it.",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-4b047eac": {
+  "more": "The practice sets mark **more than two seconds** on a wet road, where two seconds is enough on a good, dry road. A wet road lengthens your stopping distance, so the time gap has to grow to match. Keeping the same gap as on a dry road leaves too little room to stop. Closing up to see the brake lights is worse still: it cuts both your view and your braking room.",
+  "fig": "l11-wet-stopping",
+  "sec": 2
+ },
+ "l16-798a6bcb": {
+  "more": "The time-gap rule works at **any speed** and on every road. You pick a fixed marker, such as a lamp post, and count from the moment the vehicle in front passes it. The faster you go, the more road you cover in those seconds, so the gap stretches by itself as speed rises. That is why the rule has no cut-off at 50 km/h, and it is not just for expressways.",
+  "fig": "l16-two-or-three",
+  "sec": 2
+ },
+ "l16-245948d4": {
+  "more": "The practice sets mark **one car length for every 16 km/h** as their other way of stating a safe gap. It is not in the current handbook, and your FTE notes say every 10 km/h. One car length for every 60 km/h would leave a single car length at expressway speed, and every 2 km/h would mean 40 car lengths at 80 km/h. Memory hook: read the options and pick whichever of 16 km/h and 10 km/h the question offers.",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-d96e561e": {
+  "more": "Divide your speed by 16 to get the gap in car lengths: **48 divided by 16 is 3**, so leave three car lengths. One car length is the gap for 16 km/h only, and six would be the gap for 96 km/h. This is the practice sets' way of making the gap grow with speed. It is not in the current handbook, which teaches the three-second rule {HB 86}.",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-f5bfad97": {
+  "more": "A child this young travels **in the rear seat, in an approved child restraint**. The practice sets mark this for any child under 8 years old, and five is well under 8. The current law goes by height instead, covering anyone shorter than 1.35 m. The front seat is wrong either way: an adult cannot hold a child in a crash, and an adult seat belt does not fit a small child.",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-22644aa6": {
+  "more": "The current law goes by **height, not age**: anyone shorter than 1.35 m must use a child restraint or booster seat, on every road. The practice sets still phrase it as a child under 8 years old, and the Final Theory handbook says nothing about child seats. The rule covers far more than babies, so an answer limited to them is wrong. Memory hook: read the options. The same goes for 8 years and 1.35 m as for the time gap: pick the one the question offers.",
+  "fig": "l16-child-seat",
+  "sec": 2
+ },
+ "l16-871205c9": {
+  "more": "**Amber lights flashing on and off** mean the traffic lights are out of order. Nobody has a green light, so slow down and go on with caution. Flashing amber is not part of the normal sequence, so it is no sign that green is coming, and it is not a bus signal either. Do not mix it up with steady amber, which looks alike but means stop unless you have passed the stop line or are too close to stop safely.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-93d2ef98": {
+  "more": "Flashing amber means the lights are **out of order**, so slow down and proceed with caution. With the lights not working, nobody has a green light and nobody has priority, so everyone must take care. Driving through at your normal speed assumes a right of way you do not have. Stopping to wait for green is the tempting mistake: lights that are out of order will not turn green, so you would wait for nothing.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-ef6e4783": {
+  "more": "Steady amber means stop, **unless you have already passed the stop line** or are so close to it that you cannot stop safely. Here you are already over the line, so carry on through the junction. Stopping at once would leave you in the middle of the junction, blocking it. Reversing back behind the line is never the answer: never reverse at a junction.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-fee7784e": {
+  "more": "A light that has been **green from a long way off** has been green for a while, so it may change before you reach it. Slow down and be ready to stop. Speeding up to beat it is how drivers end up running a red light, and sounding the horn does nothing to the lights. If it does turn amber just after you have crossed the stop line, you carry on through.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-7b9096fb": {
+  "more": "A **police officer's hand signals overrule** both the traffic lights and the traffic signs, so you stop even though your light is green. The officer is at the top of the ladder, and the hand signals come first. Going because the light is green puts the light above the officer, which is the wrong way round. Going slowly while you watch is not enough either: you must obey the signal, not just watch it.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-d43cab32": {
+  "more": "A police officer's hand signals overrule **both the traffic light signals and the traffic signs**, and the road markings too. The officer is at the top of the ladder, so whatever the lights or signs say, you follow the hand signals. The tempting half-answer, the signs only, misses that the officer overrules the lights as well. Saying the lights always come first gets it the wrong way round.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-9bc1de41": {
+  "more": "At a junction controlled by traffic lights you may make a U-turn **only where there is a U-turn sign**. A green light by itself does not allow a U-turn, and a clear road is not permission either. Without the sign the U-turn is not allowed, however quiet the junction looks. When you do make one, use 1st or 2nd gear. Memory hook: no sign, no U-turn.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-dba6dfde": {
+  "more": "Make a U-turn in **1st or 2nd gear**. The turn is slow and tight, so it needs a low gear. 3rd or 4th is too high: the engine would struggle or stall part of the way round. Coasting round in neutral is worse, because you have no drive and no engine brake. Remember too that at a traffic-light junction you may make the U-turn only where a U-turn sign allows it.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-1ba52eab": {
+  "more": "At night your normal headlight setting is the **dipped beam**, and the practice sets mark dipped headlights for night driving. High beam is only for a poorly lit road with no traffic ahead, because it dazzles anyone in front of you. Driving with no lights on a well-lit road is also wrong: from 7.00 pm to 7.00 am the headlights must be on, however bright the street lights.",
+  "fig": "l02-light-lever",
+  "sec": 3
+ },
+ "l16-2832c74f": {
+  "more": "At night, on the approach to a sharp bend you cannot see round, **flash your headlights** to warn other road users. The light shows round the bend before you do. The practice sets mark this, and both handbooks also say to use high beam on the approach to a bend where visibility is poor {HB 79}. Keeping more to the right is marked wrong here: the handbook's near-the-centre-line advice answers a different question, about placing the car. Never switch the lights off. See [[L:l11]].",
+  "fig": "l11-dip-high",
+  "sec": 3
+ },
+ "l16-6f5d28ed": {
+  "more": "Once a vehicle is **facing you** on the bend, dip your headlights so that you do not dazzle its driver. The practice sets mark dipping here, with switching on high beam marked wrong. The warning flash, or high beam, belongs to the approach, while nobody is facing you yet {HB 79}. Hazard lights do nothing about the glare of your headlights. See [[L:l05]] and [[L:l11]].",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-aaf5bf77": {
+  "more": "To stop at the side of the road, **check the rear-view and side mirrors, signal, then stop**. You look first so that you know what is behind, then tell others what you mean to do, then act. Braking before you signal is the tempting mistake: by the time the signal comes on, it is too late to warn anyone. Leaving the mirrors until last is wrong too, because the mirror check must come first. Memory hook: look first, then tell others, then act.",
+  "fig": "l03-stop-strip",
+  "sec": 3
+ },
+ "l16-94c71ff8": {
+  "more": "The **handbrake** is the control that holds the car when you stop and wait, for example at a traffic-light junction, and the practice sets mark it here. Holding the car with the clutch at biting point is the tempting habit, but it wears the clutch and the car can creep. The accelerator cannot hold the car at all: it is the pedal that moves it.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-fe7ddfe5": {
+  "more": "On a three-lane dual carriageway you **keep left**. The right-most lane is for overtaking, or for when you intend to turn right ahead, and otherwise you stay out of it. Wanting to go faster than the others is not a reason in itself. Sitting in the right-most lane all the time, even to keep clear of buses, blocks the traffic that needs it to overtake.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-0b9fbfcb": {
+  "more": "Slower traffic **keeps left**. At 40 km/h in the centre lane you hold up everyone else, which is why vehicles are passing you on both sides. Move to the left lane when it is safe. Being under the speed limit does not make the centre lane yours. Moving to the right-most lane is wrong too: that lane is for overtaking and for turning right ahead.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-25130a8b": {
+  "more": "On an expressway the right-most lane is for **overtaking and for emergency vehicles**. Once you have overtaken, return to the left. Heavy vehicles keep left, so they do not belong there. The tempting answer is anyone driving at the speed limit, but even at the limit you keep left unless you are overtaking. The rest of the expressway rules are in [[L:l13]].",
+  "fig": "l13-lanes",
+  "sec": 4
+ },
+ "l16-d17abb5a": {
+  "more": "You may **overtake on the left** when the driver in front has signalled right and is turning right. That is the case the practice sets ask about. Overtaking on the left is allowed only in exceptional cases, and this is one of them. A slow vehicle ahead is not a reason to pass on the left, and neither is an empty left lane. The Basic Theory handbook lists three more cases: see [[L:l07]].",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-4d1c8fa3": {
+  "more": "**Once you have pulled out to overtake**, accelerate and pass as quickly as you can. The less time you spend alongside the other vehicle, the safer you are. Staying level to judge its speed keeps you in the danger zone and in its blind spot. Slowing down to decide again comes too late: the decision belongs before you pull out, while you are still checking and signalling.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-a235e5b2": {
+  "more": "When a driver is close behind you and wants to pass, **move to the left when it is safe** and let him go. Giving way costs you only a few seconds. Braking sharply to warn him invites a rear-end crash. Speeding up to get away is the tempting reaction, but then you are speeding because of someone else's mistake.",
+  "fig": "l07-being-overtaken",
+  "sec": 4
+ },
+ "l16-447e7200": {
+  "more": "When a **motorcyclist is overtaking on your left**, reduce speed and help him get past safely. Give him time and space. Moving left to block him could knock him off. Accelerating so that he cannot pass turns it into a race with a rider you can barely see, which is dangerous. Easing off lets him clear you quickly.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-9d9ad7f7": {
+  "more": "When you mean to stop just after a side road on your left, **signal left only after you have passed** the side road. A signal given before it looks like a turn into the side road, so driver B, waiting there, may think you are turning in and pull out in front of you. You still signal: you must signal before you stop at the kerb, just not too early.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-b76e105b": {
+  "more": "A left signal given before a side road tells a driver waiting there that you are **turning in**. He may then pull out, because your signal has told him the wrong thing. That is why you signal left only after you have passed the side road when you mean to stop just beyond it. The signal cancelling itself is not the danger, and there is no offence of signalling near a junction.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-81689506": {
+  "more": "**Never reverse from a side road into a main road.** Drive out forwards instead, because you cannot see enough of a main road while reversing. Reversing into a parking lot is normal parking, and checking behind the car before reversing is exactly what you should do, so neither is the thing to avoid. If your view is blocked while reversing, get out and check, or ask someone to guide you.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-27b71dbd": {
+  "more": "**Never reverse blind.** If your view behind is blocked, get out and check, or ask someone to guide you. Children are the people most at risk behind a reversing car, because they are small and hard to see. Reversing slowly and listening for a bump finds the danger only after someone is hurt. Sounding the horn does not show you what is behind the car.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-15abb104": {
+  "more": "**Children** are the people most at risk behind a reversing car. They are small, hard to see and do not expect the car to move. Motorcyclists are at risk in many places, but the practice sets mark children here. A bus is easy to see. If your view behind is blocked, get out and check, or ask someone to guide you.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-35383557": {
+  "more": "When you reverse and turn, **the front of the car swings out**. The front swings wide while the rear follows, so watch the front corner as well as the back. The rear only is the tempting answer, but the front always swings out when you reverse on lock, so keep checking the side it swings towards. See [[L:l09]].",
+  "fig": "l09-front-swing",
+  "sec": 4
+ },
+ "l16-5ed70d6a": {
+  "more": "On a one-way road the practice sets mark **pull over to the left or the right side**, whichever clears a path for the ambulance. Stopping where you are in the middle blocks it, and you cannot outrun an ambulance safely. The Final Theory handbook just says move to the left {HB 99}, so if left or right is not offered, take the left. The Basic Theory handbook says left or right, depending on the circumstances. See [[L:l12]].",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-a30edb20": {
+  "more": "If you **cannot tell where the siren is coming from**, slow down and move to the left lane. You are then ready whichever way the emergency vehicle comes. Carrying on until you see it means you may already be in its way by then. Stopping at once in your lane is the other trap: a sudden stop is a danger to the traffic behind.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-955a4edb": {
+  "more": "For a plain siren question, one practice set marks **pull over to the left or the right side of the road**, even though nothing is said about a one-way road. Braking hard and stopping in your lane can block it and get you hit from behind. Sounding the horn does not clear a path. The Final Theory handbook says move to the left {HB 99}, so if left or right is not offered, take the left. See [[L:l12]].",
+  "fig": "l16-siren",
+  "sec": 4
+ },
+ "l16-0cbb2816": {
+  "more": "With an emergency vehicle behind you, **move to the side**, and slow down or stop if necessary. Clearing a path comes first. Moving to the side beats slowing down alone: slowing in your lane leaves the vehicle stuck behind you, and the sets mark moving to the side. Hazard lights do not clear a path either. On a two-way road with one lane each way, move to the left.",
+  "fig": "l16-siren",
+  "sec": 4
+ },
+ "l16-332686e7": {
+  "more": "Of 2nd, 3rd and 4th, **2nd gear** has the most pulling power, or torque. The rule is simple: the lower the gear, the greater the torque. 1st has the most of all, and each gear above it has less, so 3rd has less pull than 2nd and 4th has the least of the three. Top gear gives speed, not pull.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-80c064fa": {
+  "more": "Drive through a flood **slowly in 1st gear**, keeping the engine speed up. A low gear and steady revs keep the car moving through the water. Going fast in a high gear throws water into the engine, and you may aquaplane. Coasting through in neutral leaves you with no drive at all. On the way out, pump the brake pedal at low speed to dry the brakes. See [[L:l11]].",
+  "fig": "l11-dry-brakes",
+  "sec": 5
+ },
+ "l16-2fcef55a": {
+  "more": "Once you are out of the flood, at low speed, **pump the brake pedal** again and again to dry the brakes. Wet brakes grip poorly until they dry, so believing water has no effect on them is the dangerous mistake. Pulling the handbrake hard while moving can lock the rear wheels. There is also a left-foot method for drying wet brakes: see [[L:l11]].",
+  "fig": "l11-dry-brakes",
+  "sec": 5
+ },
+ "l16-b5df2d8a": {
+  "more": "An **under-inflated tyre** makes the steering heavy and affects braking. Too much rubber is dragging on the road, so the wheel takes more effort to turn and the car stops less well. Very light steering is the sign of aquaplaning, not of soft tyres. Saying there is no difference is wrong too: tyre pressure affects both steering and braking.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-2cabe1ef": {
+  "more": "A **cut in the sidewall** means a new tyre. A damaged sidewall can burst, so the tyre has to go. Letting some air out makes it worse, not better. Moving it to the front is the worst choice of all, because a burst front tyre is the most dangerous kind. A tyre with tread below 1.6 mm must be replaced too.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-79e852bd": {
+  "more": "For a left front blow-out the practice set marks **hold the steering wheel firmly**. The car pulls towards the burst tyre, and a firm grip keeps it straight against that pull. Steering to the right and steering to the left are both marked wrong: you hold the car straight, you do not turn it into the next lane. Loosening your grip lets the pull take the car. The handbook calls the same move steering against the pull: see [[L:l14]].",
+  "fig": "l14-blowout",
+  "sec": 5
+ },
+ "l16-2622a5e0": {
+  "more": "Tyre tread must be at least **1.6 mm**, so a tyre with less must be replaced. Worn tyres cause skids. 0.6 mm is below the limit, not the limit itself, and 6 mm is about what a new tyre has, so neither is the replacement point. Look over your tyres for punctures every day as well, and replace any tyre with a cut in its sidewall.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-fb8ca883": {
+  "more": "A **spongy brake pedal**, or a car that pulls to one side when you brake, means the brakes have a fault, so have them checked at once. Faulty brakes cannot wait for the next service. Pumping up the tyres is the tempting fix for a car that pulls, but this is a brake fault, not a tyre fault. Testing your brakes every day helps you find a fault before a warning light does.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-d489f11d": {
+  "more": "**Brake fade** is the brakes overheating. On a long slope, use the engine brake so that the brakes stay cool. Water in the fuel affects the engine, not the brakes. Worn tyres are the tempting answer because they also make stopping harder, but they cause skids, not brake fade. See [[L:l08]].",
+  "fig": "l08-brake-fade",
+  "sec": 5
+ },
+ "l16-2eb5abc0": {
+  "more": "Test your brakes **every day**. After starting the engine, move off slowly and press the footbrake: the brakes should work and the car should not pull to the left or right. Once a year is far too seldom. Waiting for a warning light is the tempting answer, but you should find a fault before the light does. In an unfamiliar car, test the brakes before you drive off.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-6a325ae5": {
+  "more": "Before you start the engine of a manual car, put the handbrake on and the **gear lever in neutral**. Then the car cannot jump forward when the engine fires. Left in 1st gear the car would lurch forward, and left in reverse it would lurch backward. The practice sets ask about these two checks along with the daily ones: test the brakes and look for punctured tyres.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-6d7b02d5": {
+  "more": "In an **unfamiliar car**, test the brakes before you drive off. Every car's brakes feel different, so you need to know how this car's brakes respond before you rely on them. The radio has nothing to do with safety, and trying the top speed is not a check at all. The same habit applies to your own car: test the brakes every day.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-4e81922f": {
+  "more": "A **loaded vehicle** needs a longer distance to stop. More weight means more to slow down, so the same brakes take longer to bring it to a stop. Extra weight never shortens the stop, and the load makes a real difference, so the same distance is wrong too. Leave a bigger gap when you are carrying goods, as you would on a wet road.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-2c8111f7": {
+  "more": "The engine is cooled by **water, air and oil**: all three carry heat away from it. Petrol is the fuel, not a coolant, so an answer of petrol only is wrong. The air-conditioner is the tempting answer because it cools, but it cools the cabin, not the engine. The answer has three parts, so look for the option that names all three.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-283eea9e": {
+  "more": "The least insurance the law requires is cover for **third-party risks**. The law is concerned with harm to other people, so the compulsory cover protects them rather than your own car. Cover for theft of your own car is extra, and so is cover for damage to your own car. You may buy them, but the law does not require them.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-02802670": {
+  "more": "The faster you go, the **narrower your field of vision**: you see less to the sides. Speed narrows what you can take in, so at high speed more of what is happening beside the road goes unnoticed. Saying it becomes wider is the opposite of the truth, and it does not stay the same either. The practice sets mark narrower.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-6f43e9f8": {
+  "more": "Use the **right foot** for both the footbrake and the accelerator. The left foot is for the clutch. With one foot on the brake and the other on the accelerator, you could press both at once. Whichever foot is nearer is no rule at all: the right foot does both. The one exception is the left-foot method for drying wet brakes after a flood: see [[L:l11]].",
+  "fig": "l01-feet",
+  "sec": 5
+ },
+ "l16-571b3ab5": {
+  "more": "If you feel drowsy, **let in fresh air and stop somewhere safe to rest**. Only rest cures tiredness. Turning the radio up and driving faster is the tempting answer, but noise and speed do not keep you awake safely. Closing one eye at a time is no help either: you need both eyes and a rested brain.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-6195d1d6": {
+  "more": "A pedestrian with a **white walking stick** is blind. Slow down and give way, because the person cannot see you. A white stick is the sign of blindness, not deafness. A traffic warden carries a sign, not a stick, so the stick never means a warden. Flashing your lights or hurrying past does nothing for someone who cannot see.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-10a8d792": {
+  "more": "A **school crossing warden** who shows a stop sign must be obeyed: stop, and wait until the children have crossed. Slowing down to drive round the children is not enough, because the sign means stop. Sounding the horn to hurry them frightens children and changes nothing. Treat the warden's sign as an order to stop.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-9717642c": {
+  "more": "**Tailgating** means following the vehicle in front too closely. Too close a gap leaves no time to react and brake. Keep at least the time gap the question offers: three seconds under the 2026 handbook, two in the practice sets. Driving with the boot open is not what the word means, and overtaking on the left is a different fault.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-566dae10": {
+  "more": "A driver over the legal limit of 80 mg of alcohol in 100 ml of blood is **charged in court**, and faces disqualification. Drink-driving is far too serious for a verbal warning. Resting for an hour and driving on is no answer either: he will not be driving anywhere. A repeat offender faces a fine, disqualification and a mandatory jail sentence.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-d5df75a8": {
+  "more": "A repeat drink-driving offender faces a fine, disqualification and a **mandatory jail sentence**. Jail is compulsory for a repeat offender. A first offence already means being charged in court and facing disqualification, so a repeat offence is punished much more heavily, never with a fine only. Demerit points alone are wrong too, because drink-driving goes to court.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-17de408c": {
+  "more": "Driving on the road shoulder of an expressway brings **a fine with demerit points**. The shoulder is for breakdowns and accidents only, and no jam, however long, makes it legal to drive along it. It is an offence with a real penalty, so a warning letter is not the answer. Use the shoulder for a puncture, a breakdown or an accident, never to get past slow traffic.",
+  "fig": "l13-lanes",
+  "sec": 6
+ },
+ "l16-6ea15420": {
+  "more": "With a **puncture on the expressway**, move on to the road shoulder and stop. That is what the shoulder is for: breakdowns and accidents. A car stopped in a live lane, even with its hazard lights on, will be hit. Carrying on to the next exit at full speed is no better, because a flat tyre at speed can throw the car out of control.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-b75c89ca": {
+  "more": "When your phone rings on the expressway, **carry on driving** and answer only after you have left the expressway and stopped somewhere safe. A call is never an emergency. Stopping on the road shoulder to answer is the tempting answer, but the shoulder is for breakdowns and accidents only. Answering while you slow down a little is wrong too: holding a phone while driving is an offence.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-3d8ab46a": {
+  "more": "A **motorcycle with a side-car** may not use the expressway, and neither may a crane, among others. An ordinary motorcycle without a side-car is allowed, so it is the side-car that puts a motorcycle on the list. A van is allowed too: only 3-wheeled vans are prohibited. The full list of vehicles kept off the expressway is in [[L:l13]].",
+  "fig": "l13-prohibited",
+  "sec": 6
+ },
+ "l16-eccc5f65": {
+  "more": "The Traffic Police sets are **text only**, and every question has three options, like the real test. They contain no picture questions, so use the pictures on this site for those. Four options is the mark of two other popular practice websites, which also ask about things the Singapore handbook does not cover. Use the Traffic Police sets and the handbook as your authority.",
+  "fig": "",
+  "sec": 1
+ },
+ "l16-e974596a": {
+  "more": "**One car length for every 16 km/h** is the figure the official practice sets mark. It makes the gap grow with speed: at 80 km/h it gives five car lengths. One car length for every 60 km/h is far too close, and every 100 km/h is bumper to bumper. The rule is not in the current handbook, and your FTE notes say every 10 km/h, so pick whichever of the two the question offers.",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-f5cd08dc": {
+  "more": "Divide your speed by 16: **80 divided by 16 is 5**, so leave five car lengths. Two car lengths is the gap for 32 km/h. Eight car lengths would come from one for every 10 km/h, the figure in your FTE notes, not the one the practice sets mark. When the question names 16 km/h, as here, work it out with 16.",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-baeb26b5": {
+  "more": "The 2026 handbook teaches the **three-second rule** {HB 86}: start counting when B passes the lamp post, and A should take at least three seconds to reach it. If a question offers two seconds and not three, take two, because the practice sets still mark it. One second leaves no time to react and brake, and half a second is tailgating. See [[L:l10]].",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-56b8eaae": {
+  "more": "**Steady amber** means stop behind the stop line. You carry on only if you have already passed the line or are so close to it that you cannot stop safely, and well short of it you are neither. Proceeding with caution is the rule for flashing amber, which means the lights are out of order. Accelerating to beat the red light is running a red light with extra speed.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-2ca80128": {
+  "more": "A **police officer's hand signals** come first. They overrule the traffic light signals, the traffic signs and the road markings. So if the light says go and the officer says stop, you stop. The officer is at the top of the ladder, which is why neither the lights nor the signs and markings can be the answer.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-ba0feb0c": {
+  "more": "A light that has been **green for a long time** may change before you reach it, so expect it to. Ease off and be ready to stop. You cannot count on it staying green until you are through, and planning on that is how drivers end up running a red light. It will not start flashing amber: that happens only when the lights are out of order.",
+  "fig": "",
+  "sec": 3
+ },
+ "l16-9a9c8899": {
+  "more": "Vehicle B is driving slowly in the **centre lane**, and slower traffic must keep left. At 40 km/h in the centre lane it holds up everyone else, so faster traffic ends up passing on both sides. It should move to the left lane when it is safe. B is not in the left lane: being in the centre is the problem. No lane may be used at any speed you like.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-809b9442": {
+  "more": "Passing on the left is allowed, with care, when the driver in front has **signalled right** and is turning right. It is the case the practice sets ask about. Never overtaking on the left is too absolute: there are exceptions, and this is one of them. The horn is not a condition of passing. The Basic Theory handbook lists three more cases: see [[L:l07]].",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-5c5e5fdd": {
+  "more": "Car A starts its left signal **just past the side road**. Then nobody can mistake it for a turn. Signalling before the side road is the mistake the picture warns against: the driver waiting there may think you are turning in and pull out. Waiting until the place where you stop is too late, because the signal must come before you slow down to stop.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-f83ca3f9": {
+  "more": "From a side road you **drive out forwards only**. Never reverse into a main road. You cannot see enough of a main road while reversing, so a main road that looks empty does not make it safe. Sounding the horn does not make it safe or legal either. If your view is ever blocked while reversing, get out and check, or ask someone to guide you.",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-9bbb8ce8": {
+  "more": "On a two-way road with one lane each way, **move to the left**, and slow down or stop if necessary. That is the Final Theory handbook's answer {HB 99}, and on a two-way road it is the one to give. Keeping going at the same speed in your lane leaves you in the emergency vehicle's way. The practice sets' left or right belongs to other questions, such as a one-way road. See [[L:l12]].",
+  "fig": "",
+  "sec": 4
+ },
+ "l16-9541c8dc": {
+  "more": "**1st gear** has the most pulling power of all. That is why you move off and climb steep slopes in it. The lower the gear, the greater the torque, so among 2nd, 3rd and 4th it is 2nd that pulls hardest. Top gear gives speed, not pull: it has the least pull of all, so no answer that includes it can be right.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-f085136d": {
+  "more": "**Under-inflation** makes the steering feel heavy, and it also affects braking. A soft tyre puts too much rubber on the road, and that drag is what you feel through the wheel. A tread deeper than 1.6 mm is a healthy tyre, not a fault, and a new tyre does not make the steering heavy. Very light steering is a different sign: aquaplaning.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-2bf115a3": {
+  "more": "Before starting the engine, the handbrake should be **on**. Then the car cannot roll as soon as the engine fires. There is no half measure: apply it fully. In a manual car the gear lever goes in neutral as well, so the car cannot jump forward either. Every day, also test the brakes and look for punctured tyres.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-8d9bd50e": {
+  "more": "Look over your tyres for punctures **every day**, along with testing the brakes. A slow puncture will not wait six months, and punctures happen on short trips too, not just before a long journey. A soft tyre makes the steering heavy and affects braking, so a daily look is worth the few seconds it takes.",
+  "fig": "",
+  "sec": 5
+ },
+ "l16-67d27f38": {
+  "more": "The rear seat, in an approved child restraint, is where the practice sets put **any child under 8 years old**. The current law goes by height instead: anyone shorter than 1.35 m. A cushion is not a restraint, and an adult's arms cannot hold a child in a crash, so neither the front nor an adult's lap will do. The Final Theory handbook itself says nothing about child seats.",
+  "fig": "",
+  "sec": 2
+ },
+ "l16-9c7d5c12": {
+  "more": "A **white walking stick** means the person is blind and cannot see you. Slow down and be ready to give way. Flashing your headlights is the tempting courtesy, but a blind person cannot see your lights. Passing quickly before the person steps out is the worst choice: speed is the last thing the situation needs.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-ef2d0ab0": {
+  "more": "The road shoulder of an expressway is **only for a breakdown or an accident** {HB 102}. A puncture counts: move on to the shoulder and stop. A phone call is not an emergency, so carry on and answer after you have left the expressway and stopped somewhere safe. Using the shoulder to overtake slow traffic is an offence carrying a fine and demerit points.",
+  "fig": "",
+  "sec": 6
+ },
+ "l16-3a07e994": {
+  "more": "A **crane** may not use the expressway, and neither may a motorcycle with a side-car, among others. A prime mover is allowed. A qualified driver on probation holds a licence and may use the expressway like any other qualified driver. The full list of vehicles kept off the expressway is in [[L:l13]].",
+  "fig": "l13-prohibited",
+  "sec": 6
+ },
+ "l16-980686c5": {
+  "more": "Hold the wheel with your **arms slightly bent** and your hands at ten-to-two. Locked straight arms cannot steer quickly, and with your arms fully bent and hands at the bottom you cannot turn the wheel properly. One official set marks ten-to-two over any position or the most comfortable position. The handbook recommends ten-to-two or quarter-to-three, whichever is more comfortable {HB 6}. See [[L:l01]].",
+  "fig": "l01-steering-hands",
+  "sec": 5
+ },
+ "l16-6697ad95": {
+  "more": "Wear **suitable shoes** that let you feel and control the pedals. Loose slippers are the tempting comfortable choice, but they can slide off or catch under a pedal. Bare feet are no better: they slip on the pedals. Your right foot works both the footbrake and the accelerator, so it needs to feel and control them both.",
+  "fig": "l03-attire",
+  "sec": 5
+ },
+ "l16-8cbf449b": {
+  "more": "A wet road, a loaded vehicle and worn tyres all **lengthen your stopping distance**, so leave a bigger gap. On a wet road the practice sets mark more than two seconds. A loaded vehicle has more weight to slow down. Worn tyres cause skids, and tread below 1.6 mm means a new tyre. None of the three shortens the stop or leaves it unchanged.",
+  "fig": "",
+  "sec": 5
+ }
+}

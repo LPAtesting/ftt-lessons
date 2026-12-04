@@ -1,0 +1,342 @@
+{
+ "l10-c3509fb3": {
+  "more": "**Reaction distance** runs from the point where the hazard is identified to the point where the brake is applied {HB 70}. Through all of that stretch the car is still at full speed, because nothing has started to slow it yet. The tempting answer that runs from the hazard until the car stops is the whole stopping distance, and the stretch from brake to standstill is the braking distance. Reaction distance ends where braking begins.",
+  "fig": "l10-stop-strip",
+  "sec": 2
+ },
+ "l10-4775664e": {
+  "more": "**Stopping distance = reaction distance + braking distance** {HB 70}. First the car covers road while you notice the hazard and get your foot to the brake, still at full speed. Then it covers more road while the brakes slow it to a standstill. Counting the braking part only leaves out all the road used before your foot reaches the pedal. Following distance is not part of the sum at all: it is the gap you keep behind the vehicle in front.",
+  "fig": "l10-stop-strip",
+  "sec": 2
+ },
+ "l10-abb25240": {
+  "more": "Keep **both hands firmly on the steering wheel** and hold a straight course {HB 71}. An emergency stop is the moment you need the most steering control, so neither hand can leave the wheel. The handbrake sounds like extra stopping power, but the footbrake still works, so the handbrake plays no part. The handbook keeps the handbrake for a footbrake that has failed. Reaching for the gear lever also takes a hand off the wheel at the worst moment.",
+  "fig": "",
+  "sec": 2
+ },
+ "l10-a4453ddf": {
+  "more": "**Do not brake so hard that the wheels lock** {HB 71}. The aim of an emergency stop is the shortest possible distance without losing control. Locked wheels stop turning and the tyres slide, and a sliding tyre can skid. So press the brake pedal down hard, but stop short of locking. Overheated brake linings are a different problem: they come from long, continuous braking, such as down a long slope, not from one short hard stop.",
+  "fig": "",
+  "sec": 2
+ },
+ "l10-2459ce11": {
+  "more": "**Brake pedal first.** The clutch pedal goes down only when the car is close to a complete stop {HB 71}. Until then the engine stays connected and helps slow the car. Pressing the clutch first, or together with the brake, disconnects the engine and lets the car free-wheel just when you need every bit of slowing. The practice sets word this two ways, \"apply only the brakes\" and \"brake pedal first, followed by the clutch pedal\", and both mean the brake always goes first.",
+  "fig": "",
+  "sec": 2
+ },
+ "l10-e3ef8f19": {
+  "more": "**Braking distance** runs from the moment the brake goes on until the car is standing still, which is position 2 to position 3 in the picture. Position 1 to position 2 is the reaction distance, covered at full speed before your foot reaches the brake. Add the two together and you have the stopping distance {HB 70}. Following distance is not on this strip at all: it is the gap you keep behind another vehicle.",
+  "fig": "",
+  "sec": 2
+ },
+ "l10-781ff853": {
+  "more": "The handbook calls intermittent (on/off) braking the safest way to brake in ordinary driving, but the same page says it **should not be used to stop in an emergency** {HB 11}. In an emergency stop the brake pedal goes down hard, short of locking the wheels. Pumping two or three times is the ordinary technique only. The handbrake plays no part either, because the footbrake still works. On/off braking returns only if the wheels lock by accident: release, then brake on and off [[L:l11]].",
+  "fig": "l01-on-off",
+  "sec": 2
+ },
+ "l10-f0b7cd40": {
+  "more": "In ordinary intermittent braking you press and release the brake pedal **2 or 3 times** before the final stop {HB 11}. The flashing brake lights warn drivers behind. The method also keeps the wheels from locking and dries wet brakes. Five or six presses, let alone more, is far beyond what the handbook describes. Remember the limit on this technique too: it is for ordinary braking and should not be used to stop in an emergency.",
+  "fig": "l01-on-off",
+  "sec": 2
+ },
+ "l10-dfb10e28": {
+  "more": "From 50 km/h the handbook chart gives a stopping distance of about **32 m**: 14 m of reaction plus 18 m of braking {HB 70}. This is one of the two rows to know by heart, with 76 m at 80 km/h. 22 m and 44 m are the neighbouring rows, for 40 km/h and 60 km/h, which is how number questions usually trick you. Memory hook: at 50 you need 32, two digits counting down.",
+  "fig": "l10-stopping-bars",
+  "sec": 3
+ },
+ "l10-590c2690": {
+  "more": "From 80 km/h the chart gives about **76 m**: 22 m of reaction plus 54 m of braking {HB 70}. Learn it by heart alongside 32 m at 50 km/h. 58 m and 93 m are the rows either side, for 70 km/h and 90 km/h. A second trick offers only the 54 m braking part in place of the total. Memory hook: at 80 you need 76, the digits 7 and 6 counting down.",
+  "fig": "l10-stopping-bars",
+  "sec": 3
+ },
+ "l10-0af7f46a": {
+  "more": "At **40 km/h** the reaction distance and the braking distance are both 11 m, making 22 m in total {HB 70}. Below that speed reaction distance is the bigger part: at 20 km/h it is 6 m against 3 m of braking. Above it, braking takes over and pulls far ahead: at 60 km/h it is already 27 m against 17 m of reaction. From here on, a little more speed costs a lot more road.",
+  "fig": "",
+  "sec": 3
+ },
+ "l10-7455152a": {
+  "more": "**Braking distance grows much faster** than reaction distance {HB 70}. Reaction distance climbs steadily, roughly 3 m for every extra 10 km/h, from 6 m at 20 km/h to 28 m at 100 km/h. Braking goes from 3 m to 84 m over the same range. The two are equal only at 40 km/h, so they do not grow at the same rate. Doubling from 40 to 80 km/h doubles the reaction part but makes the braking part almost five times as long.",
+  "fig": "l10-stopping-bars",
+  "sec": 3
+ },
+ "l10-e99eb3e6": {
+  "more": "At 100 km/h the chart gives about **112 m**: 28 m of reaction plus 84 m of braking {HB 70}. The tempting 84 m is only the braking part, so it leaves out all the road covered before your foot reaches the brake. 93 m is the next row down, for 90 km/h. Memory hook: 100 km/h needs 112 m, just over one metre for every km/h.",
+  "fig": "l10-stopping-bars",
+  "sec": 3
+ },
+ "l10-d1d9e9ea": {
+  "more": "At 80 km/h the braking part is **54 m** and the reaction part is 22 m, which add up to the 76 m stopping distance {HB 70}. Above 40 km/h braking is always the bigger part, so the two are not equal halves of 38 m each. 22 m is the reaction distance, the other part of the sum. Questions sometimes offer the 54 m in place of the total, so check whether the stem asks for one part or the whole.",
+  "fig": "l10-stopping-bars",
+  "sec": 3
+ },
+ "l10-661b638a": {
+  "more": "On a **wet road** the stopping distance is about twice the dry-road figure {HB 76}. The reason is grip: there is less friction between the tyres and the road, so the brakes can do less. From 50 km/h that turns about 32 m into roughly 64 m, and a car ahead that looked comfortably far away on a dry day is now too close. Three or four times is more than the handbook says.",
+  "fig": "l11-wet-stopping",
+  "sec": 3
+ },
+ "l10-960c7723": {
+  "more": "On a wet road **there is less friction between the tyres and the road**, so the stopping distance is about twice the dry figure {HB 76}. Less grip means the brakes can do less to slow the car. The handbook's reason is grip, not the driver: it does not say that everyone reacts more slowly in the rain. The engine brake still works on a wet road too. From 50 km/h, plan for roughly 64 m instead of 32 m.",
+  "fig": "l11-wet-stopping",
+  "sec": 3
+ },
+ "l10-334a6cfa": {
+  "more": "The 2026 handbook teaches the **three-second rule** {HB 86}. When the vehicle in front passes a fixed object such as a lamp post, count \"one-thousand-and-one, one-thousand-and-two, one-thousand-and-three\". If you reach the spot before you finish, you are too close. Five and ten seconds are not handbook following rules. The official practice sets still mark the older two-second rule: take three if it is offered, two only if three is not [[L:l16]].",
+  "fig": "l10-three-second",
+  "sec": 4
+ },
+ "l10-2f8f7ea6": {
+  "more": "Start the count **when the vehicle in front passes a fixed marker**, such as the lamp post {HB 86}. The count, one-thousand-and-one to one-thousand-and-three, then measures how long your own car takes to reach the same spot. If you get there before the count ends, you are too close and should slow down. Starting when you pass the post yourself is too late, because by then the count should already be over. Brake lights are no use: the rule needs a fixed marker beside the road.",
+  "fig": "",
+  "sec": 4
+ },
+ "l10-46ed7845": {
+  "more": "Reaching the marker before you finish counting means **you are following too closely**, so slow down and drop back until the count fits {HB 86}. Three seconds is the minimum gap: the count must end before you reach the spot the vehicle in front passed. The gap is right only when the count finishes first. The rule never tells you to overtake. Its whole purpose is a safe distance behind, so the answer is always to drop back.",
+  "fig": "l10-three-second",
+  "sec": 4
+ },
+ "l10-83ed6e72": {
+  "more": "The handbook says the three-second rule works for **all types of vehicles at any speed** {HB 86}. You use the same count everywhere: when the vehicle in front passes a fixed object, count to one-thousand-and-three, and if you reach the object first you are too close. Nothing in the handbook limits it to cars, to speeds below 50 km/h or to expressways. It applies on every road, whatever you drive and however fast.",
+  "fig": "l10-three-second",
+  "sec": 4
+ },
+ "l10-19d9c821": {
+  "more": "**Look far ahead**: the distance in metres should be at least 3 times your speed in km/h {HB 25}. At 60 km/h that is 60 × 3 = 180 m. Multiplying by two gives only 120 m, and 60 m is just the speed with no multiplying at all. Do not mix this up with the three-second following gap: this rule is about how far ahead you look, not how far you drive behind the vehicle in front.",
+  "fig": "l10-look-ahead",
+  "sec": 4
+ },
+ "l10-5c870200": {
+  "more": "The minimum look-ahead distance in metres is **3 times your speed in km/h** {HB 25}. Work backwards: 150 divided by 3 is 50, so 150 m matches 50 km/h. At 30 km/h the minimum is only 90 m, and 75 km/h would need 225 m. Keep the 3s apart: three times your speed is the look-ahead distance, while three seconds is the following gap behind the vehicle in front.",
+  "fig": "l10-look-ahead",
+  "sec": 4
+ },
+ "l10-d8a79eac": {
+  "more": "Do not stare at one thing: **move your eyes about every 2 seconds** {HB 75}. About 80% of what a driver takes in comes through the eyes, which is why the handbook tells you to keep them moving. The tempting 5 seconds belongs to a different habit, glancing at the rear-view mirrors every 5 to 10 seconds. Ten seconds is far too long to fix on one thing. Eyes every 2, mirrors every 5 to 10.",
+  "fig": "",
+  "sec": 4
+ },
+ "l10-1ff61db3": {
+  "more": "**Glance at the rear-view mirrors every 5 to 10 seconds** {HB 75}. Regular glances keep you aware of what is changing around you, and a lot can change behind you in 30 seconds. Mirrors are checked regularly, not only before braking. Do not swap this with the eye figure: your eyes move about every 2 seconds, while your mirrors get a glance every 5 to 10.",
+  "fig": "",
+  "sec": 4
+ },
+ "l10-c9a9c482": {
+  "more": "Pass a **parked vehicle** with a gap of about 1 m {HB 90}, because a door may open as you go by. The tempting 0.5 m is the gap for a fixed obstacle, something that cannot move at all, and 0.3 m is far too close. Memory hook: the less it knows about you, the more room it gets. A wall gets 0.5 m, a parked car 1 m, a moving vehicle 1.5 m.",
+  "fig": "l10-passing-gaps",
+  "sec": 5
+ },
+ "l10-fb9d0d8e": {
+  "more": "A **fixed obstacle** needs a gap of at least 0.5 m {HB 91}, the smallest of the passing gaps. It cannot move, open a door or drift into your path. 1 m is for parked vehicles and pedestrians facing traffic, and 1.5 m is for moving vehicles, cyclists and pedestrians turned away. Memory hook: the less it knows about you, the more room it gets, and a wall cannot move at all.",
+  "fig": "l10-passing-gaps",
+  "sec": 5
+ },
+ "l10-3d3bf009": {
+  "more": "Pass a **moving vehicle** with a gap of at least 1.5 m {HB 91}. A moving vehicle can drift towards you without knowing you are there, so it gets the largest gap. 1 m is the parked-vehicle figure and 0.5 m is for a fixed obstacle. Memory hook: the less it knows about you, the more room it gets. Cyclists and pedestrians with their backs to you share the same 1.5 m.",
+  "fig": "l10-passing-gaps",
+  "sec": 5
+ },
+ "l10-f373cd4f": {
+  "more": "**Pedestrians facing traffic** get a gap of at least 1 m {HB 96}. They can see you coming, so they need less room than pedestrians with their backs to you, who get at least 1.5 m. Half a metre is only for fixed obstacles, and 0.75 m is not a handbook figure at all. Read the stem for one word: facing or turned away.",
+  "fig": "l10-passing-gaps",
+  "sec": 5
+ },
+ "l10-faad5cf5": {
+  "more": "**Pedestrians turned away from traffic** get at least 1.5 m {HB 96}. With their backs to you they cannot see you coming and may drift into your path, so they get the larger gap. 1 m is the figure when they are facing traffic, and 2 m is more than the handbook asks for. Memory hook: the less it knows about you, the more room it gets.",
+  "fig": "l10-passing-gaps",
+  "sec": 5
+ },
+ "l10-2d0a1c59": {
+  "more": "Give a cyclist **a minimum of 1.5 m** where practicable {HB 97}, the same as a moving vehicle. A cyclist can drift into your path without knowing you are there. A wobbling cyclist, such as one with a pillion rider or a heavy load, needs an even wider gap. 1 m is the parked-vehicle figure and 0.5 m is the fixed-obstacle figure, the two wrong answers the practice sets offer.",
+  "fig": "l10-passing-gaps",
+  "sec": 5
+ },
+ "l10-4ff91e79": {
+  "more": "A **fixed obstacle** needs the smallest gap, at least 0.5 m {HB 91}. A parked vehicle needs about 1 m, because a door may open, and a cyclist needs at least 1.5 m, because it can drift into your path without knowing you are there. Memory hook: the less it knows about you, the more room it gets. A wall cannot move, so it gets the least room of all.",
+  "fig": "",
+  "sec": 5
+ },
+ "l10-eef5f54d": {
+  "more": "With an obstruction on your side of the road, you **give way to oncoming vehicles**. Slow down so that you could stop one vehicle length short of the obstacle {HB 91}, let the oncoming traffic pass, then go round. Two numbers tempt here. 0.5 m is the gap for passing a fixed obstacle, not the place to stop. Half a vehicle length belongs to vertical parking, where you stop that far ahead of the lot.",
+  "fig": "l12-obstruction",
+  "sec": 5
+ },
+ "l10-14ecff3b": {
+  "more": "**Headlights go on from 7.00 pm to 7.00 am** {HB 17}, and in the day too when daylight is poor. Both ends are seven: seven to seven. Answers that start at 7.30 pm or end at 6.00 am move one end by half an hour or an hour, the usual trick in clock questions. At night also drive slower than you would by day, and do not out-drive your high beam.",
+  "fig": "",
+  "sec": 6
+ },
+ "l10-8e9fe70d": {
+  "more": "The average **high beam reaches about 100 m** {HB 79}. Do not out-drive it: keep to a speed at which you could deal with whatever the lights show. From 80 km/h you need about 76 m to stop, inside the beam, but from 100 km/h you need about 112 m, so the last 12 m are in the dark. 50 m is too short, and 200 m is twice the handbook figure.",
+  "fig": "l10-headlight-reach",
+  "sec": 6
+ },
+ "l10-7efb8411": {
+  "more": "The beam lights about 100 m of road {HB 79}. From **100 km/h** the car needs about 112 m to stop {HB 70}, so the last 12 m of the stop are in the dark: it cannot stop inside the lit road. From 80 km/h it needs only about 76 m, well inside the beam. Speed always matters, because the faster you go, the longer the stopping distance. That is why you must not out-drive your lights.",
+  "fig": "",
+  "sec": 6
+ },
+ "l10-b3b5bc4f": {
+  "more": "Place the breakdown sign, a triangle, **20 m or more behind** the vehicle {HB 103}. Its job is to warn drivers coming up from behind before they reach your car. At 5 m or 10 m the sign is too close to give following drivers any real warning. Remember both parts of the answer: behind the vehicle, not in front of it, and 20 m or more away.",
+  "fig": "l13-breakdown",
+  "sec": 6
+ },
+ "l10-f15a18f4": {
+  "more": "Most expressways have speed limits of **80 km/h and 90 km/h** {HB 102}. The KPE is the exception, at 70 km/h or 80 km/h, which is why that pair is the tempting wrong answer. No Singapore expressway limit in the handbook is 110 km/h. Learn the two together: most expressways 80 and 90, the KPE one step lower at 70 or 80.",
+  "fig": "",
+  "sec": 6
+ },
+ "l10-1c44f2bd": {
+  "more": "The KPE has a speed limit of **70 km/h or 80 km/h** {HB 102}, lower than on most expressways. The other expressways are mostly 80 km/h and 90 km/h, which is the tempting wrong answer here. 50 km/h or 60 km/h is too low: the KPE figures are 70 and 80. Learn the pair together: most expressways 80 and 90, the KPE 70 or 80.",
+  "fig": "",
+  "sec": 6
+ },
+ "l10-2fb9e349": {
+  "more": "A normal bus lane is closed to cars Monday to Friday from 7.30 am to 9.30 am and **5.00 pm to 8.00 pm** (Basic Theory handbook). The tempting 4.00 pm to 7.00 pm is a real figure, which is why it catches people, but it belongs to a different rule: it is one of the weekday periods when learner drivers are kept out of the prohibited area in the south of the island [[L:l15]]. 6.00 pm to 9.00 pm is an hour too late at both ends. Memory hook: bus lane, five to eight. Learner restriction, four to seven.",
+  "fig": "l15-hours",
+  "sec": 6
+ },
+ "l10-c66bd481": {
+  "more": "**Signal for at least 3 seconds** before you change lane or overtake (Basic Theory handbook). That is long enough for others to see the signal and react. 5 and 7 seconds are the usual wrong answers, but the minimum is three. Keep the 3s apart: 3 seconds of signal, 3 seconds of following gap, and 3 times your speed in metres for the look-ahead distance.",
+  "fig": "",
+  "sec": 6
+ },
+ "l10-1ffadb80": {
+  "more": "1st gear covers about **10 to 20 km/h** {HB 8}, the lowest range of all the gears. It is used for moving off, steep slopes and very slow speeds. 15 to 35 km/h is 2nd gear and 30 to 45 km/h is 3rd. Do not confuse the range with the change-up point: in the change-up drill you leave 1st at about 15 to 20 km/h {HB 29}.",
+  "fig": "l01-gear-ranges",
+  "sec": 7
+ },
+ "l10-d7c97a1d": {
+  "more": "**3rd gear** covers about 30 to 45 km/h {HB 8}, the moderate range used for bends and gentle slopes. 2nd gear sits below it at about 15 to 35 km/h, used for low speeds and sharp corners, and 4th covers 40 km/h and upwards for cruising. In the change-up drill you take 3rd to about 40 to 45 km/h before moving into 4th {HB 29}.",
+  "fig": "l01-gear-ranges",
+  "sec": 7
+ },
+ "l10-89eb7a6f": {
+  "more": "In the change-up drill you take 1st gear to about 15 to 20 km/h, **2nd to about 30 to 35 km/h**, 3rd to about 40 to 45 km/h, then cruise in 4th or 5th {HB 29}. So 30 to 35 km/h is where you leave 2nd and move into 3rd. The tempting figures are the neighbouring change points: 15 to 20 km/h is where you leave 1st, and 40 to 45 km/h is where you leave 3rd.",
+  "fig": "l04-gear-speed-chart",
+  "sec": 7
+ },
+ "l10-13a4225c": {
+  "more": "The list of gears says 5th (overdrive) is for **cruising above 70 km/h** {HB 8}. The tempting 50 km/h comes from a different figure: the change-up chart has you move from 4th into 5th at about 50 to 65 km/h {HB 29}. So read the stem. What speed is 5th used at: above 70 km/h. When do you change up into 5th: about 50 to 65 km/h. 90 km/h is not the handbook figure [[L:l04]].",
+  "fig": "l01-gear-ranges",
+  "sec": 7
+ },
+ "l10-bbebed47": {
+  "more": "Before reversing into a vertical lot, stop about **1.5 m from the kerb** and about half a vehicle length ahead of the lot {HB 64}. 0.5 m is too close, and 3 m is twice the handbook figure. Watch the trap: 1.5 m is also a passing gap (moving vehicles, cyclists, pedestrians facing away), so read what the question is measuring before you pick the number.",
+  "fig": "l09-vertical-parking",
+  "sec": 7
+ },
+ "l10-e1f4a50e": {
+  "more": "For parallel parking, start a short distance ahead of the lot, parallel to the kerb, with a gap of **0.5 to 1 m** {HB 67}. Then reverse, and turn the wheel full lock to the left when the back bumper is about 0.5 m past the corner of the kerb or lot. 1.5 to 2 m, or 2 to 3 m, is too wide for the handbook method. Vertical parking is the one that starts about 1.5 m from the kerb.",
+  "fig": "l09-parallel-parking",
+  "sec": 7
+ },
+ "l10-ef622dd2": {
+  "more": "In parallel parking you turn full lock left when the back bumper is about 0.5 m past the corner, then **straighten the wheel when the car is at 45 degrees** to the kerb {HB 67}. After that you keep reversing in a straight line. 30 degrees is not the handbook figure, and at 90 degrees the car would be square to the kerb, as in vertical parking.",
+  "fig": "l09-parallel-parking",
+  "sec": 7
+ },
+ "l10-a485b452": {
+  "more": "A driver whose blood alcohol concentration is **above 80 mg per 100 ml of blood** is presumed unable to control the vehicle properly {HB 75}. The tempting 35 is the same limit given as a breath reading: 35 microgrammes per 100 ml of breath (Basic Theory handbook). So 80 goes with blood and 35 goes with breath. 50 is not the handbook figure. Lower limits have been passed but were not yet in force on 2 December 2026, so check before your test.",
+  "fig": "",
+  "sec": 8
+ },
+ "l10-04d1b87a": {
+  "more": "With **13 or more demerit points** you cannot make a driving test appointment, and you will not be allowed to sit a test you have already booked {HB 108}. The Basic Theory handbook says you need 12 points or fewer to book a test. 24 belongs to a different rule, the suspension figure for experienced drivers. Your notes say \"more than 13\", which is one point out: pick 13, never 14. The thresholds are due to change from 1 January 2027 [[L:l15]].",
+  "fig": "l15-dips-ladder",
+  "sec": 8
+ },
+ "l10-a0d5a619": {
+  "more": "**Beating a red light carries 12 demerit points** {HB 113}. 6 is only half that, and 9 is not the handbook figure. Keep 12 apart from the other demerit number in this lesson: 13 or more points stops you booking or sitting the driving test. So 12 for beating a red light, and 13 for the test bar.",
+  "fig": "",
+  "sec": 8
+ },
+ "l10-334e2d7f": {
+  "more": "**From the age of 50**, the handbook says, eyesight begins to fade, hearing is impaired, the body weakens and reflexes slow {HB 92}. That is why older pedestrians need plenty of room and time. 60 and 65 are not the handbook figures: it says 50. The handbook's other age figure is for children: those below 15 are prone to accidents.",
+  "fig": "",
+  "sec": 8
+ },
+ "l10-52fb6a08": {
+  "more": "The handbook describes **children below 15** as prone to accidents {HB 92}. They are impulsive, playful, curious and unaware of danger. 12 and 18 are not the handbook figure, which is 15. The handbook's other age figure is for older people: from the age of 50, eyesight begins to fade, hearing is impaired, the body weakens and reflexes slow.",
+  "fig": "",
+  "sec": 8
+ },
+ "l10-7d5887b7": {
+  "more": "The handbook gives one phone number to learn: the fire brigade, **995** {HB 105}. 999 and 911 are not the numbers the handbook gives for the fire brigade, so do not pick them just because they sound familiar. It is the last of the 20 numbers in this lesson's recap. What to do if the car catches fire, and when to call 995, is covered in [[L:l14]].",
+  "fig": "l14-fire",
+  "sec": 8
+ },
+ "l10-8d3c6cea": {
+  "more": "Replace a tyre when its **tread is below 1.6 mm**. This figure comes from the Basic Theory handbook, not the Final Theory one, as your notes rightly say. At 1.0 mm the tyre is already below the limit, and 3.0 mm is not the figure. Read it as a floor: a tyre needs at least 1.6 mm of tread, and below that it must be replaced.",
+  "fig": "l16-tyre-faults",
+  "sec": 8
+ },
+ "l10-48bf60fc": {
+  "more": "The whole stretch from position 1 to position 3 is the **stopping distance**: reaction distance plus braking distance {HB 70}. Position 1 to position 2 is the reaction distance, covered at full speed while your foot travels to the brake. Position 2 to position 3 is the braking distance, while the brakes slow the car to a stop. Braking distance and reaction distance are each only one part of it.",
+  "fig": "",
+  "sec": 2
+ },
+ "l10-b3128b52": {
+  "more": "From 60 km/h the chart gives about **44 m**: 17 m of reaction plus 27 m of braking {HB 70}. 32 m is the 50 km/h figure and 58 m is the 70 km/h figure, the rows either side. That is the usual trick, so anchor on the two rows you know by heart, 32 m at 50 km/h and 76 m at 80 km/h, and count from there.",
+  "fig": "l10-stopping-bars",
+  "sec": 3
+ },
+ "l10-83baa926": {
+  "more": "At 50 km/h the reaction distance is about **14 m**, covered at full speed before your foot reaches the brake {HB 70}. The braking distance adds another 18 m, which makes the familiar 32 m stopping distance. So 18 m is only the braking part, and 32 m is the whole sum. Read the stem for the word \"alone\": it asks for one part, not the total.",
+  "fig": "l10-stopping-bars",
+  "sec": 3
+ },
+ "l10-0a8d70ab": {
+  "more": "Pressing the clutch before the brake is the false statement. **Brake pedal first**: the clutch goes down only when the car is close to a complete stop {HB 71}. Clutch first disconnects the engine, and the car free-wheels. Keeping both hands firmly on the wheel is true, because you need full steering control. Avoiding braking so hard that the wheels lock is true as well, because locked wheels may make the car skid.",
+  "fig": "",
+  "sec": 2
+ },
+ "l10-2e3f21dc": {
+  "more": "On a wet road the stopping distance is **about twice** the dry figure {HB 76}, because there is less friction between the tyres and the road. Twice 32 m is roughly 64 m. 48 m is only one and a half times the dry figure, and 96 m is three times. The car ahead that looked comfortably far away on a dry day is now too close.",
+  "fig": "l11-wet-stopping",
+  "sec": 3
+ },
+ "l10-16ef15bc": {
+  "more": "Pedestrians turned away from traffic get **a bigger gap**: at least 1.5 m, against at least 1 m for pedestrians facing traffic {HB 96}. With their backs to you they cannot see you coming and may drift into your path, while those facing you can see you. The handbook gives two different figures, so the same gap is wrong. Memory hook: the less it knows about you, the more room it gets.",
+  "fig": "l12-pedestrian-gaps",
+  "sec": 5
+ },
+ "l10-f8049804": {
+  "more": "A **parked vehicle** is passed with a gap of about 1 m {HB 90}, because a door may open. A cyclist and a moving lorry both need at least 1.5 m, because they can drift into your path without knowing you are there. The practice sets test one word in the stem: parked or moving. Pedestrians facing traffic also get at least 1 m.",
+  "fig": "l10-passing-gaps",
+  "sec": 5
+ },
+ "l10-fd4b0ddd": {
+  "more": "The look-ahead distance in metres is **at least 3 times your speed** in km/h {HB 25}. At 90 km/h that is 90 × 3 = 270 m. 180 m is 90 multiplied by 2, and 90 m is the look-ahead distance for 30 km/h. This is how far ahead you look, not the gap you keep behind the vehicle in front: that is the separate three-second rule.",
+  "fig": "",
+  "sec": 4
+ },
+ "l10-9cce3313": {
+  "more": "Finishing the count before you reach the marker means **you are at a safe following distance** {HB 86}: you took more than three seconds to reach the spot the vehicle in front passed. You are too close only if you reach the marker before the count ends. The rule sets a minimum gap, so being further back is fine and there is no need to close up.",
+  "fig": "l10-three-second",
+  "sec": 4
+ },
+ "l10-fe24a982": {
+  "more": "Headlights must be on **from 7.00 pm to 7.00 am** {HB 17}, so at 6.45 am they are still required. Both ends are seven: the required period does not end at 6.00 am. Hazard lights are for breakdowns and warnings, not for normal driving, so they never replace headlights. The handbook also wants headlights on in the day when daylight is poor.",
+  "fig": "",
+  "sec": 6
+ },
+ "l10-3ff7cabe": {
+  "more": "The breakdown sign, a triangle, goes **behind the vehicle, 20 m or more away** {HB 103}. It warns traffic approaching from behind, so it must stand well back, where those drivers see it before they reach your car. In front of the car it warns nobody who is coming up behind you. Beside the driver's door it is far too close to give any warning at all.",
+  "fig": "l13-breakdown",
+  "sec": 6
+ },
+ "l10-94c3a7fc": {
+  "more": "For **cycling groups of more than 5**, the handbook says travel between the groups, overtake only when it is safe, and watch for cyclists slowing down {HB 98}. 3 is too low. 10 belongs to a different rule: by law a group on the road may be at most 5 bicycles long, which means 5 riders in single file or 10 riding two abreast where that is allowed (Basic Theory handbook).",
+  "fig": "",
+  "sec": 5
+ },
+ "l10-5cc181ac": {
+  "more": "**Move your eyes about every 2 seconds** and glance at the rear-view mirrors every 5 to 10 seconds {HB 75}. The eyes move often so that you never stare at one thing. The mirrors get regular glances so that you know what is changing around you. Swapping the two figures is the trap here. Three seconds is the following gap, not an eye or mirror figure.",
+  "fig": "",
+  "sec": 4
+ },
+ "l10-9d2e6d38": {
+  "more": "About **80%** of the information a driver takes in comes through the eyes {HB 75}. That is why the handbook tells you to keep your eyes moving: do not stare at one thing, move them about every 2 seconds, and glance at the rear-view mirrors every 5 to 10 seconds. 50% and 95% are not the handbook figure, which is 80%.",
+  "fig": "",
+  "sec": 4
+ }
+}
