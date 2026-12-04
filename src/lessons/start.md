@@ -17,7 +17,7 @@ pages: 4
 :::
 
 :::note Where the questions come from
-All of it is in the official handbook, *Final Theory of Driving* (Traffic Police; the current English edition was published on 2 January 2026). The Traffic Police also publish 23 free practice sets online: [[L:l16|Lesson 16]] lists them and goes through what they mark as correct. This site restates the handbook in plain words, lesson by lesson, and points to the printed page with chips like {HB 86}.
+All of it is in the official handbook, *Final Theory of Driving* (Traffic Police; the current English edition was published on 2 January 2026). The Traffic Police also publish 23 free practice sets online: [[L:l16|Lesson 16]] lists them and goes through what they mark as correct. This site restates the handbook in plain words, lesson by lesson, and points to the printed page with chips like {HB 86}. It was last checked against that handbook (the revised file the Traffic Police website links to) on 4 December 2026.
 :::
 
 :::memory How to pass with room to spare

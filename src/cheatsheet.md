@@ -90,7 +90,7 @@ The Basic Theory handbook's chart rounds differently (35 m at 50 km/h, 75 m at 8
 | **80 mg per 100 ml of blood** | Alcohol limit {HB 75} (breath: 35 microgrammes per 100 ml) |
 | **995** | Fire brigade {HB 105} |
 
-From 1 January 2027 the probation 13 becomes 12, the 24 points in 24 months becomes 18, the first suspension becomes 4 months, and the most points for one offence drops from 24 to 18. The 13-point bar on a PDL or a test is not part of the change. Check your test date.
+From 1 January 2027 the probation 13 becomes 12, the 24 points in 24 months becomes 18, the first suspension becomes 4 months, and the most points for one offence drops from 24 to 18. The announcement says nothing about the 13-point bar on a PDL or a test. Check your test date.
 
 # Left or right, in or out
 

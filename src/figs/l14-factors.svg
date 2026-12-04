@@ -1,10 +1,10 @@
 <svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg">
-  <title>The three factors behind a traffic accident: the road users, who cause nearly all accidents, the environment and the vehicle</title>
+  <title>The three factors behind a traffic accident: the road users, who cause most accidents, the environment and the vehicle</title>
   <text x="360" y="32" class="t-l t-mid">Three factors behind a traffic accident</text>
   <!-- road users -->
   <rect class="f-teal-s" x="12" y="50" width="304" height="178" rx="14"/>
   <text x="164" y="82" class="t-l t-teal t-mid">1. The road users</text>
-  <text x="164" y="106" class="t-mid">cause nearly all accidents</text>
+  <text x="164" y="106" class="t-mid">cause most accidents</text>
   <text x="28" y="140" class="t-s">• Errors of judgement, especially</text>
   <text x="40" y="158" class="t-s">by children and the elderly</text>
   <text x="28" y="186" class="t-s">• Driving without due care</text>

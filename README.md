@@ -135,6 +135,10 @@ Inside `:::quiz Title` (a quick check after a section) or `:::test` (the end-of-
 - Arrowheads: define a marker in `<defs>` and fill its path with one of the solid fill classes.
 - Keep every label inside the 720-wide canvas and clear of other shapes; leave at least 8px around text.
 
+## Check log
+
+- **4 Dec 2026.** The whole site (lessons, questions, diagrams, cheat sheet) was checked again against the current handbook file, `ft-eng-2126-revised.pdf` (published 2 Jan 2026; the file the Traffic Police Online Learning Portal links to), and the 2026–27 rule changes were checked against Traffic Police, MHA and LTA pages. Fixed: road users cause *most* accidents, not "nearly all" (p.107); the learner prohibited area now lists all 16 boundary roads (p.110); the 2027 demerit table gives a new threshold for the first suspension only, as the Traffic Police table does; the 13-point bar on a PDL or test is described as not mentioned in the 2027 announcement, not as unchanged; the zone penalty now shows the $500 cap.
+
 ## Publishing
 
 The site is plain HTML, so it can go on GitHub Pages like the other study sites. Nothing in it is copied from the handbook, but it is a personal study aid: check the current handbook on the Traffic Police website before the test.
